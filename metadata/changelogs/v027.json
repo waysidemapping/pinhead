@@ -322,6 +322,18 @@
       "inspo": "eaved_box_gabled_building_with_door"
     },
     {
+      "newId": "tall_eaved_gabled_building_with_door",
+      "by": "@quincylvania",
+      "inspo": "eaved_gabled_building_with_door"
+    },
+    {
+      "newId": "tall_eaved_gabled_building_with_door_and_scalene_triangle_outline",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "issue": "180",
+      "osmcarto": "tourism/chalet"
+    },
+    {
       "newId": "eaved_gabled_building_with_window",
       "by": "@quincylvania",
       "inspo": "eaved_box_gabled_building_with_window"
@@ -1157,6 +1169,16 @@
       ],
       "issue": "451",
       "char": "◇"
+    },
+    {
+      "newId": "scalene_triangle_outline",
+      "by": "@quincylvania",
+      "inspo": "tall_eaved_gabled_building_with_door_and_scalene_triangle_outline"
+    },
+    {
+      "newId": "scalene_triangle",
+      "by": "@quincylvania",
+      "inspo": "scalene_triangle_outline"
     },
     {
       "newId": "pixel_jack_o_lantern",

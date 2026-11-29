@@ -3308,6 +3308,9 @@
     "scaffold": {
       "super": "construction_equipment"
     },
+    "scalene_triangle": {
+      "super": "triangle"
+    },
     "school_bus": {
       "super": "bus"
     },
