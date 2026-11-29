@@ -144,6 +144,9 @@
     "3d_shape": {
       "super": "shape"
     },
+    "3x3_grid": {
+      "super": "grid"
+    },
     "a": {
       "commons": "Plain black SVG letter A icons",
       "super": "letter"
@@ -1889,6 +1892,16 @@
     "giraffe": {
       "super": "ungulate"
     },
+    "glider_circles": {
+      "commons": "glider_circles",
+      "super": [
+        "circle",
+        "glider_pattern"
+      ]
+    },
+    "glider_pattern": {
+      "commons": "Glider (Conway's Game of Life)"
+    },
     "globe": {
       "super": "map"
     },
@@ -1930,6 +1943,9 @@
     },
     "greenhouse": {
       "super": "building"
+    },
+    "grid": {
+      "super": "square"
     },
     "groin": {
       "super": "body_part"

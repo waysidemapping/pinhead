@@ -1151,6 +1151,29 @@
       ]
     },
     {
+      "newId": "glider_circles_in_3x3_grid",
+      "by": "@quincylvania",
+      "inspo": "https://upload.wikimedia.org/wikipedia/commons/4/45/Glider.svg",
+      "issue": "508"
+    },
+    {
+      "newId": "glider_pattern_in_3x3_grid",
+      "by": "@quincylvania",
+      "inspo": "glider_circles_in_3x3_grid",
+      "issue": "508"
+    },
+    {
+      "newId": "3x3_grid",
+      "by": "@quincylvania",
+      "inspo": "glider_circles_in_3x3_grid"
+    },
+    {
+      "newId": "glider_circles",
+      "by": "@quincylvania",
+      "inspo": "glider_circles_in_3x3_grid",
+      "issue": "508"
+    },
+    {
       "newId": "diamond",
       "by": "@quincylvania",
       "inspo": [
