@@ -1616,6 +1616,7 @@
       "super": "eye"
     },
     "eyeglasses": {
+      "commons": "SVG glasses icons",
       "super": [
         "eyewear",
         "optical_instrument"
