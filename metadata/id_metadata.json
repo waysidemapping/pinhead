@@ -108,6 +108,7 @@
   "amountPrefixes": [
     "crossed",
     "stacked",
+    "opposing",
     "double",
     "triple",
     "one",
