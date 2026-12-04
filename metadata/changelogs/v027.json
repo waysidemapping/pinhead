@@ -1174,6 +1174,27 @@
       "issue": "508"
     },
     {
+      "newId": "dogeared_lined_paper_outline_atop_lined_paper_outline",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "issue": [
+        "40",
+        "180"
+      ],
+      "osmcarto": "shop/copyshop",
+      "osmic": "shop/copyshop"
+    },
+    {
+      "newId": "dogeared_lined_paper_outline",
+      "by": "@quincylvania",
+      "inspo": "dogeared_lined_paper_outline_atop_lined_paper_outline"
+    },
+    {
+      "newId": "lined_paper_outline",
+      "by": "@quincylvania",
+      "inspo": "dogeared_lined_paper_outline_atop_lined_paper_outline"
+    },
+    {
       "newId": "diamond",
       "by": "@quincylvania",
       "inspo": [
