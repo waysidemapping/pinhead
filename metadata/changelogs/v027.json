@@ -1199,6 +1199,18 @@
       "issue": "353"
     },
     {
+      "newId": "book",
+      "by": "@quincylvania",
+      "inspo": "book_with_cover_text",
+      "issue": "353"
+    },
+    {
+      "newId": "book_with_bookmark",
+      "by": "@quincylvania",
+      "inspo": "book_with_cover_text_and_bookmark",
+      "issue": "353"
+    },
+    {
       "newId": "book_in_slot",
       "by": "@matkoniecz",
       "inspo": [
@@ -1209,15 +1221,9 @@
       "pr": "442"
     },
     {
-      "newId": "book",
+      "newId": "book_with_cover_text_in_slot",
       "by": "@quincylvania",
-      "inspo": "book_with_cover_text",
-      "issue": "353"
-    },
-    {
-      "newId": "book_with_bookmark",
-      "by": "@quincylvania",
-      "inspo": "book_with_cover_text_and_bookmark",
+      "inspo": "book_with_cover_text_and_bookmark_in_slot",
       "issue": "353"
     },
     {
