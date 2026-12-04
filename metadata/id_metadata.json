@@ -940,6 +940,9 @@
     "celtic_cross": {
       "super": "christian_cross"
     },
+    "centered_paragraph": {
+      "super": "paragraph"
+    },
     "chainsaw": {
       "super": "power_tool"
     },

@@ -1174,6 +1174,16 @@
       "issue": "508"
     },
     {
+      "oldId": "signboard",
+      "newId": "signboard_outline_with_centered_paragraph",
+      "by": "@quincylvania"
+    },
+    {
+      "newId": "signboard_with_centered_paragraph",
+      "by": "@quincylvania",
+      "inspo": "signboard_outline_with_centered_paragraph"
+    },
+    {
       "newId": "dogeared_lined_paper_outline_atop_lined_paper_outline",
       "src": "osmcarto",
       "importBy": "@quincylvania",
