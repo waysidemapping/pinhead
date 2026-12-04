@@ -1,5 +1,6 @@
 import { ChangelogReader } from "/src/ChangelogReader.js";
 import { CategoryReader } from "/src/CategoryReader.js";
+import { ChangelogDescriber } from "/src/ChangelogDescriber.js";
 
 let packageJson;
 
@@ -43,10 +44,16 @@ async function setupPage(pageData) {
   const changelogs = await fetch("changelog.json").then((result) =>
     result.json(),
   );
-  const categories = await fetch("categories.json").then((result) =>
+  const categoryInfo = await fetch("id_metadata.json").then((result) =>
     result.json(),
   );
   const changelogReader = new ChangelogReader(changelogs);
+
+  const importSources = await fetch("/external_sources.json").then((result) =>
+    result.json(),
+  );
+
+  const changelogDescriber = new ChangelogDescriber(importSources);
 
   let userLangs = navigator.languages
     ? navigator.languages
@@ -69,7 +76,10 @@ async function setupPage(pageData) {
   for (const id in iconsById) {
     iconsById[id].id = id;
   }
-  const categoryReader = new CategoryReader(categories, Object.keys(iconsById));
+  const categoryReader = new CategoryReader(
+    categoryInfo,
+    Object.keys(iconsById),
+  );
 
   const v1Changelog = changelogs.find((item) => item.majorVersion === "1");
   const iconsAddedSinceLaunch =
@@ -278,6 +288,9 @@ async function setupPage(pageData) {
       .iconIdsForRootCategoryIds(categoriesForIcon.map((cat) => cat.id))
       .filter((iconId2) => iconId2 !== iconId && !iconsById[iconId2].sensitive);
 
+    const changelogInfo = changelogReader.iconsById[iconId];
+
+    const changes = changelogInfo.changes;
     document.body.classList.add("inspector-open");
     inspector.innerHTML = [
       new Chainable("div")
@@ -297,15 +310,20 @@ async function setupPage(pageData) {
             .setAttribute("class", "close")
             .append(
               new Chainable("img")
-                .setAttribute("class", "inline-icon")
+                .setAttribute("class", "inline-icon invert")
                 .setAttribute("src", `/latest/x_cross.svg`),
             ),
         ),
       new Chainable("div").setAttribute("id", "inspector-body").append(
         new Chainable("div").setAttribute("id", "inspector-top").append(
           new Chainable("div")
-            .setAttribute("class", "pixel-grid")
-            .insertAdjacentHTML("afterbegin", icon.svg),
+            .setAttribute("class", "pixel-grid-wrap")
+            .append(
+              new Chainable("div").setAttribute("class", "pixel-grid"),
+              new Chainable("div")
+                .setAttribute("class", "pixel-grid-icon")
+                .insertAdjacentHTML("afterbegin", icon.svg),
+            ),
           new Chainable("div").setAttribute("class", "links").append(
             new Chainable("a")
               .setAttribute("href", `v${majorVersion}/${iconId}.svg`)
@@ -437,6 +455,20 @@ async function setupPage(pageData) {
           .append(
             `<img src="https://pinhead.ink/v${majorVersion}/${iconId}.svg" width="15px" height="15px"/>`,
           ),
+        [
+          new Chainable("h3").append("history"),
+          new Chainable("table").setAttribute("class", "history-table").append(
+            changes
+              .toReversed()
+              .map((change) =>
+                changelogDescriber.getHistoryHtmlForIconChange(
+                  change,
+                  changelogReader,
+                ),
+              )
+              .join(""),
+          ),
+        ].join(""),
         relatedIcons.length
           ? [
               new Chainable("h3").append("related pinheads"),
@@ -557,9 +589,10 @@ async function setupPage(pageData) {
                 )
                 .map((iconChange) => {
                   const latestId =
-                    changelogReader.iconsByVersionedIconId[
-                      `v${changelog.majorVersion}/${iconChange.newId}`
-                    ];
+                    changelogReader.latestIconIdForVersionedIconId(
+                      iconChange.newId,
+                      changelog.majorVersion,
+                    );
                   return iconsById[latestId];
                 }),
             );
@@ -594,7 +627,8 @@ async function setupPage(pageData) {
           ])
           .join("");
       } else if (sortMethod === "categorical") {
-        const iconIdsByCategoryIds = categoryReader.iconIdsByCategoryIds();
+        const catInfo = categoryReader.iconIdsByCategoryIds();
+        const iconIdsByCategoryIds = catInfo.categorized;
         listContent = Object.entries(iconIdsByCategoryIds)
           .filter(
             ([catId, iconIds]) =>
@@ -622,7 +656,18 @@ async function setupPage(pageData) {
             );
           })
           .join("");
+
+        if (catInfo.uncategorized.length) {
+          listContent += iconListSection(
+            "",
+            "<i>uncategorized</i>",
+            catInfo.uncategorized
+              .map((iconId) => iconsById[iconId])
+              .filter((icon) => !icon.sensitive),
+          );
+        }
       } else {
+        // default layout
         listContent = [
           iconListSection(
             `v${majorVersion}`,
@@ -641,8 +686,8 @@ async function setupPage(pageData) {
               .filter((icon) => icon && !icon.sensitive),
           ),
           iconListSection(
-            `a-z`,
-            `a-z`,
+            `all`,
+            `all icons`,
             Object.values(iconsById)
               .toSorted((icon1, icon2) => {
                 const oneIsNum = !isNaN(parseInt(icon1.id[0]));

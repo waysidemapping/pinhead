@@ -1,0 +1,1243 @@
+{
+  "majorVersion": "27",
+  "date": "2026-11-30",
+  "iconChanges": [
+    {
+      "newId": "gabled_roof",
+      "by": "@quincylvania",
+      "inspo": "crates_under_gabled_roof"
+    },
+    {
+      "oldId": "wide_p_under_roof",
+      "newId": "wide_p_under_gabled_roof",
+      "issue": "495"
+    },
+    {
+      "oldId": "wide_e_under_roof",
+      "newId": "wide_e_under_gabled_roof",
+      "issue": "495"
+    },
+    {
+      "oldId": "open_book_under_roof",
+      "newId": "open_book_under_gabled_roof",
+      "issue": "495"
+    },
+    {
+      "oldId": "droplet_under_roof",
+      "newId": "droplet_under_gabled_roof",
+      "issue": "495"
+    },
+    {
+      "oldId": "crates_under_roof",
+      "newId": "crates_under_gabled_roof",
+      "issue": "495"
+    },
+    {
+      "oldId": "bell_in_tall_gable_roofed_building",
+      "newId": "bell_in_tall_gabled_shelter",
+      "issue": "495"
+    },
+    {
+      "newId": "spoon_beside_table_knife_under_gabled_roof",
+      "by": "@quincylvania",
+      "inspo": [
+        "spoon_beside_table_knife_in_eaved_gabled_shelter",
+        "gabled_roof"
+      ]
+    },
+    {
+      "newId": "person_walking_with_hiking_pole_wearing_backpack_under_gabled_roof",
+      "by": "@quincylvania",
+      "inspo": [
+        "person_walking_with_hiking_pole_wearing_backpack_in_eaved_gabled_shelter",
+        "gabled_roof"
+      ]
+    },
+    {
+      "newId": "heart_under_gabled_roof",
+      "by": "@quincylvania",
+      "inspo": [
+        "heart_in_eaved_gabled_shelter",
+        "gabled_roof"
+      ],
+      "issue": "434"
+    },
+    {
+      "newId": "picnic_table_under_gabled_roof",
+      "by": "@quincylvania",
+      "inspo": [
+        "picnic_table_in_eaved_gabled_shelter",
+        "gabled_roof"
+      ]
+    },
+    {
+      "newId": "bicycle_under_gabled_roof",
+      "by": "@quincylvania",
+      "inspo": [
+        "bicycle_in_box_gabled_shelter",
+        "gabled_roof"
+      ]
+    },
+    {
+      "newId": "car_under_gabled_roof",
+      "by": "@quincylvania",
+      "inspo": [
+        "car_in_gabled_shelter",
+        "gabled_roof"
+      ]
+    },
+    {
+      "newId": "tabletop_microphone_under_gabled_roof",
+      "by": "@quincylvania",
+      "inspo": [
+        "tabletop_microphone_in_gabled_shelter",
+        "gabled_roof"
+      ]
+    },
+    {
+      "newId": "people_sleeping_in_bunkbeds_under_gabled_roof",
+      "by": "@quincylvania",
+      "inspo": [
+        "people_sleeping_in_bunkbeds_in_eaved_open_gabled_building",
+        "gabled_roof"
+      ]
+    },
+    {
+      "newId": "dog_wearing_collar_under_gabled_roof",
+      "by": "@quincylvania",
+      "inspo": [
+        "dog_wearing_collar_in_eaved_leanto_shelter",
+        "gabled_roof"
+      ]
+    },
+    {
+      "newId": "horse_under_gabled_roof",
+      "by": "@quincylvania",
+      "inspo": [
+        "horse_in_eaved_leanto_shelter",
+        "gabled_roof"
+      ]
+    },
+    {
+      "newId": "gabled_roof_with_fireplace_and_chimney",
+      "by": "@quincylvania",
+      "inspo": [
+        "eaved_gabled_shelter_with_fireplace_and_chimney",
+        "gabled_roof"
+      ]
+    },
+    {
+      "oldId": "gable_roofed_shelter",
+      "newId": "eaved_gabled_shelter",
+      "by": "@quincylvania",
+      "issue": "495"
+    },
+    {
+      "oldId": "droplet_in_gable_roofed_shelter",
+      "newId": "droplet_in_eaved_gabled_shelter",
+      "by": "@quincylvania",
+      "issue": "495"
+    },
+    {
+      "oldId": "spoon_beside_table_knife_in_gable_roofed_shelter",
+      "newId": "spoon_beside_table_knife_in_eaved_gabled_shelter",
+      "by": "@quincylvania",
+      "issue": "495"
+    },
+    {
+      "oldId": "person_walking_with_hiking_pole_wearing_backpack_in_gable_roofed_shelter",
+      "newId": "person_walking_with_hiking_pole_wearing_backpack_in_eaved_gabled_shelter",
+      "by": "@quincylvania",
+      "issue": "495"
+    },
+    {
+      "newId": "heart_in_eaved_gabled_shelter",
+      "by": "@quincylvania",
+      "inspo": [
+        "heart",
+        "eaved_gabled_shelter"
+      ],
+      "issue": "434"
+    },
+    {
+      "newId": "picnic_table_in_eaved_gabled_shelter",
+      "by": "@quincylvania",
+      "inspo": [
+        "picnic_table",
+        "eaved_gabled_shelter"
+      ]
+    },
+    {
+      "newId": "people_sleeping_in_bunkbeds_in_eaved_gabled_shelter",
+      "by": "@quincylvania",
+      "inspo": [
+        "people_sleeping_in_bunkbeds_in_eaved_open_gabled_building",
+        "eaved_gabled_shelter"
+      ]
+    },
+    {
+      "oldId": "gable_roofed_shelter_with_fireplace_and_chimney",
+      "newId": "eaved_gabled_shelter_with_fireplace_and_chimney",
+      "by": "@quincylvania",
+      "issue": "495"
+    },
+    {
+      "oldId": "gable_roofed_building",
+      "newId": "gabled_shelter",
+      "issue": "495"
+    },
+    {
+      "newId": "bicycle_in_gabled_shelter",
+      "by": "@quincylvania",
+      "inspo": [
+        "gabled_shelter",
+        "bicycle_in_box_gabled_shelter"
+      ]
+    },
+    {
+      "oldId": "car_in_gable_roofed_building",
+      "newId": "car_in_gabled_shelter",
+      "issue": "495"
+    },
+    {
+      "oldId": "tabletop_microphone_in_gable_roofed_building",
+      "newId": "tabletop_microphone_in_gabled_shelter",
+      "issue": "495"
+    },
+    {
+      "newId": "box_gabled_shelter",
+      "by": "@quincylvania",
+      "inspo": "bicycle_in_box_gabled_shelter"
+    },
+    {
+      "oldId": "bicycle_in_garage",
+      "newId": "bicycle_in_box_gabled_shelter",
+      "by": "@quincylvania",
+      "issue": "495"
+    },
+    {
+      "newId": "car_in_box_gabled_shelter",
+      "by": "@quincylvania",
+      "inspo": [
+        "car_in_gabled_shelter",
+        "box_gabled_shelter"
+      ]
+    },
+    {
+      "newId": "gabled_building",
+      "by": "@quincylvania",
+      "inspo": "eaved_box_gabled_building"
+    },
+    {
+      "oldId": "garage",
+      "newId": "gabled_building_with_garage_door",
+      "by": "@quincylvania",
+      "issue": "495"
+    },
+    {
+      "newId": "gabled_building_with_door",
+      "by": "@quincylvania",
+      "inspo": "eaved_box_gabled_building_with_door"
+    },
+    {
+      "newId": "gabled_building_with_window",
+      "by": "@quincylvania",
+      "inspo": "eaved_box_gabled_building_with_window"
+    },
+    {
+      "newId": "bicycle_in_gabled_building",
+      "by": "@quincylvania",
+      "inspo": [
+        "bicycle_in_gabled_shelter",
+        "gabled_building"
+      ]
+    },
+    {
+      "newId": "car_in_gabled_building",
+      "by": "@quincylvania",
+      "inspo": [
+        "car_in_gabled_shelter",
+        "gabled_building"
+      ]
+    },
+    {
+      "newId": "tabletop_microphone_in_gabled_building",
+      "by": "@quincylvania",
+      "inspo": [
+        "tabletop_microphone_in_gabled_shelter",
+        "gabled_building"
+      ]
+    },
+    {
+      "newId": "open_book_in_gabled_building",
+      "by": "@quincylvania",
+      "inspo": [
+        "open_book_under_gabled_roof",
+        "gabled_building"
+      ]
+    },
+    {
+      "newId": "crates_in_gabled_building",
+      "by": "@quincylvania",
+      "inspo": [
+        "crates_under_gabled_roof",
+        "gabled_building"
+      ]
+    },
+    {
+      "newId": "gabled_building_with_chimney",
+      "by": "@quincylvania",
+      "inspo": "eaved_box_gabled_building_with_chimney"
+    },
+    {
+      "newId": "gabled_building_with_chimney_and_door",
+      "by": "@quincylvania",
+      "inspo": "eaved_box_gabled_building_with_chimney_and_door"
+    },
+    {
+      "newId": "gabled_building_with_chimney_and_window",
+      "by": "@quincylvania",
+      "inspo": "eaved_box_gabled_building_with_chimney_and_window"
+    },
+    {
+      "oldId": "house_with_flag",
+      "newId": "gabled_building_with_flag_and_door",
+      "by": "@quincylvania",
+      "issue": "495"
+    },
+    {
+      "oldId": "house_with_flag_and_info_i",
+      "newId": "gabled_building_with_flag_and_info_i",
+      "by": "@quincylvania",
+      "issue": "495"
+    },
+    {
+      "newId": "eaved_gabled_building",
+      "by": "@quincylvania",
+      "inspo": "eaved_box_gabled_building"
+    },
+    {
+      "newId": "eaved_gabled_building_with_door",
+      "by": "@quincylvania",
+      "inspo": "eaved_box_gabled_building_with_door"
+    },
+    {
+      "newId": "tall_eaved_gabled_building_with_door",
+      "by": "@quincylvania",
+      "inspo": "eaved_gabled_building_with_door"
+    },
+    {
+      "newId": "tall_eaved_gabled_building_with_door_and_scalene_triangle_outline",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "issue": "180",
+      "osmcarto": "tourism/chalet"
+    },
+    {
+      "newId": "eaved_gabled_building_with_window",
+      "by": "@quincylvania",
+      "inspo": "eaved_box_gabled_building_with_window"
+    },
+    {
+      "newId": "droplet_in_eaved_gabled_building",
+      "by": "@quincylvania",
+      "inspo": [
+        "droplet_in_eaved_gabled_shelter",
+        "eaved_gabled_building"
+      ]
+    },
+    {
+      "newId": "spoon_beside_table_knife_in_eaved_gabled_building",
+      "by": "@quincylvania",
+      "inspo": [
+        "spoon_beside_table_knife_in_eaved_gabled_shelter",
+        "eaved_gabled_building"
+      ]
+    },
+    {
+      "newId": "person_walking_with_hiking_pole_wearing_backpack_in_eaved_gabled_building",
+      "by": "@quincylvania",
+      "inspo": [
+        "person_walking_with_hiking_pole_wearing_backpack_in_eaved_gabled_shelter",
+        "eaved_gabled_building"
+      ]
+    },
+    {
+      "newId": "heart_in_eaved_gabled_building",
+      "by": "@quincylvania",
+      "inspo": [
+        "heart_in_eaved_gabled_shelter",
+        "eaved_gabled_building"
+      ],
+      "issue": "434",
+      "healthicons": "symbols/hospice"
+    },
+    {
+      "newId": "picnic_table_in_eaved_gabled_building",
+      "by": "@quincylvania",
+      "inspo": [
+        "picnic_table_in_eaved_gabled_shelter",
+        "eaved_gabled_building"
+      ]
+    },
+    {
+      "newId": "open_book_in_eaved_gabled_building",
+      "by": "@quincylvania",
+      "inspo": [
+        "open_book_under_gabled_roof",
+        "eaved_gabled_building"
+      ]
+    },
+    {
+      "newId": "people_sleeping_in_bunkbeds_in_eaved_gabled_building",
+      "by": "@quincylvania",
+      "inspo": [
+        "people_sleeping_in_bunkbeds_in_eaved_open_gabled_building",
+        "eaved_gabled_building"
+      ]
+    },
+    {
+      "newId": "eaved_gabled_building_with_chimney",
+      "by": "@quincylvania",
+      "inspo": "eaved_box_gabled_building_with_chimney"
+    },
+    {
+      "newId": "eaved_gabled_building_with_chimney_and_door",
+      "by": "@quincylvania",
+      "inspo": "eaved_box_gabled_building_with_chimney_and_door"
+    },
+    {
+      "newId": "eaved_gabled_building_with_chimney_and_window",
+      "by": "@quincylvania",
+      "inspo": "eaved_box_gabled_building_with_chimney_and_window",
+      "opengemeenten": "Huis"
+    },
+    {
+      "newId": "eaved_gabled_building_with_fireplace_and_chimney",
+      "by": "@quincylvania",
+      "inspo": [
+        "eaved_gabled_shelter_with_fireplace_and_chimney",
+        "eaved_gabled_building"
+      ]
+    },
+    {
+      "newId": "droplet_in_eaved_gabled_building_with_chimney",
+      "by": "@quincylvania",
+      "inspo": [
+        "droplet_in_eaved_gabled_building",
+        "eaved_gabled_building_with_chimney"
+      ]
+    },
+    {
+      "newId": "spoon_beside_table_knife_in_eaved_gabled_building_with_chimney",
+      "by": "@quincylvania",
+      "inspo": [
+        "spoon_beside_table_knife_in_eaved_gabled_building",
+        "eaved_gabled_building_with_chimney"
+      ]
+    },
+    {
+      "newId": "person_walking_with_hiking_pole_wearing_backpack_in_eaved_gabled_building_with_chimney",
+      "by": "@quincylvania",
+      "inspo": [
+        "person_walking_with_hiking_pole_wearing_backpack_in_eaved_gabled_building",
+        "eaved_gabled_building_with_chimney"
+      ]
+    },
+    {
+      "newId": "heart_in_eaved_gabled_building_with_chimney",
+      "by": "@quincylvania",
+      "inspo": [
+        "heart_in_eaved_gabled_building",
+        "eaved_gabled_building_with_chimney"
+      ],
+      "issue": "434",
+      "opengemeenten": "Welzijnswerk"
+    },
+    {
+      "newId": "picnic_table_in_eaved_gabled_building_with_chimney",
+      "by": "@quincylvania",
+      "inspo": [
+        "picnic_table_in_eaved_gabled_building",
+        "eaved_gabled_building_with_chimney"
+      ]
+    },
+    {
+      "newId": "open_book_in_eaved_gabled_building_with_chimney",
+      "by": "@quincylvania",
+      "inspo": [
+        "open_book_in_eaved_gabled_building",
+        "eaved_gabled_building_with_chimney"
+      ]
+    },
+    {
+      "newId": "people_sleeping_in_bunkbeds_in_eaved_gabled_building_with_chimney",
+      "by": "@quincylvania",
+      "inspo": [
+        "people_sleeping_in_bunkbeds_in_eaved_open_gabled_building",
+        "eaved_gabled_building_with_chimney"
+      ]
+    },
+    {
+      "newId": "eaved_open_gabled_building",
+      "by": "@quincylvania",
+      "inspo": "eaved_box_gabled_building"
+    },
+    {
+      "newId": "eaved_open_gabled_building_with_door",
+      "by": "@quincylvania",
+      "inspo": "eaved_box_gabled_building_with_door"
+    },
+    {
+      "newId": "eaved_open_gabled_building_with_window",
+      "by": "@quincylvania",
+      "inspo": "eaved_box_gabled_building_with_window"
+    },
+    {
+      "newId": "people_sleeping_in_bunkbeds_in_eaved_open_gabled_building",
+      "by": "@quincylvania",
+      "inspo": [
+        "people_sleeping_in_bunkbeds",
+        "eaved_open_gabled_building"
+      ],
+      "issue": "233",
+      "openhistoricalmap": "hostel"
+    },
+    {
+      "newId": "eaved_open_gabled_building_with_chimney",
+      "by": "@quincylvania",
+      "inspo": "eaved_box_gabled_building_with_chimney"
+    },
+    {
+      "newId": "eaved_open_gabled_building_with_chimney_and_door",
+      "by": "@quincylvania",
+      "inspo": "eaved_box_gabled_building_with_chimney_and_door"
+    },
+    {
+      "newId": "eaved_open_gabled_building_with_chimney_and_window",
+      "by": "@quincylvania",
+      "inspo": "eaved_box_gabled_building_with_chimney_and_window"
+    },
+    {
+      "newId": "eaved_box_gabled_building",
+      "by": "@quincylvania",
+      "inspo": "eaved_box_gabled_building_with_chimney_and_door"
+    },
+    {
+      "newId": "eaved_box_gabled_building_with_door",
+      "by": "@quincylvania",
+      "inspo": "eaved_box_gabled_building_with_chimney_and_door"
+    },
+    {
+      "newId": "eaved_box_gabled_building_with_window",
+      "by": "@quincylvania",
+      "inspo": "eaved_box_gabled_building_with_chimney_and_window"
+    },
+    {
+      "newId": "eaved_box_gabled_building_with_chimney",
+      "by": "@quincylvania",
+      "inspo": "eaved_box_gabled_building_with_chimney_and_door"
+    },
+    {
+      "oldId": "house_with_chimney",
+      "newId": "eaved_box_gabled_building_with_chimney_and_door",
+      "by": "@quincylvania",
+      "issue": "495"
+    },
+    {
+      "newId": "eaved_box_gabled_building_with_chimney_and_window",
+      "by": "@quincylvania",
+      "inspo": "eaved_box_gabled_building_with_chimney_and_door"
+    },
+    {
+      "oldId": "house_and_trees_on_hill_in_water",
+      "newId": "eaved_box_gabled_building_and_trees_on_hill_in_water",
+      "issue": "495"
+    },
+    {
+      "oldId": "house_and_industrial_building_and_lowrise_building",
+      "newId": "gabled_building_with_door_and_industrial_building_and_lowrise_building",
+      "issue": "495"
+    },
+    {
+      "oldId": "hanging_sign_with_house",
+      "newId": "hanging_sign_with_eaved_gabled_building_with_door",
+      "issue": "495"
+    },
+    {
+      "oldId": "pixel_house_with_chimney",
+      "newId": "pixel_eaved_box_gabled_building_with_chimney_and_door",
+      "issue": "495"
+    },
+    {
+      "oldId": "pixel_house_with_flag",
+      "newId": "pixel_gabled_building_with_flag_and_door",
+      "issue": "495"
+    },
+    {
+      "oldId": "thatched_roof_hut",
+      "newId": "thatched_building_with_door",
+      "issue": "495"
+    },
+    {
+      "oldId": "key_with_house_keychain",
+      "newId": "key_on_keychain_with_eaved_gabled_building_with_window",
+      "issue": "495"
+    },
+    {
+      "oldId": "bench_with_backrest_in_rectangular_shelter",
+      "newId": "bench_with_backrest_in_eaved_rectangular_shelter",
+      "issue": "495"
+    },
+    {
+      "newId": "eaved_leanto_shelter",
+      "by": "@quincylvania",
+      "inspo": "picnic_table_in_eaved_leanto_shelter"
+    },
+    {
+      "oldId": "picnic_table_in_shelter",
+      "newId": "picnic_table_in_eaved_leanto_shelter",
+      "by": "@quincylvania",
+      "issue": "495"
+    },
+    {
+      "oldId": "person_sleeping_in_shelter",
+      "newId": "person_sleeping_in_eaved_leanto_shelter",
+      "by": "@quincylvania",
+      "issue": "495"
+    },
+    {
+      "newId": "people_sleeping_in_bunkbeds_in_eaved_leanto_shelter",
+      "by": "@quincylvania",
+      "inspo": [
+        "people_sleeping_in_bunkbeds_in_eaved_open_gabled_building",
+        "person_sleeping_in_eaved_leanto_shelter"
+      ]
+    },
+    {
+      "oldId": "horse_in_shelter",
+      "newId": "horse_in_eaved_leanto_shelter",
+      "by": "@quincylvania",
+      "issue": "495"
+    },
+    {
+      "oldId": "dog_wearing_collar_in_shelter",
+      "newId": "dog_wearing_collar_in_eaved_leanto_shelter",
+      "by": "@quincylvania",
+      "issue": "495"
+    },
+    {
+      "newId": "bicycle_in_eaved_leanto_shelter",
+      "by": "@quincylvania",
+      "inspo": [
+        "bicycle_in_box_gabled_shelter",
+        "eaved_leanto_shelter"
+      ]
+    },
+    {
+      "newId": "eaved_leanto_shelter_with_fireplace_and_chimney",
+      "by": "@quincylvania",
+      "inspo": [
+        "eaved_leanto_shelter",
+        "eaved_gabled_shelter_with_fireplace_and_chimney"
+      ]
+    },
+    {
+      "newId": "eaved_leanto_building",
+      "by": "@quincylvania",
+      "inspo": "eaved_leanto_shelter"
+    },
+    {
+      "newId": "picnic_table_in_eaved_leanto_building",
+      "by": "@quincylvania",
+      "inspo": "picnic_table_in_eaved_leanto_shelter"
+    },
+    {
+      "newId": "person_sleeping_in_eaved_leanto_building",
+      "by": "@quincylvania",
+      "inspo": "person_sleeping_in_eaved_leanto_shelter"
+    },
+    {
+      "newId": "people_sleeping_in_bunkbeds_in_eaved_leanto_building",
+      "by": "@quincylvania",
+      "inspo": "people_sleeping_in_bunkbeds_in_eaved_leanto_shelter"
+    },
+    {
+      "newId": "horse_in_eaved_leanto_building",
+      "by": "@quincylvania",
+      "inspo": "horse_in_eaved_leanto_shelter"
+    },
+    {
+      "newId": "dog_wearing_collar_in_eaved_leanto_building",
+      "by": "@quincylvania",
+      "inspo": "dog_wearing_collar_in_eaved_leanto_shelter"
+    },
+    {
+      "newId": "bicycle_in_eaved_leanto_building",
+      "by": "@quincylvania",
+      "inspo": "bicycle_in_eaved_leanto_shelter"
+    },
+    {
+      "newId": "eaved_leanto_building_with_fireplace_and_chimney",
+      "by": "@quincylvania",
+      "inspo": "eaved_leanto_shelter_with_fireplace_and_chimney"
+    },
+    {
+      "oldId": "shelter",
+      "newId": "eaved_leanto_shelter_with_floor",
+      "by": "@quincylvania",
+      "issue": "495"
+    },
+    {
+      "oldId": "tornado_beside_shelter",
+      "newId": "tornado_beside_eaved_leanto_shelter_with_floor",
+      "issue": "495"
+    },
+    {
+      "oldId": "shed",
+      "newId": "eaved_open_pitched_building_with_double_z_door",
+      "by": "@quincylvania",
+      "issue": "495"
+    },
+    {
+      "newId": "thatched_building",
+      "by": "@quincylvania",
+      "inspo": "thatched_building_with_door"
+    },
+    {
+      "newId": "thatched_building_with_window",
+      "by": "@quincylvania",
+      "inspo": "thatched_building_with_door"
+    },
+    {
+      "oldId": "roofed_information_board",
+      "newId": "information_board_with_eaved_hipped_roof",
+      "issue": "495"
+    },
+    {
+      "oldId": "rememberance_ribbon",
+      "newId": "remembrance_ribbon",
+      "issue": "497"
+    },
+    {
+      "oldId": "groin_with_rememberance_ribbon",
+      "newId": "groin_with_remembrance_ribbon",
+      "issue": "497"
+    },
+    {
+      "oldId": "shopping_bag_with_heart",
+      "newId": "shopping_bag_with_heart",
+      "by": "Geo-2695",
+      "pr": "484"
+    },
+    {
+      "newId": "splash_up",
+      "src": "osmic",
+      "importBy": "@quincylvania",
+      "issue": "40",
+      "osmic": "nature/spring"
+    },
+    {
+      "newId": "splash_down",
+      "by": "@quincylvania",
+      "inspo": "splash_up"
+    },
+    {
+      "newId": "splash_up_from_fountain_basin",
+      "by": "@quincylvania",
+      "inspo": [
+        "splash_up",
+        "fountain_from_fountain_basin"
+      ]
+    },
+    {
+      "newId": "splash_up_from_ground",
+      "by": "@quincylvania",
+      "inspo": [
+        "splash_up",
+        "geyser_from_ground"
+      ]
+    },
+    {
+      "newId": "splash_up_from_water",
+      "by": "@quincylvania",
+      "inspo": [
+        "splash_up",
+        "fountain_from_water"
+      ]
+    },
+    {
+      "oldId": "person",
+      "newId": "person",
+      "by": "@quincylvania"
+    },
+    {
+      "newId": "person_wearing_greek_cross",
+      "by": "@quincylvania",
+      "inspo": [
+        "person",
+        "greek_cross"
+      ],
+      "issue": "107",
+      "healthicons": "people/health-worker"
+    },
+    {
+      "newId": "person_with_stethoscope",
+      "by": "@quincylvania",
+      "inspo": [
+        "person",
+        "stethoscope"
+      ],
+      "issue": "107",
+      "healthicons": "people/doctor"
+    },
+    {
+      "newId": "poo_pile_with_smiling_face",
+      "by": "@quincylvania",
+      "inspo": [
+        "poo_pile",
+        "smiling_face"
+      ],
+      "char": "💩"
+    },
+    {
+      "newId": "two_giraffes",
+      "by": "@quincylvania",
+      "inspo": "giraffe"
+    },
+    {
+      "newId": "zoo_uppercase",
+      "by": "@quincylvania",
+      "inspo": [
+        "z",
+        "o"
+      ]
+    },
+    {
+      "newId": "lion_on_zoo_uppercase",
+      "by": "@quincylvania",
+      "inspo": [
+        "lion",
+        "zoo_uppercase"
+      ]
+    },
+    {
+      "newId": "bear_on_zoo_uppercase",
+      "by": "@quincylvania",
+      "inspo": [
+        "bear",
+        "zoo_uppercase"
+      ]
+    },
+    {
+      "newId": "two_giraffes_on_zoo_uppercase",
+      "by": "@quincylvania",
+      "inspo": [
+        "two_giraffes",
+        "zoo_uppercase"
+      ]
+    },
+    {
+      "newId": "bison_on_zoo_uppercase",
+      "by": "@quincylvania",
+      "inspo": [
+        "bison",
+        "zoo_uppercase"
+      ]
+    },
+    {
+      "newId": "parrot_on_zoo_uppercase",
+      "by": "@quincylvania",
+      "inspo": [
+        "parrot",
+        "zoo_uppercase"
+      ]
+    },
+    {
+      "newId": "waterfowl_on_zoo_uppercase",
+      "by": "@quincylvania",
+      "inspo": [
+        "waterfowl",
+        "zoo_uppercase"
+      ]
+    },
+    {
+      "newId": "gull_on_zoo_uppercase",
+      "by": "@quincylvania",
+      "inspo": [
+        "gull",
+        "zoo_uppercase"
+      ]
+    },
+    {
+      "newId": "noodle_bowl",
+      "by": "@quincylvania",
+      "inspo": "noodle_bowl_with_steam"
+    },
+    {
+      "oldId": "utility_meter_with_bolt",
+      "newId": "utility_meter_beside_bolt"
+    },
+    {
+      "oldId": "utility_meter_with_cable",
+      "newId": "utility_meter_beside_cable"
+    },
+    {
+      "oldId": "utility_meter_with_droplet",
+      "newId": "utility_meter_beside_droplet"
+    },
+    {
+      "oldId": "utility_meter_with_gas_flame",
+      "newId": "utility_meter_beside_gas_flame"
+    },
+    {
+      "oldId": "utility_valve_with_droplet",
+      "newId": "utility_valve_beside_droplet"
+    },
+    {
+      "oldId": "utility_valve_with_gas_flame",
+      "newId": "utility_valve_beside_gas_flame"
+    },
+    {
+      "oldId": "utility_shutoff_with_bolt",
+      "newId": "utility_shutoff_beside_bolt"
+    },
+    {
+      "oldId": "utility_shutoff_with_cable",
+      "newId": "utility_shutoff_beside_cable"
+    },
+    {
+      "newId": "utility_meter_beside_sewage_pipe_cross_section",
+      "src": "temaki",
+      "srcBy": "@bhousel",
+      "importBy": "@quincylvania",
+      "issue": "181",
+      "temaki": "waste_meter"
+    },
+    {
+      "newId": "utility_valve_beside_sewage_pipe_cross_section",
+      "src": "temaki",
+      "srcBy": "@bhousel",
+      "importBy": "@quincylvania",
+      "issue": "181",
+      "temaki": "waste_shutoff"
+    },
+    {
+      "newId": "machine_with_handwheel_and_flat_coin",
+      "src": "temaki",
+      "srcBy": "@bhousel",
+      "importBy": "@quincylvania",
+      "issue": "181",
+      "temaki": "vending_flat_coin"
+    },
+    {
+      "newId": "dispensing_machine",
+      "by": "@quincylvania",
+      "inspo": "cup_with_steam_in_dispensing_machine_with_handled_teacup_and_saucer"
+    },
+    {
+      "newId": "spray_to_cup_from_dispensing_machine_with_drink_cup_with_straw",
+      "src": "temaki",
+      "srcBy": "@bhousel",
+      "importBy": "@quincylvania",
+      "issue": "181",
+      "temaki": "vending_cold_drink2"
+    },
+    {
+      "newId": "dispensing_machine_with_drink_cup_with_straw",
+      "by": "@quincylvania",
+      "inspo": "spray_to_cup_from_dispensing_machine_with_drink_cup_with_straw"
+    },
+    {
+      "newId": "cup_with_steam_in_dispensing_machine_with_handled_teacup_and_saucer",
+      "src": "temaki",
+      "srcBy": "@bhousel",
+      "importBy": "@quincylvania",
+      "issue": "181",
+      "temaki": "vending_hot_drink2"
+    },
+    {
+      "newId": "dispensing_machine_with_handled_teacup_and_saucer",
+      "by": "@quincylvania",
+      "inspo": "cup_with_steam_in_dispensing_machine_with_handled_teacup_and_saucer"
+    },
+    {
+      "newId": "soft_serve_in_cup_in_dispensing_machine_with_scoop_of_ice_cream_in_cone",
+      "src": "temaki",
+      "srcBy": "@bhousel",
+      "importBy": "@quincylvania",
+      "issue": "181",
+      "temaki": "vending_ice_cream2"
+    },
+    {
+      "newId": "dispensing_machine_with_scoop_of_ice_cream_in_cone",
+      "by": "@quincylvania",
+      "inspo": "soft_serve_in_cup_in_dispensing_machine_with_scoop_of_ice_cream_in_cone"
+    },
+    {
+      "newId": "ice_cubes_to_cup_from_dispensing_machine_with_snowflake",
+      "src": "temaki",
+      "srcBy": "@bhousel",
+      "importBy": "@quincylvania",
+      "issue": "181",
+      "temaki": "vending_ice"
+    },
+    {
+      "newId": "dispensing_machine_with_snowflake",
+      "by": "@quincylvania",
+      "inspo": "ice_cubes_to_cup_from_dispensing_machine_with_snowflake"
+    },
+    {
+      "oldId": "vending_machine_with_drink_cup_with_steam",
+      "newId": "cup_with_steam_in_vending_machine",
+      "by": "@quincylvania",
+      "inspo": "handled_teacup_with_steam"
+    },
+    {
+      "newId": "cup_with_steam",
+      "by": "@quincylvania",
+      "inspo": "cup_with_steam_in_vending_machine"
+    },
+    {
+      "newId": "ice_cubes_to_cup",
+      "by": "@quincylvania",
+      "inspo": "ice_cubes_to_cup_from_dispensing_machine_with_snowflake"
+    },
+    {
+      "newId": "soft_serve_in_cup",
+      "by": "@quincylvania",
+      "inspo": "soft_serve_in_cup_in_dispensing_machine_with_scoop_of_ice_cream_in_cone"
+    },
+    {
+      "oldId": "vending_machine_with_ice_cream_on_cone",
+      "newId": "scoop_of_ice_cream_in_cone_in_vending_machine"
+    },
+    {
+      "oldId": "vending_machine_with_baguette",
+      "newId": "baguette_in_vending_machine"
+    },
+    {
+      "oldId": "vending_machine_with_cigarette_with_smoke_curl",
+      "newId": "cigarette_with_smoke_curl_in_vending_machine"
+    },
+    {
+      "oldId": "vending_machine_with_drink_can",
+      "newId": "drink_can_in_vending_machine"
+    },
+    {
+      "oldId": "vending_machine_with_egg",
+      "newId": "egg_in_vending_machine"
+    },
+    {
+      "oldId": "vending_machine_with_exclamation_point",
+      "newId": "exclamation_point_in_vending_machine"
+    },
+    {
+      "oldId": "vending_machine_with_greek_cross",
+      "newId": "greek_cross_in_vending_machine"
+    },
+    {
+      "oldId": "vending_machine_with_heart",
+      "newId": "heart_in_vending_machine"
+    },
+    {
+      "oldId": "vending_machine_with_mars",
+      "newId": "mars_in_vending_machine"
+    },
+    {
+      "oldId": "vending_machine_with_postage_stamp",
+      "newId": "postage_stamp_in_vending_machine"
+    },
+    {
+      "oldId": "vending_machine_with_question_mark",
+      "newId": "question_mark_in_vending_machine"
+    },
+    {
+      "oldId": "vending_machine_with_ticket",
+      "newId": "ticket_in_vending_machine"
+    },
+    {
+      "oldId": "vending_machine_with_venus_mars",
+      "newId": "venus_mars_in_vending_machine"
+    },
+    {
+      "oldId": "vending_machine_with_venus",
+      "newId": "venus_in_vending_machine"
+    },
+    {
+      "oldId": "ice_cream_on_cone",
+      "newId": "scoop_of_ice_cream_in_cone",
+      "by": "@quincylvania",
+      "inspo": "scoop_of_ice_cream_in_cone_in_vending_machine",
+      "issue": "509"
+    },
+    {
+      "newId": "scoop_of_ice_cream_in_cup",
+      "by": "@quincylvania",
+      "inspo": "scoop_of_ice_cream_in_cone"
+    },
+    {
+      "newId": "ice_pop",
+      "by": "@quincylvania"
+    },
+    {
+      "newId": "ice_pop_with_bite",
+      "by": "@quincylvania",
+      "inspo": "ice_pop"
+    },
+    {
+      "newId": "ice_pop_in_vending_machine",
+      "by": "@quincylvania",
+      "inspo": [
+        "ice_pop",
+        "scoop_of_ice_cream_in_cone_in_vending_machine"
+      ]
+    },
+    {
+      "newId": "ice_pop_beside_scoop_of_ice_cream_in_cone",
+      "by": "@quincylvania",
+      "inspo": [
+        "ice_pop",
+        "scoop_of_ice_cream_in_cone"
+      ]
+    },
+    {
+      "oldId": "jewel",
+      "newId": "jewel_outline",
+      "by": "@quincylvania"
+    },
+    {
+      "newId": "jewel",
+      "by": "@quincylvania",
+      "inspo": "jewel_outline"
+    },
+    {
+      "newId": "perfume_bottle_with_spray_beside_jewel_outline_above_purse",
+      "src": "temaki",
+      "srcBy": "@bhousel",
+      "importBy": "@quincylvania",
+      "issue": "181",
+      "temaki": "fashion_accessories"
+    },
+    {
+      "oldId": "geyser",
+      "newId": "geyser_outline"
+    },
+    {
+      "oldId": "geyser_from_ground",
+      "newId": "geyser_outline_from_ground"
+    },
+    {
+      "newId": "geyser",
+      "by": "@quincylvania",
+      "inspo": "geyser_outline"
+    },
+    {
+      "newId": "geyser_from_ground",
+      "by": "@quincylvania",
+      "inspo": "geyser_outline_from_ground"
+    },
+    {
+      "newId": "geyser_from_water",
+      "by": "@quincylvania",
+      "inspo": "geyser_outline_from_water"
+    },
+    {
+      "newId": "geyser_outline_from_water",
+      "by": "@quincylvania",
+      "inspo": [
+        "geyser_outline_from_ground",
+        "fountain_from_water"
+      ]
+    },
+    {
+      "newId": "glider_circles_in_3x3_grid",
+      "by": "@quincylvania",
+      "inspo": "https://upload.wikimedia.org/wikipedia/commons/4/45/Glider.svg",
+      "issue": "508"
+    },
+    {
+      "newId": "glider_pattern_in_3x3_grid",
+      "by": "@quincylvania",
+      "inspo": "glider_circles_in_3x3_grid",
+      "issue": "508"
+    },
+    {
+      "newId": "3x3_grid",
+      "by": "@quincylvania",
+      "inspo": "glider_circles_in_3x3_grid"
+    },
+    {
+      "newId": "glider_circles",
+      "by": "@quincylvania",
+      "inspo": "glider_circles_in_3x3_grid",
+      "issue": "508"
+    },
+    {
+      "oldId": "signboard",
+      "newId": "signboard_outline_with_centered_paragraph",
+      "by": "@quincylvania"
+    },
+    {
+      "newId": "signboard_with_centered_paragraph",
+      "by": "@quincylvania",
+      "inspo": "signboard_outline_with_centered_paragraph"
+    },
+    {
+      "newId": "dogeared_lined_paper_outline_atop_lined_paper_outline",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "issue": [
+        "40",
+        "180"
+      ],
+      "osmcarto": "shop/copyshop",
+      "osmic": "shop/copyshop"
+    },
+    {
+      "newId": "dogeared_lined_paper_outline",
+      "by": "@quincylvania",
+      "inspo": "dogeared_lined_paper_outline_atop_lined_paper_outline"
+    },
+    {
+      "newId": "lined_paper_outline",
+      "by": "@quincylvania",
+      "inspo": "dogeared_lined_paper_outline_atop_lined_paper_outline"
+    },
+    {
+      "newId": "diamond",
+      "by": "@quincylvania",
+      "inspo": [
+        "square",
+        "rounded_diamond"
+      ],
+      "issue": "451",
+      "char": "◆"
+    },
+    {
+      "newId": "diamond_outline",
+      "by": "@quincylvania",
+      "inspo": [
+        "diamond",
+        "square_outline"
+      ],
+      "issue": "451",
+      "char": "◇"
+    },
+    {
+      "newId": "scalene_triangle_outline",
+      "by": "@quincylvania",
+      "inspo": "tall_eaved_gabled_building_with_door_and_scalene_triangle_outline"
+    },
+    {
+      "newId": "scalene_triangle",
+      "by": "@quincylvania",
+      "inspo": "scalene_triangle_outline"
+    },
+    {
+      "newId": "pixel_jack_o_lantern",
+      "by": "@quincylvania",
+      "inspo": "jack_o_lantern"
+    }
+  ]
+}

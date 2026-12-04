@@ -1,10 +1,5 @@
-function loadChangelogData(c) {
-  const changelogs = c.toSorted(
-    (a, b) => parseInt(a.majorVersion) - parseInt(b.majorVersion),
-  );
-
+function loadChangelogData(changelogs) {
   const iconsById = {};
-  const iconsByVersionedIconId = {};
 
   for (const versionChangelog of changelogs) {
     const date = versionChangelog.date;
@@ -16,28 +11,12 @@ function loadChangelogData(c) {
       return 0;
     });
     for (const iconChange of sortedIconChanges) {
+      iconChange.v = version;
+      iconChange.date = date;
       // update commulative icon log
       if (iconChange.oldId) {
         if (iconChange.newId) {
-          for (const id in iconsByVersionedIconId) {
-            if (iconChange.oldId === iconsByVersionedIconId[id]) {
-              iconsByVersionedIconId[id] = iconChange.newId;
-            }
-          }
           iconsById[iconChange.newId] = iconsById[iconChange.oldId];
-          iconsById[iconChange.newId].date = date;
-          iconsById[iconChange.newId].v = version;
-          if (iconChange.newId !== iconChange.oldId) {
-            if (!iconsById[iconChange.newId].oldIds)
-              iconsById[iconChange.newId].oldIds = [];
-            iconsById[iconChange.newId].oldIds.push(iconChange.oldId);
-            iconsById[iconChange.newId].renameDate = date;
-            iconsById[iconChange.newId].renameV = version;
-          }
-          if (iconChange.by || iconChange.src) {
-            iconsById[iconChange.newId].redesignDate = date;
-            iconsById[iconChange.newId].redesignV = version;
-          }
           for (const key in iconChange) {
             if (!["newId", "oldId"].includes(key)) {
               const vals = stringArray(iconChange[key]);
@@ -53,12 +32,9 @@ function loadChangelogData(c) {
         if (iconChange.newId !== iconChange.oldId) {
           delete iconsById[iconChange.oldId];
         }
-      } else if (iconChange.newId) {
+      } else {
         iconsById[iconChange.newId] = {
-          date: date,
-          v: version,
-          ogDate: date,
-          ogV: version,
+          changes: [],
         };
         for (const key in iconChange) {
           if (!["newId", "oldId"].includes(key)) {
@@ -66,11 +42,7 @@ function loadChangelogData(c) {
           }
         }
       }
-    }
-
-    for (const id in iconsById) {
-      const versionedIconId = `v${version}/${id}`;
-      iconsByVersionedIconId[versionedIconId] = id;
+      iconsById[iconChange.newId].changes.push(iconChange);
     }
   }
 
@@ -78,7 +50,7 @@ function loadChangelogData(c) {
     iconsById[id].id = id;
   }
 
-  return { iconsById, iconsByVersionedIconId };
+  return iconsById;
 }
 
 function stringArray(value) {
@@ -87,8 +59,23 @@ function stringArray(value) {
 
 export class ChangelogReader {
   constructor(changelogs) {
-    const data = loadChangelogData(changelogs);
-    this.iconsById = data.iconsById;
-    this.iconsByVersionedIconId = data.iconsByVersionedIconId;
+    this.changelogs = changelogs.toSorted(
+      (a, b) => parseInt(a.majorVersion) - parseInt(b.majorVersion),
+    );
+    this.iconsById = loadChangelogData(this.changelogs);
   }
+
+  latestIconIdForVersionedIconId = function (versionedIconId, version) {
+    let targetIconId = versionedIconId;
+    for (const versionChangelog of this.changelogs) {
+      if (parseInt(versionChangelog.majorVersion) >= parseInt(version)) {
+        for (const iconChange of versionChangelog.iconChanges) {
+          if (iconChange.oldId === targetIconId && iconChange.newId) {
+            targetIconId = iconChange.newId;
+          }
+        }
+      }
+    }
+    return targetIconId;
+  };
 }

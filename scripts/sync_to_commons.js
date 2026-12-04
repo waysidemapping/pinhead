@@ -13,7 +13,6 @@ import { CategoryReader } from "../src/CategoryReader.js";
 const changelogs = JSON.parse(readFileSync("dist/changelog.json"));
 const changelogReader = new ChangelogReader(changelogs);
 const localIconsById = changelogReader.iconsById;
-const localIconsByVersionedIconId = changelogReader.iconsByVersionedIconId;
 
 const currentVersion = JSON.parse(readFileSync("package.json")).version;
 const versionParts = currentVersion.split(".");
@@ -25,7 +24,7 @@ if (
   versionParts[2] !== "0" ||
   currentVersion.includes("dev") ||
   Object.values(localIconsById).some(
-    (icon) => parseInt(icon.v) > parseInt(currentMajorVersion),
+    (icon) => parseInt(icon.changes.at(-1).v) > parseInt(currentMajorVersion),
   )
 ) {
   console.log(
@@ -41,7 +40,12 @@ const completeIconsById = JSON.parse(
 const iconsToUploadById = Object.assign({}, completeIconsById);
 const pagesNeedingUpdateByIconId = {};
 
-const categoryReader = new CategoryReader(Object.keys(completeIconsById));
+const categoryInfo = JSON.parse(readFileSync("dist/id_metadata.json"));
+
+const categoryReader = new CategoryReader(
+  categoryInfo,
+  Object.keys(completeIconsById),
+);
 
 const validRemotePages = {};
 
@@ -54,6 +58,8 @@ const pages = await downloadCategoryPages(
 for (const page of pages) {
   processCategoryPage(page);
 }
+
+console.log(Object.keys(iconsToMoveByOldId).length + " renamed icons to move");
 
 await moveRenamedIcons().catch(catchError);
 
@@ -92,14 +98,16 @@ function processCategoryPage(page) {
 
   if (results && results.length >= 3) {
     const pinheadIconId = results[1];
-    const commonsIconV = parseInt(results[2]);
-    const versionedIconId = `v${commonsIconV}/${pinheadIconId}`;
-    const targetId = localIconsByVersionedIconId[versionedIconId];
+    const commonsIconV = results[2];
+    const targetId = changelogReader.latestIconIdForVersionedIconId(
+      versionedIconId,
+      commonsIconV,
+    );
     if (targetId === pinheadIconId) {
       const iconInfo = localIconsById[pinheadIconId];
       if (iconInfo) {
-        const latestV = parseInt(localIconsById[pinheadIconId].v);
-        if (commonsIconV < latestV) {
+        const latestV = parseInt(iconInfo.changes.at(-1).v);
+        if (parseInt(commonsIconV) < latestV) {
           pagesNeedingUpdateByIconId[pinheadIconId] = page;
         } else {
           validRemotePages[page.pageid] = {
@@ -138,19 +146,32 @@ async function moveRenamedIcons() {
     const page = iconsToMoveByOldId[oldId].page;
     const oldFilename = page.title.slice(5);
     const targetId = iconsToMoveByOldId[oldId].targetId;
-    const newFilename = `${targetId} Pinhead icon.svg`;
+    let newFilename = `${targetId.replaceAll("_", " ")} Pinhead icon.svg`;
+    newFilename = newFilename.charAt(0).toUpperCase() + newFilename.slice(1);
 
-    // Don't leave a redirect page if we're going to upload another icon with the same name
-    const noRedirect = !!iconsToUploadById[oldId];
+    if (newFilename !== oldFilename) {
+      // Don't leave a redirect page if we're going to upload another icon with the same name
+      const noRedirect = !!iconsToUploadById[oldId];
 
-    let reason = "Fix name of file originally uploaded by me.";
-    if (noRedirect) {
-      reason +=
-        " Leaving no redirect to make way for corrected file of this name.";
+      let reason = "Fix name of file originally uploaded by me.";
+      if (noRedirect) {
+        reason +=
+          " Leaving no redirect to make way for corrected file of this name.";
+      }
+      const result = await moveFile(
+        oldFilename,
+        newFilename,
+        reason,
+        noRedirect,
+      );
+      console.log(result);
+    } else {
+      console.log(
+        `Page is already located at "File:${oldFilename}", skipping page move`,
+      );
     }
-    const result = await moveFile(oldFilename, newFilename, reason, noRedirect);
-    console.log(result);
-    page.title = "File:" + newFilename.replaceAll("_", " ");
+
+    page.title = "File:" + newFilename;
     // Always update page even if file is the same since the page text needs to be updated
     pagesNeedingUpdateByIconId[targetId] = page;
   }
@@ -200,7 +221,7 @@ function textForNewFile(pinheadIconId) {
   return `=={{int:filedesc}}==
 {{Information
 |description    = {{en|1=Plain black vector icon depicting "${pinheadIconId.replaceAll("_", " ")}". Intended for display at 15x15 pixels or greater. Part of the [https://pinhead.ink Pinhead] map icon library.}}
-|date           = ${icon.ogDate}
+|date           = ${icon.changes[0].date}
 |source         = ${commonsPageSourceValue(pinheadIconId)}
 |author         = ${commonsPageAuthorValue(pinheadIconId)}
 |permission     = 
@@ -208,7 +229,7 @@ function textForNewFile(pinheadIconId) {
 }}
 
 =={{int:license-header}}==
-{{Pinhead|${pinheadIconId}|v=${icon.v}}}
+{{Pinhead|${pinheadIconId}|v=${icon.changes.at(-1).v}}}
 {{Cc-zero}}
 
 ${commonsPageCategoriesText(pinheadIconId)}`;
@@ -238,12 +259,12 @@ async function uploadMissingIcons() {
           pinheadIconId: pinheadIconId,
           filename: json.upload.filename,
         };
+        console.log("Upload complete");
+      } else {
+        console.log(json);
+        console.log("Upload failed");
       }
-      console.log(
-        json.upload?.result + ": " + json.upload?.imageinfo?.descriptionurl,
-      );
     }
-    console.log("Upload complete");
   } else {
     console.log("No icons to upload");
   }
@@ -273,7 +294,7 @@ function updatedFileText(text, pinheadIconId) {
   if (versionRegex.test(text)) {
     text = text.replace(
       versionRegex,
-      `$1${pinheadIconId}$3${localIconsById[pinheadIconId].v}$5`,
+      `$1${pinheadIconId}$3${localIconsById[pinheadIconId].changes.at(-1).v}$5`,
     );
   } else {
     return false;
@@ -387,7 +408,7 @@ async function uploadEntityStatements() {
     }
 
     // inception = date
-    propsToUpload.P571 = pinheadIconInfo.ogDate;
+    propsToUpload.P571 = pinheadIconInfo.changes[0].date;
 
     // This is commented out since the unicode character property is not yet recommended for Commons files
     // if (pinheadIconInfo.char) {

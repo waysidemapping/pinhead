@@ -1,0 +1,7046 @@
+{
+  "majorVersion": "1",
+  "date": "2026-02-19",
+  "iconChanges": [
+    {
+      "newId": "adit_profile",
+      "by": "@quincylvania",
+      "inspo": "adit_profile_with_rocks"
+    },
+    {
+      "newId": "adit_profile_with_rocks",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "adit_profile"
+    },
+    {
+      "newId": "aerial_cargo_lift",
+      "by": "@quincylvania",
+      "inspo": "aerial_cargo_lift_with_crates"
+    },
+    {
+      "newId": "aerial_cargo_lift_with_crates",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "goods_lift"
+    },
+    {
+      "newId": "aerial_chairlift_with_skier",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "chair-lift-ski-lift",
+      "temaki": "chairlift"
+    },
+    {
+      "newId": "aerial_drag_lift",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "drag_lift"
+    },
+    {
+      "newId": "aerial_gondola",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "gondola_lift"
+    },
+    {
+      "newId": "aerial_j_bar_lift",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "j_bar_lift"
+    },
+    {
+      "newId": "aerial_platter_lift",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "platter_lift"
+    },
+    {
+      "newId": "aerial_t_bar_lift",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "t_bar_lift"
+    },
+    {
+      "newId": "aerial_tram",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "🚡",
+      "americana": "poi_aerialway_circle",
+      "maki": "aerialway",
+      "nps": "tramway"
+    },
+    {
+      "newId": "aerialway_pole",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "aerialway_pole"
+    },
+    {
+      "newId": "airboat_on_water",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "airboat"
+    },
+    {
+      "newId": "airport_terminal",
+      "by": "@quincylvania",
+      "inspo": "airport_terminal_with_plane_takeoff"
+    },
+    {
+      "newId": "airport_terminal_with_plane_takeoff",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "airport"
+    },
+    {
+      "newId": "american_football",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "🏈",
+      "americana": "poi_american_football",
+      "maki": "american-football"
+    },
+    {
+      "newId": "ampersand",
+      "by": "@quincylvania",
+      "inspo": "https://raw.githubusercontent.com/openstreetmap-carto/openstreetmap-carto/40820143374b5550fb294cfc754db8ca662094b0/symbols/shop/department_store.svg",
+      "char": "&"
+    },
+    {
+      "newId": "analog_tv_with_rabbitears",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "osmcarto": "shop/electronics",
+      "osmic": "shop/electronics"
+    },
+    {
+      "newId": "analog_watch",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "⌚",
+      "maki": "watch"
+    },
+    {
+      "newId": "anchor",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "⚓️",
+      "maki": "harbor",
+      "nps": "marina",
+      "osmcarto": "amenity/ferry"
+    },
+    {
+      "newId": "angelfish",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "🐠",
+      "maki": "aquarium"
+    },
+    {
+      "newId": "antenna_array",
+      "by": "@quincylvania",
+      "inspo": "pole_with_antenna_array"
+    },
+    {
+      "newId": "anvil",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "openhistoricalmap": "blacksmith",
+      "temaki": "anvil"
+    },
+    {
+      "newId": "anvil_and_mallet",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "anvil_and_hammer"
+    },
+    {
+      "newId": "app_terminal",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "app_terminal"
+    },
+    {
+      "newId": "apple",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "char": [
+        "🍏",
+        "🍎"
+      ],
+      "osmcarto": "shop/greengrocer",
+      "osmic": "shop/greengrocer"
+    },
+    {
+      "newId": "arch",
+      "by": "@quincylvania",
+      "inspo": "campfire_in_arch"
+    },
+    {
+      "newId": "archery_arrow",
+      "by": "@quincylvania",
+      "inspo": "archery_bow_and_archery_arrow"
+    },
+    {
+      "newId": "archery_bow",
+      "by": "@quincylvania",
+      "inspo": "archery_bow_and_archery_arrow"
+    },
+    {
+      "newId": "archery_bow_and_archery_arrow",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "char": "🏹",
+      "temaki": "bow_and_arrow"
+    },
+    {
+      "newId": "army_tent",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "army_tent"
+    },
+    {
+      "newId": "arrow_bottom_right_to_eight_point_asterisk",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "point-of-interest"
+    },
+    {
+      "newId": "arrow_right",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": [
+        "→",
+        "➡️"
+      ],
+      "maki": "arrow"
+    },
+    {
+      "newId": "arrow_right_to_right_bracket",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "entrance-alt1",
+      "nps": "entrance",
+      "osmcarto": "amenity/entrance"
+    },
+    {
+      "newId": "arrow_top_right_from_square_outline",
+      "by": "@quincylvania"
+    },
+    {
+      "newId": "arrow_up_from_down_bracket",
+      "by": "@quincylvania"
+    },
+    {
+      "newId": "arrows_left_right_above_water",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "osmcarto": "highway/ford"
+    },
+    {
+      "newId": "arrows_recirculating",
+      "by": "@quincylvania",
+      "inspo": "https://raw.githubusercontent.com/openstreetmap-carto/openstreetmap-carto/40820143374b5550fb294cfc754db8ca662094b0/symbols/shop/second_hand.svg"
+    },
+    {
+      "newId": "arrows_up_down_in_left_right_brackets",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "osmcarto": "highway/elevator"
+    },
+    {
+      "newId": "at_sign",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "char": "@",
+      "osmcarto": "amenity/internet_cafe"
+    },
+    {
+      "newId": "atv",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "all-terrain-trail"
+    },
+    {
+      "newId": "axe",
+      "by": "@quincylvania",
+      "inspo": "axe_and_firewood_pile",
+      "char": "🪓"
+    },
+    {
+      "newId": "axe_and_chipped_log",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "firewood-cutting"
+    },
+    {
+      "newId": "axe_and_firewood_pile",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "firewood"
+    },
+    {
+      "newId": "axial_reflecting_dish_with_monopod_antenna_and_beams",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "osmcarto": "man_made/tower_dish"
+    },
+    {
+      "newId": "axial_reflecting_dish_with_tripod_antenna",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "osmcarto": "man_made/telescope_dish"
+    },
+    {
+      "newId": "baby",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "healthicons": "people/baby-0203m",
+      "nps": "baby-changing-station",
+      "openhistoricalmap": "kindergarten"
+    },
+    {
+      "newId": "bag",
+      "by": "@quincylvania",
+      "inspo": "bag_with_greek_cross"
+    },
+    {
+      "newId": "bag_with_greek_cross",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "openhistoricalmap": [
+        "clinic",
+        "doctors"
+      ],
+      "osmcarto": "amenity/doctors",
+      "osmic": "health/doctor"
+    },
+    {
+      "newId": "bagel",
+      "by": "@quincylvania",
+      "char": "🥯"
+    },
+    {
+      "newId": "bagel_seeded",
+      "by": "@quincylvania"
+    },
+    {
+      "newId": "baguette",
+      "src": "temaki",
+      "srcBy": "@bhousel",
+      "importBy": "@quincylvania",
+      "char": "🥖",
+      "temaki": "bread"
+    },
+    {
+      "newId": "balance_scales",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "char": "⚖️",
+      "healthicons": "objects/justice",
+      "openhistoricalmap": "courthouse",
+      "osmcarto": "amenity/courthouse",
+      "osmic": "administration/courthouse",
+      "temaki": "lawyer"
+    },
+    {
+      "newId": "balloon",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "char": "🎈",
+      "temaki": "balloon"
+    },
+    {
+      "newId": "banknote",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "bank"
+    },
+    {
+      "newId": "banknote_in_hand",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "money_hand"
+    },
+    {
+      "newId": "banknote_in_slot",
+      "src": "temaki",
+      "srcBy": "@tyrasd",
+      "importBy": "@quincylvania",
+      "osmcarto": "amenity/atm",
+      "osmic": "money/atm",
+      "temaki": "atm2"
+    },
+    {
+      "newId": "barbecue_grill_wheeled_with_steam",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "bbq"
+    },
+    {
+      "newId": "barbecue_grill_with_steam",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "grill"
+    },
+    {
+      "newId": "barbell",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "fitness-centre"
+    },
+    {
+      "newId": "barn",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "barn"
+    },
+    {
+      "newId": "barn_and_silo",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "farm"
+    },
+    {
+      "newId": "barricade",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "barrier"
+    },
+    {
+      "newId": "baseball_batter",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "baseball",
+      "nps": "baseball"
+    },
+    {
+      "newId": "basketball_in_basketball_net",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "basketball"
+    },
+    {
+      "newId": "beach_umbrella_in_ground",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "beach"
+    },
+    {
+      "newId": "bear",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "bear-viewing"
+    },
+    {
+      "newId": "bear_spray_can_with_spray",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "bear-spray"
+    },
+    {
+      "newId": "beaver_in_water",
+      "by": "@quincylvania",
+      "inspo": "https://raw.githubusercontent.com/osmus/OpenTrailMap/bb0e7d89ce8dbfd4c3111576aaa77665918e2081/style/sprites/svg/beaver_dam.svg"
+    },
+    {
+      "newId": "bed",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "char": "🛏️",
+      "osmcarto": "shop/bed"
+    },
+    {
+      "newId": "beer_bottles_row",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "bottles"
+    },
+    {
+      "newId": "beer_mug_with_foam",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "char": "🍺",
+      "openhistoricalmap": [
+        "pub",
+        "saloon"
+      ],
+      "osmcarto": "amenity/biergarten",
+      "osmic": "eat-drink/biergarten"
+    },
+    {
+      "newId": "bell_in_tall_gable_roofed_building",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "osmcarto": "man_made/bell_tower"
+    },
+    {
+      "newId": "bench",
+      "by": "@quincylvania",
+      "osmcarto": "amenity/bench",
+      "osmic": "outdoor/bench"
+    },
+    {
+      "newId": "bench_with_backrest",
+      "by": "@quincylvania",
+      "openhistoricalmap": "bench"
+    },
+    {
+      "newId": "bench_with_backrest_in_rectangular_shelter",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "transit_shelter"
+    },
+    {
+      "newId": "bicycle",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "🚲",
+      "maki": "bicycle",
+      "opengemeenten": "Fiets",
+      "openhistoricalmap": "bicycle",
+      "osmcarto": "shop/bicycle",
+      "osmic": "shop/bicycle"
+    },
+    {
+      "newId": "bicycle_and_key",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "osmcarto": "amenity/rental_bicycle",
+      "osmic": "transport/rental-bicycle",
+      "temaki": "bicycle_rental"
+    },
+    {
+      "newId": "bicycle_and_wrench",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "nps": "bike-repairs",
+      "osmcarto": "amenity/bicycle_repair_station",
+      "osmic": "shop/repair-bicycle",
+      "temaki": "bicycle_repair"
+    },
+    {
+      "newId": "bicycle_barrier",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "cycle_barrier"
+    },
+    {
+      "newId": "bicycle_in_garage",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "bicycle_shed"
+    },
+    {
+      "newId": "bicycle_in_locker",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "bicycle_locker"
+    },
+    {
+      "newId": "bicycle_in_parking_structure",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "bicycle_structure"
+    },
+    {
+      "newId": "bicycle_on_parking_line",
+      "src": "temaki",
+      "srcBy": [
+        "@tyrasd",
+        "@quincylvania"
+      ],
+      "importBy": "@quincylvania",
+      "temaki": "bicycle_parked"
+    },
+    {
+      "newId": "bicycle_racer",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "racetrack-cycling"
+    },
+    {
+      "newId": "bicycle_under_shower_spray",
+      "src": "temaki",
+      "srcBy": "@mcliquid",
+      "importBy": "@quincylvania",
+      "osmic": "transport/wash-bicycle",
+      "temaki": "bicycle_wash"
+    },
+    {
+      "newId": "bicycle_with_staple_stand",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "bike-rack"
+    },
+    {
+      "newId": "bicyclist",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "🚴",
+      "maki": "bicycle-share",
+      "nps": "bicycle-trail"
+    },
+    {
+      "newId": "bicyclist_on_crosswalk",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "cyclist_crosswalk"
+    },
+    {
+      "newId": "bifold_pamphlet",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "newspaper"
+    },
+    {
+      "newId": "billboard",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "billboard"
+    },
+    {
+      "newId": "binoculars",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "nps": "birding-wildlife-viewing",
+      "osmcarto": "leisure/bird_hide",
+      "temaki": "binoculars"
+    },
+    {
+      "newId": "bird",
+      "src": "opentrailmap",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "char": "🐦",
+      "opentrailmap": "wildlife_refuge"
+    },
+    {
+      "newId": "bird_flying",
+      "src": "opentrailmap",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "opentrailmap": "bird_refuge"
+    },
+    {
+      "newId": "bison",
+      "src": "opentrailmap",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "char": "🦬",
+      "opentrailmap": "bison_refuge"
+    },
+    {
+      "newId": "bleachers",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "bleachers"
+    },
+    {
+      "newId": "boat_on_trailer",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "boat-trailer-parking"
+    },
+    {
+      "newId": "boat_on_trailer_on_ramp_on_water",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "nps": "boat-launch",
+      "temaki": "boat_ramp"
+    },
+    {
+      "newId": "boat_racer_on_water",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "racetrack-boat"
+    },
+    {
+      "newId": "bollard",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "osmic": "barrier/bollard",
+      "temaki": "bollard"
+    },
+    {
+      "newId": "bollard_row",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "bollard_row"
+    },
+    {
+      "newId": "bolt",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "char": "⚡",
+      "maki": "charging-station",
+      "temaki": "power"
+    },
+    {
+      "newId": "book",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "char": "📕",
+      "opengemeenten": "Gegevenswoordenboek",
+      "temaki": "book_store"
+    },
+    {
+      "newId": "bookmark",
+      "by": "@quincylvania"
+    },
+    {
+      "newId": "bookmark_outline",
+      "by": "@quincylvania"
+    },
+    {
+      "newId": "boombox",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "radios"
+    },
+    {
+      "newId": "border_officer_with_open_suitcase",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "char": "🛃",
+      "nps": "customs"
+    },
+    {
+      "newId": "border_officer_with_stop_arm_with_passport",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "char": "🛂",
+      "temaki": "passport_checkpoint"
+    },
+    {
+      "newId": "bowling_pin_and_bowling_ball",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "maki": "bowling-alley",
+      "osmcarto": "leisure/bowling_alley",
+      "temaki": "bowling"
+    },
+    {
+      "newId": "bowling_pins",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "bowling_alt1"
+    },
+    {
+      "newId": "boxes_on_pallet",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "osmcarto": "shop/trade"
+    },
+    {
+      "newId": "bread",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "openhistoricalmap": "bakery",
+      "osmcarto": "shop/bakery",
+      "osmic": "shop/bakery"
+    },
+    {
+      "newId": "brick_trowel",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "brick_trowel"
+    },
+    {
+      "newId": "bridge",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "bridge"
+    },
+    {
+      "newId": "bridge_tied_arch",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "bridge"
+    },
+    {
+      "newId": "briefcase",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "char": "💼",
+      "maki": "suitcase",
+      "temaki": "briefcase"
+    },
+    {
+      "newId": "briefcase_with_bolt",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "briefcase_bolt"
+    },
+    {
+      "newId": "briefcase_with_greek_cross",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "briefcase_cross"
+    },
+    {
+      "newId": "briefcase_with_heavy_six_point_asterisk",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "briefcase_asterisk"
+    },
+    {
+      "newId": "briefcase_with_info_i",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "briefcase_info"
+    },
+    {
+      "newId": "briefcase_with_shield",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "briefcase_shield"
+    },
+    {
+      "newId": "broadleaved_tree",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "🌳",
+      "maki": "park",
+      "opentrailmap": "park",
+      "temaki": "tree_broadleaved"
+    },
+    {
+      "newId": "broadleaved_tree_in_water",
+      "src": "temaki",
+      "srcBy": "@westnordost",
+      "importBy": "@quincylvania",
+      "temaki": "swamp"
+    },
+    {
+      "newId": "buffer_stop",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "buffer_stop"
+    },
+    {
+      "newId": "bull",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "🐂",
+      "maki": "slaughterhouse"
+    },
+    {
+      "newId": "bulldozer",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "bulldozer"
+    },
+    {
+      "newId": "bullet_train_on_railway_track",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "train_bullet"
+    },
+    {
+      "newId": "bulletin_board",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "bulletin_board"
+    },
+    {
+      "newId": "bunker",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "openhistoricalmap": "bunker",
+      "osmcarto": "man_made/bunker",
+      "temaki": "bunker"
+    },
+    {
+      "newId": "bunker_silo",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "bunker_silo"
+    },
+    {
+      "newId": "buoy_on_water",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "buoy"
+    },
+    {
+      "newId": "burger",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "🍔",
+      "maki": "fast-food",
+      "openhistoricalmap": "fast_food",
+      "osmcarto": "amenity/fast_food",
+      "osmic": "eat-drink/fast-food"
+    },
+    {
+      "newId": "burger_and_drink_cup_with_straw",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "snack-bar",
+      "temaki": "food"
+    },
+    {
+      "newId": "bus_with_destination_display",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "char": "🚍",
+      "maki": "bus",
+      "nps": "bus-stop",
+      "osmcarto": [
+        "amenity/bus_station",
+        "highway/bus_stop"
+      ],
+      "osmic": "transport/bus-stop",
+      "temaki": "bus"
+    },
+    {
+      "newId": "bus_with_destination_display_and_pantograph",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "trolleybus"
+    },
+    {
+      "newId": "bus_with_destination_display_within_guideway",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "bus_guided"
+    },
+    {
+      "newId": "bust_on_plinth",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "osmcarto": "historic/bust"
+    },
+    {
+      "newId": "cabin",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "cabin"
+    },
+    {
+      "newId": "cable",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "cable"
+    },
+    {
+      "newId": "cairn",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "opentrailmap": "cairn",
+      "temaki": "cairn"
+    },
+    {
+      "newId": "calculator",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "accounting"
+    },
+    {
+      "newId": "camera",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "📷",
+      "maki": "attraction",
+      "nps": "photography",
+      "openhistoricalmap": "photo",
+      "opentrailmap": "viewpoint",
+      "osmic": "shop/photo"
+    },
+    {
+      "newId": "camper_trailer",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "nps": "trailer-site",
+      "opentrailmap": "caravan_site",
+      "osmcarto": "tourism/caravan_park",
+      "osmic": "outdoor/caravan",
+      "temaki": "camper_trailer"
+    },
+    {
+      "newId": "camper_trailer_with_waste_dump",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "nps": "sanitary-disposal-station",
+      "temaki": "camper_trailer_dump"
+    },
+    {
+      "newId": "campfire",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "osmcarto": "leisure/firepit",
+      "temaki": "campfire"
+    },
+    {
+      "newId": "campfire_in_arch",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "fireplace"
+    },
+    {
+      "newId": "campsite",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "americana": "poi_tent_circle",
+      "maki": "campsite",
+      "nps": "campsite",
+      "opentrailmap": [
+        "campground",
+        "campsite"
+      ]
+    },
+    {
+      "newId": "can",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "can"
+    },
+    {
+      "newId": "candle_with_flame",
+      "by": "@quincylvania",
+      "char": "🕯️"
+    },
+    {
+      "newId": "cannon",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "cannon"
+    },
+    {
+      "newId": "canoe_on_ramp_on_water",
+      "src": "opentrailmap",
+      "importBy": "@quincylvania",
+      "opentrailmap": "slipway-canoe"
+    },
+    {
+      "newId": "canoe_on_trailer_on_ramp_on_water",
+      "src": "opentrailmap",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "opentrailmap": "slipway-canoe-trailer"
+    },
+    {
+      "newId": "cape_landform",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "cape_landform"
+    },
+    {
+      "newId": "car",
+      "by": "@quincylvania",
+      "char": "🚘",
+      "americana": "poi_car_shop",
+      "maki": "car",
+      "nps": "automobiles",
+      "opengemeenten": "Auto",
+      "osmcarto": "shop/car",
+      "osmic": "shop/car"
+    },
+    {
+      "newId": "car_and_key",
+      "by": "@quincylvania",
+      "maki": "car-rental",
+      "openhistoricalmap": "car_rental",
+      "osmcarto": "amenity/rental_car",
+      "osmic": "transport/rental-car"
+    },
+    {
+      "newId": "car_and_wrench",
+      "by": "@quincylvania",
+      "americana": "poi_car_repair",
+      "maki": "car-repair",
+      "osmcarto": "shop/car_repair",
+      "osmic": "shop/repair-car"
+    },
+    {
+      "newId": "car_battery",
+      "by": "@quincylvania",
+      "openhistoricalmap": "car_parts",
+      "osmcarto": "shop/car_parts",
+      "osmic": "shop/car-parts"
+    },
+    {
+      "newId": "car_beside_sleeper_in_bed",
+      "by": "@quincylvania"
+    },
+    {
+      "newId": "car_between_roller_brushes",
+      "by": "@quincylvania",
+      "inspo": "transit_vehicle_on_railway_track_between_roller_brushes",
+      "temaki": "car_wash"
+    },
+    {
+      "newId": "car_in_gable_roofed_building",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "carport"
+    },
+    {
+      "newId": "car_in_parking_structure",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "car_structure"
+    },
+    {
+      "newId": "car_on_parking_line",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "car_parked"
+    },
+    {
+      "newId": "car_under_height_restrictor",
+      "by": "@quincylvania",
+      "inspo": "height_restrictor"
+    },
+    {
+      "newId": "car_under_shower_spray",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "osmcarto": "amenity/car_wash"
+    },
+    {
+      "newId": "car_with_checkmark",
+      "by": "@quincylvania"
+    },
+    {
+      "newId": "car_with_dollar",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "car_dealer"
+    },
+    {
+      "newId": "car_with_driver_and_passenger",
+      "by": "@quincylvania",
+      "temaki": "car_pool"
+    },
+    {
+      "newId": "car_with_emphasis_marks",
+      "by": "@quincylvania",
+      "inspo": "https://raw.githubusercontent.com/mapbox/maki/f9d76df00e7e39d5ee2a99b8aea5ecee672256a5/icons/road-accident.svg",
+      "maki": "road-accident"
+    },
+    {
+      "newId": "carousel",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "amusement_park"
+    },
+    {
+      "newId": "carpet",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "osmcarto": "shop/carpet"
+    },
+    {
+      "newId": "cars_on_barge_on_water",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "vehicle-ferry"
+    },
+    {
+      "newId": "castle",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "char": "🏰",
+      "osmcarto": "historic/castle",
+      "osmic": "tourism/castle-stately"
+    },
+    {
+      "newId": "castle_keep",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "castle",
+      "openhistoricalmap": "tower",
+      "osmcarto": "man_made/tower_defensive",
+      "osmic": "tourism/watchtower"
+    },
+    {
+      "newId": "cat_sitting",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "animal-shelter"
+    },
+    {
+      "newId": "cattle_grid",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "cattle_grid"
+    },
+    {
+      "newId": "cave",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "osmcarto": "natural/cave"
+    },
+    {
+      "newId": "chainsaw",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "logging"
+    },
+    {
+      "newId": "champagne_bottle_and_champagne_glass",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "alcohol-shop"
+    },
+    {
+      "newId": "chapel",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "chapel"
+    },
+    {
+      "newId": "charging_station",
+      "by": "@quincylvania",
+      "inspo": "charging_station_with_bolt"
+    },
+    {
+      "newId": "charging_station_with_bolt",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "americana": "poi_charging_station",
+      "nps": "electric-car-charging",
+      "opengemeenten": "ElektrischLaden",
+      "osmcarto": "amenity/charging_station",
+      "osmic": "transport/charging-station"
+    },
+    {
+      "newId": "checkmark",
+      "by": "@quincylvania",
+      "char": "✓"
+    },
+    {
+      "newId": "chefs_knife",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "char": "🔪",
+      "temaki": "chefs_knife"
+    },
+    {
+      "newId": "chest_of_drawers",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "furniture"
+    },
+    {
+      "newId": "chevron_up_tall",
+      "by": "@quincylvania"
+    },
+    {
+      "newId": "chevron_up_tall_outline",
+      "by": "@quincylvania",
+      "opentrailmap": [
+        "lock",
+        "lock-canoeable",
+        "lock-hazard"
+      ]
+    },
+    {
+      "newId": "chicane_arrow",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "chicane_arrow"
+    },
+    {
+      "newId": "chimney_with_smoke",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "osmcarto": "man_made/chimney",
+      "temaki": "chimney"
+    },
+    {
+      "newId": "cigarette",
+      "by": "@quincylvania",
+      "inspo": "cigarette_with_smoke_curl"
+    },
+    {
+      "newId": "cigarette_with_smoke_curl",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "char": "🚬",
+      "healthicons": "symbols/smoking",
+      "nps": "smoking-area",
+      "osmcarto": "shop/tobacco"
+    },
+    {
+      "newId": "cindercone_volcano_erupting",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "🌋",
+      "maki": "volcano"
+    },
+    {
+      "newId": "circle",
+      "by": "@quincylvania",
+      "char": "⚫",
+      "maki": "circle"
+    },
+    {
+      "newId": "circle_outline",
+      "by": "@quincylvania",
+      "maki": "circle-stroked",
+      "openhistoricalmap": "city",
+      "osmcarto": [
+        "place/place-4-z7",
+        "place/place-4",
+        "place/place-6-z7",
+        "place/place-6"
+      ]
+    },
+    {
+      "newId": "circle_outline_with_dot",
+      "by": "@quincylvania",
+      "americana": "place_dot_in_circle",
+      "osmcarto": [
+        "place/place-capital-6",
+        "place/place-capital-8"
+      ]
+    },
+    {
+      "newId": "circle_outline_with_dot_outline",
+      "by": "@quincylvania"
+    },
+    {
+      "newId": "circle_outline_with_top_left_quarter_and_bottom_right_quarter",
+      "src": "opentrailmap",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "opentrailmap": "streamgage"
+    },
+    {
+      "newId": "circle_with_dot",
+      "by": "@quincylvania"
+    },
+    {
+      "newId": "circle_with_dot_outline",
+      "by": "@quincylvania"
+    },
+    {
+      "newId": "city_buildings",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "city"
+    },
+    {
+      "newId": "city_gate",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "osmcarto": "historic/city_gate",
+      "osmic": "tourism/city-gate"
+    },
+    {
+      "newId": "classical_building",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "🏛️",
+      "americana": "poi_museum",
+      "maki": "museum",
+      "nps": "museum",
+      "opengemeenten": "Politiek",
+      "openhistoricalmap": "townhall",
+      "osmcarto": "tourism/museum",
+      "osmic": "tourism/museum",
+      "temaki": "museum"
+    },
+    {
+      "newId": "classical_building_with_clock",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "town-hall"
+    },
+    {
+      "newId": "classical_building_with_dome_and_flag",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "capitol"
+    },
+    {
+      "newId": "classical_building_with_flag",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "town_hall"
+    },
+    {
+      "newId": "cleaver",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "osmcarto": "shop/butcher",
+      "temaki": "cleaver"
+    },
+    {
+      "newId": "cliff_with_rocks",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "nps": "falling-rocks",
+      "temaki": "cliff_falling_rocks"
+    },
+    {
+      "newId": "climber_with_climbing_rope",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "technical-rock-climb",
+      "temaki": "abseiling"
+    },
+    {
+      "newId": "clock_face",
+      "by": "@quincylvania",
+      "temaki": "clock"
+    },
+    {
+      "newId": "cloth",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "cloth"
+    },
+    {
+      "newId": "clothes_hanger",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "clothes_hanger"
+    },
+    {
+      "newId": "club",
+      "by": "@quincylvania",
+      "inspo": "https://raw.githubusercontent.com/openstreetmap-carto/openstreetmap-carto/40820143374b5550fb294cfc754db8ca662094b0/symbols/shop/bookmaker.svg"
+    },
+    {
+      "newId": "cocktail",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "🍸",
+      "maki": "bar",
+      "openhistoricalmap": "bar",
+      "osmcarto": "amenity/bar",
+      "osmic": "eat-drink/bar"
+    },
+    {
+      "newId": "coffee_bean",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "osmcarto": "shop/coffee",
+      "temaki": "coffee"
+    },
+    {
+      "newId": "coffee_mug_with_steam",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "coffee"
+    },
+    {
+      "newId": "comb",
+      "by": "@quincylvania",
+      "inspo": "scissors_and_comb"
+    },
+    {
+      "newId": "comb_and_dog_wearing_collar",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "pet_grooming"
+    },
+    {
+      "newId": "comedy_mask",
+      "by": "@quincylvania",
+      "inspo": "comedy_mask_and_tragedy_mask"
+    },
+    {
+      "newId": "comedy_mask_and_tragedy_mask",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "🎭",
+      "maki": "theatre",
+      "nps": "theatre-arts",
+      "opengemeenten": "Cultuur",
+      "openhistoricalmap": "theatre",
+      "osmcarto": "amenity/theatre",
+      "osmic": "tourism/theatre"
+    },
+    {
+      "newId": "commercial_building",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "commercial"
+    },
+    {
+      "newId": "compass",
+      "by": "@quincylvania",
+      "char": "🧭",
+      "temaki": "compass"
+    },
+    {
+      "newId": "compass_rose",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "directions"
+    },
+    {
+      "newId": "conifer_tree",
+      "src": "opentrailmap",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "char": "🌲",
+      "maki": "park-alt1",
+      "nps": "wilderness",
+      "opentrailmap": "forest_reserve",
+      "osmic": "nature/tree-coniferous",
+      "temaki": "tree_needleleaved"
+    },
+    {
+      "newId": "conifer_tree_and_bench_on_ground",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "highway-rest-area"
+    },
+    {
+      "newId": "conifer_tree_and_flower_and_mountain_snowcapped",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "natural"
+    },
+    {
+      "newId": "conveyor_with_chevrons_right",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "conveyor"
+    },
+    {
+      "newId": "cooling_tower",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "osmcarto": "man_made/tower_cooling",
+      "temaki": "cooling_tower"
+    },
+    {
+      "newId": "cooling_tower_with_radiation_symbol",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "cooling_tower_radiation"
+    },
+    {
+      "newId": "coral",
+      "by": "@quincylvania",
+      "inspo": "coral_and_angelfish",
+      "char": "🪸"
+    },
+    {
+      "newId": "coral_and_angelfish",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "coral_reef"
+    },
+    {
+      "newId": "couch",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "openhistoricalmap": "furniture",
+      "osmcarto": "shop/furniture",
+      "osmic": "shop/furniture"
+    },
+    {
+      "newId": "crab",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "🦀",
+      "maki": "restaurant-seafood",
+      "viglino": "pirate/svg/animal-crabe"
+    },
+    {
+      "newId": "crane",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "char": "🏗️",
+      "osmcarto": "man_made/crane",
+      "temaki": "crane"
+    },
+    {
+      "newId": "crates_under_roof",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "warehouse"
+    },
+    {
+      "newId": "crescent",
+      "by": "@quincylvania",
+      "inspo": "star_and_crescent",
+      "char": "🌙"
+    },
+    {
+      "newId": "cricket_batter",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "cricket"
+    },
+    {
+      "newId": "croissant",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "🥐",
+      "maki": "bakery"
+    },
+    {
+      "newId": "cross_country_skier",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "cross-country-ski-trail",
+      "temaki": "cross_country_skiing"
+    },
+    {
+      "newId": "cross_latin",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "✝️",
+      "maki": "religious-christian",
+      "openhistoricalmap": [
+        "christian",
+        "cross"
+      ],
+      "osmcarto": [
+        "man_made/cross",
+        "religion/christian"
+      ],
+      "osmic": "religious/christian"
+    },
+    {
+      "newId": "crosswalk_markings_dashes",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "crossing_markings-dashes"
+    },
+    {
+      "newId": "crosswalk_markings_dots",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "crossing_markings-dots"
+    },
+    {
+      "newId": "crosswalk_markings_ladder",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "crossing_markings-ladder"
+    },
+    {
+      "newId": "crosswalk_markings_ladder_paired",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "crossing_markings-ladder_paired"
+    },
+    {
+      "newId": "crosswalk_markings_ladder_skewed",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "crossing_markings-ladder_skewed"
+    },
+    {
+      "newId": "crosswalk_markings_lines",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "crossing_markings-lines"
+    },
+    {
+      "newId": "crosswalk_markings_lines_paired",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "crossing_markings-lines_paired"
+    },
+    {
+      "newId": "crosswalk_markings_surface",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "crossing_markings-surface"
+    },
+    {
+      "newId": "crosswalk_markings_zebra",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": [
+        "crossing_markings-zebra",
+        "crossing_markings-zebra_bicolour"
+      ]
+    },
+    {
+      "newId": "crosswalk_markings_zebra_double",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "crossing_markings-zebra_double"
+    },
+    {
+      "newId": "crosswalk_markings_zebra_paired",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "crossing_markings-zebra_paired"
+    },
+    {
+      "newId": "cup_and_saucer",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "americana": "poi_coffee_cup",
+      "maki": "cafe",
+      "osmcarto": "amenity/cafe",
+      "osmic": "eat-drink/cafe"
+    },
+    {
+      "newId": "curtains",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "curtains"
+    },
+    {
+      "newId": "cylinder",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "storage_tank"
+    },
+    {
+      "newId": "dagger",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "char": "🗡️",
+      "temaki": "dagger"
+    },
+    {
+      "newId": "daisy",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "flower-viewing",
+      "temaki": "florist"
+    },
+    {
+      "newId": "dam",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "dam",
+      "opentrailmap": [
+        "dam",
+        "dam-canoeable",
+        "dam-hazard"
+      ]
+    },
+    {
+      "newId": "dancer_with_sparkles",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "nightclub"
+    },
+    {
+      "newId": "deer_head",
+      "by": "@quincylvania",
+      "inspo": "deer_head_with_antlers"
+    },
+    {
+      "newId": "deer_head_with_antlers",
+      "src": "opentrailmap",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "opentrailmap": "game_land"
+    },
+    {
+      "newId": "deer_with_antlers",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "char": "🦌",
+      "nps": "deer-viewing"
+    },
+    {
+      "newId": "delicate_arch",
+      "src": "temaki",
+      "srcBy": "@jake-low",
+      "importBy": "@quincylvania",
+      "temaki": "natural_arch"
+    },
+    {
+      "newId": "desk_lamp",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "maki": "furniture",
+      "temaki": "desk_lamp"
+    },
+    {
+      "newId": "detergent_bottle",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "detergent_bottle"
+    },
+    {
+      "newId": "dharma_wheel",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": [
+        "☸️",
+        "☸"
+      ],
+      "maki": "religious-buddhist",
+      "osmcarto": "religion/buddhist",
+      "osmic": "religious/buddhist"
+    },
+    {
+      "newId": "diamond",
+      "by": "@quincylvania"
+    },
+    {
+      "newId": "diamond_outline",
+      "by": "@quincylvania",
+      "temaki": "diamond"
+    },
+    {
+      "newId": "diamond_tall",
+      "by": "@quincylvania",
+      "maki": "diamond"
+    },
+    {
+      "newId": "diamond_tall_outline",
+      "by": "@quincylvania"
+    },
+    {
+      "newId": "dice",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "osmcarto": "amenity/casino",
+      "temaki": "dice"
+    },
+    {
+      "newId": "diesel_train_on_railway_track",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "train_diesel"
+    },
+    {
+      "newId": "disc_golf_basket",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "disc_golf_basket"
+    },
+    {
+      "newId": "diver_above_water",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "diving",
+      "temaki": "diving"
+    },
+    {
+      "newId": "dog_sledder",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "dog-sledding"
+    },
+    {
+      "newId": "dog_wearing_collar",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "dog-park",
+      "nps": "pets-off-leash",
+      "opengemeenten": "Hond"
+    },
+    {
+      "newId": "dog_wearing_collar_in_shelter",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "nps": "kennel",
+      "temaki": "dog_shelter"
+    },
+    {
+      "newId": "dollar",
+      "by": "@quincylvania",
+      "char": [
+        "💲",
+        "$"
+      ],
+      "nps": "atm"
+    },
+    {
+      "newId": "dollar_swap_to_euro",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "osmcarto": "amenity/bureau_de_change"
+    },
+    {
+      "newId": "domed_tower",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "domed_tower"
+    },
+    {
+      "newId": "donut",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "char": "🍩",
+      "temaki": "donut"
+    },
+    {
+      "newId": "dot",
+      "by": "@quincylvania",
+      "americana": "place_dot",
+      "nps": "dot",
+      "temaki": "vertex"
+    },
+    {
+      "newId": "dot_outline",
+      "by": "@quincylvania",
+      "osmcarto": "natural/spring"
+    },
+    {
+      "newId": "dot_with_rays_up",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "viewpoint"
+    },
+    {
+      "newId": "downhill_skier",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "⛷️",
+      "maki": "skiing",
+      "nps": "downhill-skiing",
+      "temaki": "skiing"
+    },
+    {
+      "newId": "dress",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "char": "👗",
+      "temaki": "dress"
+    },
+    {
+      "newId": "drink_bottle_and_drink_cup_with_straw",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "osmcarto": "shop/beverages",
+      "osmic": "shop/beverages"
+    },
+    {
+      "newId": "drink_cup_with_straw",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "drink_cup"
+    },
+    {
+      "newId": "drink_cup_with_straw_and_boba",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "char": "🧋",
+      "temaki": "bubble_tea"
+    },
+    {
+      "newId": "droplet",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "💧",
+      "maki": "water"
+    },
+    {
+      "newId": "droplet_with_greek_cross",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "blood-bank"
+    },
+    {
+      "newId": "dumbbell",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "gym"
+    },
+    {
+      "newId": "dumping_ash_in_bin",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "ash-disposal"
+    },
+    {
+      "newId": "dvd_case",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "movie_rental"
+    },
+    {
+      "newId": "ear",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "char": "👂",
+      "healthicons": "body/ear",
+      "temaki": "ear"
+    },
+    {
+      "newId": "ear_atop_slash",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "assistive-listening-systems"
+    },
+    {
+      "newId": "ear_with_hearing_aid",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "char": "🦻",
+      "osmcarto": "shop/hearing_aids",
+      "temaki": "hearing_aid"
+    },
+    {
+      "newId": "egg",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "char": "🥚",
+      "temaki": "egg"
+    },
+    {
+      "newId": "electrical_circuit_and_bolt",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "power_circuit"
+    },
+    {
+      "newId": "electrical_current_transformer_and_bolt",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "power_ct"
+    },
+    {
+      "newId": "electrical_curved_circuit_breaker_and_bolt",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "power_cb"
+    },
+    {
+      "newId": "electrical_isolator_and_bolt",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "power_isolator"
+    },
+    {
+      "newId": "electrical_lightning_arrestor_and_bolt",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "power_la"
+    },
+    {
+      "newId": "electrical_square_circuit_breaker_and_bolt",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "power_cb2"
+    },
+    {
+      "newId": "electrical_switch_and_bolt",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "power_switch"
+    },
+    {
+      "newId": "electrical_transformer_and_bolt",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "power_transformer"
+    },
+    {
+      "newId": "elevator_rider",
+      "src": "https://raw.githubusercontent.com/nationalparkservice/symbol-library/89fe4d74d1017bba51bffab0eb458df084a21f82/src/standalone/elevator-black-14.svg",
+      "importBy": "@quincylvania"
+    },
+    {
+      "newId": "elevator_three_riders",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "elevator"
+    },
+    {
+      "newId": "entrance_station",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "entrance-station"
+    },
+    {
+      "newId": "envelope",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "✉️",
+      "americana": "poi_envelope",
+      "maki": "post",
+      "nps": "post-office",
+      "opengemeenten": "Bericht",
+      "openhistoricalmap": "post_office",
+      "osmcarto": "amenity/post_office",
+      "osmic": "amenity/post-office"
+    },
+    {
+      "newId": "envelope_in_slot",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "osmcarto": "amenity/post_box"
+    },
+    {
+      "newId": "escalator",
+      "by": "@quincylvania",
+      "inspo": "person_on_escalator"
+    },
+    {
+      "newId": "eye",
+      "by": "@quincylvania",
+      "char": "👁️"
+    },
+    {
+      "newId": "eye_outline",
+      "by": "@quincylvania",
+      "char": "👁️",
+      "healthicons": "body/eye"
+    },
+    {
+      "newId": "eyebrow",
+      "by": "@quincylvania",
+      "inspo": "eyebrow_and_eyelashes"
+    },
+    {
+      "newId": "eyebrow_and_eyelashes",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "osmcarto": "shop/beauty",
+      "osmic": "shop/beauty"
+    },
+    {
+      "newId": "eyeglasses",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "👓",
+      "maki": "optician",
+      "osmcarto": "shop/optician",
+      "osmic": "shop/optician"
+    },
+    {
+      "newId": "eyelashes",
+      "by": "@quincylvania",
+      "inspo": "eyebrow_and_eyelashes"
+    },
+    {
+      "newId": "family_restroom_symbol",
+      "by": "@quincylvania",
+      "nps": "family-restroom"
+    },
+    {
+      "newId": "fence",
+      "src": "temaki",
+      "srcBy": [
+        "@RudyTheDev",
+        "@bhousel"
+      ],
+      "importBy": "@quincylvania",
+      "temaki": "guard_rail"
+    },
+    {
+      "newId": "ferris_wheel",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "🎡",
+      "maki": "amusement-park"
+    },
+    {
+      "newId": "ferryboat",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "maki": "ferry",
+      "opentrailmap": "ferry",
+      "osmic": "transport/ferry",
+      "temaki": "ferry"
+    },
+    {
+      "newId": "field_hockey_stick",
+      "by": "@quincylvania",
+      "inspo": "field_hockey_stick_with_ball"
+    },
+    {
+      "newId": "field_hockey_stick_with_ball",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "char": "🏑",
+      "temaki": "field_hockey"
+    },
+    {
+      "newId": "fighter_jet_plane",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "fighter_jet"
+    },
+    {
+      "newId": "file_box",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "storage"
+    },
+    {
+      "newId": "fillet_knife",
+      "by": "@quincylvania",
+      "inspo": "fillet_knife_and_fish"
+    },
+    {
+      "newId": "fillet_knife_and_fish",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "fish-cleaning",
+      "temaki": "fish_cleaning"
+    },
+    {
+      "newId": "film",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "osmcarto": "amenity/cinema"
+    },
+    {
+      "newId": "film_and_optical_disc",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "osmcarto": "shop/video"
+    },
+    {
+      "newId": "film_movie_projector",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "📽️",
+      "maki": "cinema"
+    },
+    {
+      "newId": "fingernail_polished",
+      "src": "temaki",
+      "srcBy": [
+        "@quincylvania",
+        "@bhousel"
+      ],
+      "importBy": "@quincylvania",
+      "temaki": "polished_nail"
+    },
+    {
+      "newId": "fire",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "🔥",
+      "maki": "fire-station",
+      "openhistoricalmap": "fire_station",
+      "osmcarto": "amenity/firestation",
+      "osmic": "emergency/fire-station"
+    },
+    {
+      "newId": "fire_extinguisher",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "char": "🧯",
+      "nps": "fire-extinguisher"
+    },
+    {
+      "newId": "fish",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "char": "🐟",
+      "osmcarto": "shop/seafood"
+    },
+    {
+      "newId": "fish_and_hook",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "nps": "fishing",
+      "osmcarto": "leisure/fishing"
+    },
+    {
+      "newId": "fish_and_hook_under_ice",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "ice-fishing",
+      "temaki": "ice_fishing"
+    },
+    {
+      "newId": "fish_jumping_up_cascade",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "nps": "fish-ladder",
+      "temaki": "fish_ladder"
+    },
+    {
+      "newId": "fishes",
+      "by": "@quincylvania",
+      "nps": "fish-hatchery"
+    },
+    {
+      "newId": "flag",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "embassy",
+      "nps": "flagpole",
+      "opengemeenten": "Vlag",
+      "osmcarto": "office/embassy",
+      "osmic": "administration/embassy"
+    },
+    {
+      "newId": "flag_checkered",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "🏁",
+      "maki": "racetrack"
+    },
+    {
+      "newId": "flag_over_railway_track",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "rail_flag"
+    },
+    {
+      "newId": "flash_camera",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "osmcarto": "shop/photo"
+    },
+    {
+      "newId": "flat_coin",
+      "by": "@quincylvania",
+      "inspo": "https://raw.githubusercontent.com/rapideditor/temaki/5583986d633e4ee1ba2b62defdbcd0bf62825e73/icons/vending_flat_coin.svg"
+    },
+    {
+      "newId": "floor_lamp",
+      "by": "@quincylvania",
+      "inspo": "https://raw.githubusercontent.com/openstreetmap-carto/openstreetmap-carto/40820143374b5550fb294cfc754db8ca662094b0/symbols/shop/interior_decoration.svg"
+    },
+    {
+      "newId": "flower_boquette",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "💐",
+      "maki": "florist"
+    },
+    {
+      "newId": "fork",
+      "by": "@quincylvania",
+      "inspo": "fork_and_knife"
+    },
+    {
+      "newId": "fork_and_knife",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "🍴",
+      "maki": "restaurant",
+      "nps": "food-service",
+      "openhistoricalmap": "restaurant"
+    },
+    {
+      "newId": "fork_and_sausage",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "restaurant-bbq"
+    },
+    {
+      "newId": "fort",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "osmcarto": "historic/fort",
+      "osmic": "tourism/fort"
+    },
+    {
+      "newId": "fortress",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "osmcarto": "historic/fortress",
+      "osmic": "tourism/castle-fortress"
+    },
+    {
+      "newId": "fountain",
+      "by": "@quincylvania",
+      "inspo": "fountain_from_water"
+    },
+    {
+      "newId": "fountain_from_fountain_basin",
+      "by": "@quincylvania",
+      "inspo": "fountain_from_water",
+      "char": "⛲",
+      "osmcarto": "amenity/fountain"
+    },
+    {
+      "newId": "fountain_from_water",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "osmic": "outdoor/fountain",
+      "temaki": "fountain"
+    },
+    {
+      "newId": "freight_car",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "freight_car"
+    },
+    {
+      "newId": "game_controller_with_wire",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "gaming",
+      "osmcarto": "shop/video_games"
+    },
+    {
+      "newId": "garage",
+      "by": "@quincylvania",
+      "inspo": "garage_and_key"
+    },
+    {
+      "newId": "garage_and_key",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "storage_rental"
+    },
+    {
+      "newId": "gas_flame",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "gas"
+    },
+    {
+      "newId": "gasoline_pump",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "⛽",
+      "americana": "poi_fuel",
+      "maki": "fuel",
+      "nps": "gas-station",
+      "openhistoricalmap": "fuel",
+      "osmcarto": "amenity/fuel",
+      "osmic": "transport/fuel"
+    },
+    {
+      "newId": "gate",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "osmcarto": "barrier/gate",
+      "temaki": "gate"
+    },
+    {
+      "newId": "gate_tall",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "tall_gate"
+    },
+    {
+      "newId": "gavel_with_sound_block",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "opengemeenten": "BezwaarEnBeroep",
+      "temaki": "courthouse"
+    },
+    {
+      "newId": "gazebo",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "landmark"
+    },
+    {
+      "newId": "geyser",
+      "by": "@quincylvania",
+      "inspo": "geyser_from_ground"
+    },
+    {
+      "newId": "geyser_from_ground",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "geyser",
+      "temaki": "geyser_from_ground"
+    },
+    {
+      "newId": "giftwrapped_box",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "🎁",
+      "maki": "gift",
+      "nps": "souvenir-shop",
+      "osmcarto": "shop/gift",
+      "osmic": "shop/gift"
+    },
+    {
+      "newId": "giraffe",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "char": "🦒",
+      "temaki": "zoo"
+    },
+    {
+      "newId": "globe",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "globe"
+    },
+    {
+      "newId": "goggles",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "char": "🥽",
+      "temaki": "tanning2"
+    },
+    {
+      "newId": "golf_cart",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "golf_cart"
+    },
+    {
+      "newId": "golf_green",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "char": "⛳️",
+      "temaki": "golf_green"
+    },
+    {
+      "newId": "golfer",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "🏌️",
+      "maki": "golf",
+      "nps": "golfing"
+    },
+    {
+      "newId": "golfer_and_golf_pin",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "osmcarto": "leisure/golf"
+    },
+    {
+      "newId": "golfer_and_windmill",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "osmcarto": "leisure/miniature_golf"
+    },
+    {
+      "newId": "gown",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "gown"
+    },
+    {
+      "newId": "grapes",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "char": "🍇",
+      "temaki": "grapes"
+    },
+    {
+      "newId": "grass",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "opentrailmap": "grassland_reserve",
+      "temaki": "grass"
+    },
+    {
+      "newId": "grass_in_water",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "wetland"
+    },
+    {
+      "newId": "gravestone",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "cemetery"
+    },
+    {
+      "newId": "grecian_vase",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "char": "🏺",
+      "openhistoricalmap": "urn",
+      "osmcarto": "historic/archaeological_site",
+      "osmic": "tourism/archaeological-site"
+    },
+    {
+      "newId": "greek_cross",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "americana": "poi_health_cross",
+      "maki": "hospital",
+      "nps": "first-aid",
+      "openhistoricalmap": "hospital",
+      "osmcarto": "amenity/hospital",
+      "osmic": "health/hospital"
+    },
+    {
+      "newId": "guidepost",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "osmcarto": "tourism/guidepost",
+      "osmic": "outdoor/guidepost"
+    },
+    {
+      "newId": "guyed_mast",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "osmcarto": "man_made/mast",
+      "temaki": "mast"
+    },
+    {
+      "newId": "guyed_mast_with_antenna_array",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "mast_communication"
+    },
+    {
+      "newId": "hair_dryer",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "hair_care"
+    },
+    {
+      "newId": "hammer",
+      "by": "@quincylvania",
+      "inspo": "wrench_and_hammer",
+      "char": "🔨"
+    },
+    {
+      "newId": "hammer_and_inverted_shoe",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "openhistoricalmap": "shoemaker",
+      "temaki": "hammer_shoe"
+    },
+    {
+      "newId": "hand",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "char": "✋",
+      "temaki": "hand"
+    },
+    {
+      "newId": "hand_holding_heart",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "social_facility"
+    },
+    {
+      "newId": "hand_holding_service_tray",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "catering"
+    },
+    {
+      "newId": "hand_reaching_down",
+      "by": "@quincylvania",
+      "inspo": "hand_reaching_down_toward_rough_surface"
+    },
+    {
+      "newId": "hand_reaching_down_toward_rough_surface",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "tactile-exhibit"
+    },
+    {
+      "newId": "hand_with_eye",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "psychic"
+    },
+    {
+      "newId": "handled_bowl_with_steam",
+      "src": "temaki",
+      "srcBy": "@novolife",
+      "importBy": "@quincylvania",
+      "temaki": "hotpot"
+    },
+    {
+      "newId": "hands_sign_language_interpretation",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "healthicons": "symbols/american-sign-language",
+      "nps": "sign-language-interpretation"
+    },
+    {
+      "newId": "handwheel",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "wheel"
+    },
+    {
+      "newId": "hangar",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "hangar"
+    },
+    {
+      "newId": "hanging_rail_transit_vehicle",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "hanging_rail"
+    },
+    {
+      "newId": "hanging_sign_with_house",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "real_estate_agency"
+    },
+    {
+      "newId": "hard_candy_in_wrapper",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "confectionery"
+    },
+    {
+      "newId": "headphones_with_info_i",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "osmcarto": "tourism/audioguide"
+    },
+    {
+      "newId": "heart",
+      "by": "@quincylvania",
+      "char": [
+        "❤️",
+        "💟",
+        "❤︎"
+      ],
+      "healthicons": "symbols/heart",
+      "maki": "heart",
+      "opengemeenten": "Levensloop",
+      "temaki": "heart",
+      "viglino": "princesse/svg/coeur"
+    },
+    {
+      "newId": "heart_outine_with_top_left_quarter",
+      "by": "@quincylvania"
+    },
+    {
+      "newId": "heart_outline",
+      "by": "@quincylvania"
+    },
+    {
+      "newId": "heart_outline_with_left_half",
+      "by": "@quincylvania"
+    },
+    {
+      "newId": "heart_outline_with_left_half_and_bottom_right_quarter",
+      "by": "@quincylvania"
+    },
+    {
+      "newId": "heart_with_bolt",
+      "by": "@quincylvania",
+      "healthicons": "devices/defibrillator",
+      "nps": "aed"
+    },
+    {
+      "newId": "heart_with_crack",
+      "by": "@quincylvania",
+      "char": "💔"
+    },
+    {
+      "newId": "heart_with_ecg_line",
+      "by": "@quincylvania",
+      "inspo": "https://raw.githubusercontent.com/mapbox/maki/8a3337e06e0919e102c8f6f8976b8e9e6ccb90ab/icons/defibrillator.svg",
+      "healthicons": [
+        "symbols/cardiogram",
+        "symbols/heart-cardiogram"
+      ],
+      "maki": "defibrillator"
+    },
+    {
+      "newId": "heart_with_greek_cross",
+      "by": "@quincylvania"
+    },
+    {
+      "newId": "heavy_six_point_asterisk",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "asterisk"
+    },
+    {
+      "newId": "hedge",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "hedge"
+    },
+    {
+      "newId": "height_restrictor",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "height_restrictor"
+    },
+    {
+      "newId": "helicopter",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "🚁",
+      "healthicons": "vehicles/helicopter",
+      "maki": "heliport",
+      "osmic": "transport/heliport"
+    },
+    {
+      "newId": "horn_cleat",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "horn_cleat"
+    },
+    {
+      "newId": "horse_in_shelter",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "nps": "stable",
+      "temaki": "horse_shelter"
+    },
+    {
+      "newId": "horse_racer",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "🏇",
+      "maki": "racetrack-horse"
+    },
+    {
+      "newId": "horseshoe",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "horseshoe"
+    },
+    {
+      "newId": "horseshoe_with_stake",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "horseshoes"
+    },
+    {
+      "newId": "hot_dog_with_mustard",
+      "by": "@quincylvania",
+      "char": "🌭"
+    },
+    {
+      "newId": "house_and_industrial_building_and_lowrise_building",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "landuse"
+    },
+    {
+      "newId": "house_and_trees_on_hill_in_water",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "island_trees_building"
+    },
+    {
+      "newId": "house_with_chimney",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "🏠",
+      "maki": "home"
+    },
+    {
+      "newId": "house_with_flag",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "ranger-station",
+      "nps": "ranger-station",
+      "opentrailmap": "ranger_station"
+    },
+    {
+      "newId": "houseboat_on_water",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "houseboat"
+    },
+    {
+      "newId": "hunting_stand",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "osmcarto": "amenity/hunting_stand",
+      "osmic": "outdoor/hunting-stand",
+      "temaki": "hunting_blind"
+    },
+    {
+      "newId": "hydrant",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "openhistoricalmap": "fire_hydrant",
+      "temaki": "fire_hydrant"
+    },
+    {
+      "newId": "ice_cream_on_cone",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "ice-cream",
+      "nps": "ice-cream",
+      "osmcarto": "amenity/ice_cream",
+      "osmic": "shop/ice-cream"
+    },
+    {
+      "newId": "ice_skater",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "ice-skating",
+      "temaki": "ice_skating"
+    },
+    {
+      "newId": "icicles",
+      "by": "@quincylvania",
+      "inspo": "https://raw.githubusercontent.com/nationalparkservice/symbol-library/89fe4d74d1017bba51bffab0eb458df084a21f82/src/standalone/ice-black-30.svg"
+    },
+    {
+      "newId": "inclined_information_panel",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "interpretive-exhibit"
+    },
+    {
+      "newId": "industrial_building",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "industry"
+    },
+    {
+      "newId": "info_i",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "ℹ️",
+      "healthicons": "symbols/info",
+      "maki": "information",
+      "nps": "information",
+      "opengemeenten": "Informatie",
+      "openhistoricalmap": "information",
+      "osmic": "tourism/information"
+    },
+    {
+      "newId": "inline_skater",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "in-line-skating",
+      "temaki": "inline_skating"
+    },
+    {
+      "newId": "inscribed_memorial_stone",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "osmcarto": "historic/memorial",
+      "osmic": "amenity/cemetery"
+    },
+    {
+      "newId": "inscribed_stone",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "osmcarto": "historic/stone"
+    },
+    {
+      "newId": "international_wheelchair_symbol",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "wheelchair-accessible",
+      "opengemeenten": "Rolstoel",
+      "temaki": "wheelchair"
+    },
+    {
+      "newId": "jail_door",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "prison"
+    },
+    {
+      "newId": "japanese_teacup_with_steam",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "teahouse"
+    },
+    {
+      "newId": "jar",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "char": "🫙",
+      "osmcarto": "shop/deli"
+    },
+    {
+      "newId": "jeep",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "four-wheel-drive-road"
+    },
+    {
+      "newId": "jet_plane_front",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "jetplane_front"
+    },
+    {
+      "newId": "jet_skier_on_water",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "personal-watercraft",
+      "temaki": "jet_skiing"
+    },
+    {
+      "newId": "jewel",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "char": "💎",
+      "osmic": "shop/jewellery",
+      "temaki": "jewelry_store"
+    },
+    {
+      "newId": "jp_castle",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "castle-JP"
+    },
+    {
+      "newId": "jp_cemetery",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "cemetery-JP"
+    },
+    {
+      "newId": "jp_college",
+      "src": "https://raw.githubusercontent.com/mapbox/maki/96e8b4c5941d687ddf0fde527ad54dde5559eef2/icons/college-JP.svg",
+      "importBy": "@quincylvania"
+    },
+    {
+      "newId": "jp_ferry",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "ferry-JP"
+    },
+    {
+      "newId": "jp_fire_station",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "fire-station-JP"
+    },
+    {
+      "newId": "jp_hospital",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "hospital-JP"
+    },
+    {
+      "newId": "jp_hot_spring",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "hot-spring"
+    },
+    {
+      "newId": "jp_landmark",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "landmark-JP"
+    },
+    {
+      "newId": "jp_lighthouse",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "lighthouse-JP"
+    },
+    {
+      "newId": "jp_monument",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "monument-JP"
+    },
+    {
+      "newId": "jp_police",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "police-JP"
+    },
+    {
+      "newId": "jp_post",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "post-JP"
+    },
+    {
+      "newId": "jp_school",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": [
+        "school-JP",
+        "college-JP"
+      ]
+    },
+    {
+      "newId": "jug_and_apple",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "store"
+    },
+    {
+      "newId": "junk_car",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "junk_car"
+    },
+    {
+      "newId": "kayaker_on_water",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "kayaking",
+      "temaki": "kayaking"
+    },
+    {
+      "newId": "kerb_flush",
+      "by": "@quincylvania"
+    },
+    {
+      "newId": "kerb_flush_under_shoe",
+      "by": "@quincylvania",
+      "inspo": [
+        "kerb_flush",
+        "shoe"
+      ]
+    },
+    {
+      "newId": "kerb_lowered",
+      "by": "@quincylvania"
+    },
+    {
+      "newId": "kerb_lowered_under_shoe",
+      "by": "@quincylvania",
+      "inspo": [
+        "kerb_lowered",
+        "shoe"
+      ]
+    },
+    {
+      "newId": "kerb_raised",
+      "by": "@quincylvania"
+    },
+    {
+      "newId": "kerb_raised_under_shoe",
+      "by": "@quincylvania",
+      "inspo": [
+        "kerb_raised",
+        "shoe"
+      ]
+    },
+    {
+      "newId": "kerb_rolled",
+      "by": "temaki"
+    },
+    {
+      "newId": "kerb_rolled_under_shoe",
+      "by": "@quincylvania",
+      "inspo": [
+        "kerb_rolled",
+        "shoe"
+      ]
+    },
+    {
+      "newId": "key",
+      "by": "@quincylvania",
+      "inspo": "bicycle_and_key",
+      "char": "🔑"
+    },
+    {
+      "newId": "keyhole",
+      "by": "@quincylvania",
+      "inspo": "locked_lock_with_keyhole"
+    },
+    {
+      "newId": "khanda",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "char": "🪯",
+      "osmcarto": "religion/sikhist",
+      "osmic": "religious/sikhist",
+      "temaki": "sikhism"
+    },
+    {
+      "newId": "kids_train_on_railway_track",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "train_kids"
+    },
+    {
+      "newId": "kitchen_sink",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "kitchen_sink"
+    },
+    {
+      "newId": "knife",
+      "by": "@quincylvania",
+      "inspo": "fork_and_knife"
+    },
+    {
+      "newId": "lantern",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "lighthouse"
+    },
+    {
+      "newId": "laptop",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "char": "💻",
+      "openhistoricalmap": "computer",
+      "osmcarto": "shop/computer",
+      "osmic": "shop/computer"
+    },
+    {
+      "newId": "latrine",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "latrine"
+    },
+    {
+      "newId": "lattice_power_tower",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "power_tower"
+    },
+    {
+      "newId": "lattice_tower_with_ball_tip_antenna_on_ground_with_beams",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "communications-tower"
+    },
+    {
+      "newId": "lattice_tower_with_lookout_deck",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "nps": "lookout-tower",
+      "osmcarto": "man_made/tower_observation"
+    },
+    {
+      "newId": "lattice_tower_with_observation_deck_on_ground",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "observation-tower"
+    },
+    {
+      "newId": "leaf",
+      "src": "opentrailmap",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "opengemeenten": "BladerenOpruimen",
+      "opentrailmap": "nature_reserve"
+    },
+    {
+      "newId": "leafless_tree",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "char": "🪾",
+      "temaki": "tree_leafless"
+    },
+    {
+      "newId": "letter_box_us",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "char": "📫",
+      "temaki": "letter_box"
+    },
+    {
+      "newId": "life_jacket",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "life-jackets"
+    },
+    {
+      "newId": "lift_gate",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "lift_gate"
+    },
+    {
+      "newId": "lift_gate_lowered",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "lift-gate",
+      "osmcarto": "barrier/lift_gate"
+    },
+    {
+      "newId": "lightbulb",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "char": "💡",
+      "temaki": [
+        "bulb",
+        "bulb2",
+        "bulb3"
+      ]
+    },
+    {
+      "newId": "lighthouse",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "lighthouse",
+      "osmcarto": "man_made/lighthouse"
+    },
+    {
+      "newId": "lion",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "zoo"
+    },
+    {
+      "newId": "lips",
+      "by": "@quincylvania",
+      "inspo": "lips_and_lipstick",
+      "char": "👄"
+    },
+    {
+      "newId": "lips_and_lipstick",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "lipstick"
+    },
+    {
+      "newId": "lipstick",
+      "by": "@quincylvania",
+      "inspo": "lips_and_lipstick",
+      "char": "💄"
+    },
+    {
+      "newId": "local_transit_vehicle",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "transit"
+    },
+    {
+      "newId": "locked_lock",
+      "by": "@quincylvania",
+      "inspo": "locked_lock_with_keyhole"
+    },
+    {
+      "newId": "locked_lock_with_keyhole",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "char": "🔒",
+      "temaki": "lock"
+    },
+    {
+      "newId": "lockers_terminal",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "vending_lockers"
+    },
+    {
+      "newId": "lounger",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "lounger"
+    },
+    {
+      "newId": "low_mounted_beam",
+      "by": "@quincylvania",
+      "inspo": "person_balancing_on_low_mounted_beam"
+    },
+    {
+      "newId": "low_shrub",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "shrub_low"
+    },
+    {
+      "newId": "lowrise_building",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "building"
+    },
+    {
+      "newId": "lowrise_building_and_tree_on_ground",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "residential-community"
+    },
+    {
+      "newId": "magnifying_glass_for_search_ui",
+      "by": "@quincylvania"
+    },
+    {
+      "newId": "manhole_cover",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "manhole"
+    },
+    {
+      "newId": "manhole_cover_with_bolt",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "power_manhole"
+    },
+    {
+      "newId": "manhole_cover_with_cable",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "cable_manhole"
+    },
+    {
+      "newId": "manhole_cover_with_droplet",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "water_manhole"
+    },
+    {
+      "newId": "manhole_cover_with_gas_flame",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "gas_manhole"
+    },
+    {
+      "newId": "manhole_cover_with_hydrant",
+      "src": "temaki",
+      "srcBy": [
+        "@qugebert",
+        "@bhousel"
+      ],
+      "importBy": "@quincylvania",
+      "temaki": "fire_hydrant_underground"
+    },
+    {
+      "newId": "manhole_cover_with_sewage_pipe_cross_section",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "waste_manhole"
+    },
+    {
+      "newId": "manicured_grass",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "lawn"
+    },
+    {
+      "newId": "manor",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "osmcarto": "historic/manor",
+      "osmic": "tourism/castle-manor"
+    },
+    {
+      "newId": "manufactured_home",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "manufactured_home"
+    },
+    {
+      "newId": "map_outline",
+      "by": "@quincylvania",
+      "osmcarto": "tourism/map"
+    },
+    {
+      "newId": "map_outline_with_info_i",
+      "by": "@quincylvania"
+    },
+    {
+      "newId": "map_outline_with_swap_arrows",
+      "by": "@quincylvania"
+    },
+    {
+      "newId": "map_pin",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "marker"
+    },
+    {
+      "newId": "map_pin_outline",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "marker-stroked"
+    },
+    {
+      "newId": "map_pin_with_dot",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "healthicons": "symbols/geo-location",
+      "temaki": "pin"
+    },
+    {
+      "newId": "marae",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "marae"
+    },
+    {
+      "newId": "market_stall",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "opengemeenten": "KopenEnVerkopen",
+      "osmcarto": "shop/marketplace",
+      "osmic": "shop/kiosk"
+    },
+    {
+      "newId": "maze",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "maze"
+    },
+    {
+      "newId": "meat",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "openhistoricalmap": "butcher",
+      "temaki": "meat"
+    },
+    {
+      "newId": "medal_ribbon",
+      "by": "@quincylvania",
+      "inspo": "medal_ribbon_with_star"
+    },
+    {
+      "newId": "medal_ribbon_with_anchor",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "anchor_medal"
+    },
+    {
+      "newId": "medal_ribbon_with_star",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "char": "🎖️",
+      "temaki": "military"
+    },
+    {
+      "newId": "megalith",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "ruins"
+    },
+    {
+      "newId": "mens_restroom_symbol",
+      "by": "@quincylvania",
+      "char": "🚹",
+      "healthicons": "people/man",
+      "nps": "mens-restroom"
+    },
+    {
+      "newId": "microphone",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "🎤",
+      "maki": "karaoke"
+    },
+    {
+      "newId": "microscope",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "char": "🔬",
+      "healthicons": "devices/microscope",
+      "nps": "young-scientist-program"
+    },
+    {
+      "newId": "milestone",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "milestone"
+    },
+    {
+      "newId": "military_police_officer_with_stop_arm",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "military_checkpoint"
+    },
+    {
+      "newId": "milk_churn",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "milk_jug"
+    },
+    {
+      "newId": "mineshaft_cage",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "mineshaft_cage"
+    },
+    {
+      "newId": "mineshaft_profile",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "mineshaft_profile"
+    },
+    {
+      "newId": "mobile_phone_with_keypad_and_antenna",
+      "by": "@quincylvania",
+      "maki": "mobile-phone"
+    },
+    {
+      "newId": "mobile_phone_with_keypad_and_antenna_and_bolt",
+      "by": "@quincylvania",
+      "nps": "mobile-device-charging"
+    },
+    {
+      "newId": "mobile_phone_with_touchscreen_and_antenna",
+      "by": "@quincylvania",
+      "openhistoricalmap": "mobile_phone",
+      "osmcarto": "shop/mobile_phone",
+      "osmic": "shop/mobile-phone"
+    },
+    {
+      "newId": "mobile_phone_with_touchscreen_and_antenna_and_bolt",
+      "by": "@quincylvania"
+    },
+    {
+      "newId": "molar_tooth",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "🦷",
+      "healthicons": "body/tooth",
+      "maki": "dentist",
+      "openhistoricalmap": "dentist",
+      "osmcarto": "amenity/dentist",
+      "osmic": "health/dentist"
+    },
+    {
+      "newId": "monopod_antenna_with_beams",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "antenna"
+    },
+    {
+      "newId": "monorail_transit_vehicle",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "monorail"
+    },
+    {
+      "newId": "mortar_and_pestle_with_greek_cross",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "pharmacy"
+    },
+    {
+      "newId": "motor_scooter",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "🛵",
+      "maki": "scooter"
+    },
+    {
+      "newId": "motorboat",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "char": "🚤",
+      "temaki": "boat"
+    },
+    {
+      "newId": "motorboat_and_key",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "osmcarto": "amenity/boat_rental",
+      "temaki": "boat_rental"
+    },
+    {
+      "newId": "motorboat_and_wrench",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "boat_repair"
+    },
+    {
+      "newId": "motorboat_on_ramp",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "slipway",
+      "osmcarto": "leisure/slipway"
+    },
+    {
+      "newId": "motorboat_on_water",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "boat_floating"
+    },
+    {
+      "newId": "motorboater_on_water",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": [
+        "boating",
+        "motorboating"
+      ],
+      "temaki": "boating"
+    },
+    {
+      "newId": "motorcycle",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "char": "🏍️",
+      "openhistoricalmap": "motorcycle",
+      "osmcarto": "shop/motorcycle",
+      "temaki": "motorcycle"
+    },
+    {
+      "newId": "motorcycle_and_key",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "motorcycle_rental"
+    },
+    {
+      "newId": "motorcycle_and_wrench",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "osmcarto": "shop/motorcycle_repair",
+      "temaki": "motorcycle_repair"
+    },
+    {
+      "newId": "motorcycle_in_parking_structure",
+      "by": "@quincylvania",
+      "inspo": [
+        "motorcycle",
+        "car_in_parking_structure"
+      ]
+    },
+    {
+      "newId": "motorcycle_on_parking_line",
+      "by": "@quincylvania",
+      "inspo": [
+        "motorcycle",
+        "car_on_parking_line"
+      ],
+      "temaki": "motorcycle_parked"
+    },
+    {
+      "newId": "mountain",
+      "by": "@quincylvania",
+      "inspo": "mountain_with_greek_cross",
+      "char": "⛰️",
+      "osmic": "nature/peak"
+    },
+    {
+      "newId": "mountain_with_greek_cross",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "mountain_cross"
+    },
+    {
+      "newId": "mountain_with_heavy_six_point_asterisk",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "mountain_asterisk"
+    },
+    {
+      "newId": "mountaineer_with_backpack_climbing_cliff",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "climbing",
+      "temaki": "climbing"
+    },
+    {
+      "newId": "mountains_and_lake",
+      "src": "opentrailmap",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "opentrailmap": "wilderness_preserve"
+    },
+    {
+      "newId": "mounted_scope",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "spotting_scope"
+    },
+    {
+      "newId": "mounted_slotted_dispenser_with_dog_wearing_collar",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "vending_pet_waste"
+    },
+    {
+      "newId": "music_note_with_optical_disc",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "osmcarto": "shop/music"
+    },
+    {
+      "newId": "music_notes_sixteenth",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "music"
+    },
+    {
+      "newId": "needle",
+      "by": "@quincylvania",
+      "inspo": "needle_and_spool_of_thread"
+    },
+    {
+      "newId": "needle_and_spool_of_thread",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "needle_and_spool"
+    },
+    {
+      "newId": "newspaper",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "char": "📰",
+      "opengemeenten": "Actueel",
+      "osmcarto": "shop/newsagent",
+      "osmic": "shop/news"
+    },
+    {
+      "newId": "newspaper_box_with_newspaper",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "vending_newspaper"
+    },
+    {
+      "newId": "no_entry",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "⛔️",
+      "maki": "roadblock"
+    },
+    {
+      "newId": "noodle_bowl_and_chopsticks_with_noodles",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "restaurant-noodle"
+    },
+    {
+      "newId": "obelisk",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "osmcarto": "historic/obelisk",
+      "temaki": "obelisk"
+    },
+    {
+      "newId": "obelisk_on_plinth",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "monument",
+      "nps": "monument",
+      "osmcarto": "historic/monument",
+      "osmic": "tourism/monument"
+    },
+    {
+      "newId": "observatory_dome",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "osmcarto": "man_made/telescope_dome"
+    },
+    {
+      "newId": "octagon",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "char": "🛑",
+      "temaki": "stop"
+    },
+    {
+      "newId": "office_building_with_flag",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "embassy"
+    },
+    {
+      "newId": "officer_with_stop_arm",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "checkpoint"
+    },
+    {
+      "newId": "om",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "char": "🕉️",
+      "openhistoricalmap": "hindu",
+      "osmcarto": "religion/hinduist",
+      "osmic": "religious/hinduist",
+      "temaki": "hinduism"
+    },
+    {
+      "newId": "open_book",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "📖",
+      "maki": "library",
+      "openhistoricalmap": "library",
+      "osmcarto": "amenity/library",
+      "osmic": "amenity/library"
+    },
+    {
+      "newId": "ordnance_survey_benchmark",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "os_benchmark"
+    },
+    {
+      "newId": "paifang",
+      "src": "temaki",
+      "srcBy": "@novolife",
+      "importBy": "@quincylvania",
+      "temaki": "paifang"
+    },
+    {
+      "newId": "paint_roller",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "maki": "paint",
+      "osmcarto": "shop/paint"
+    },
+    {
+      "newId": "palace",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "osmcarto": "historic/palace",
+      "osmic": "tourism/castle-palace"
+    },
+    {
+      "newId": "palette",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "char": "🎨",
+      "openhistoricalmap": "arts_centre",
+      "osmcarto": "shop/art"
+    },
+    {
+      "newId": "palette_with_music_note",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "osmcarto": "amenity/arts_centre"
+    },
+    {
+      "newId": "palm_tree",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "char": "🌴",
+      "temaki": "tree_palm"
+    },
+    {
+      "newId": "paper_and_pencil",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "school"
+    },
+    {
+      "newId": "paperclip",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "char": "📎",
+      "osmcarto": "shop/stationery"
+    },
+    {
+      "newId": "parking_line",
+      "by": "@quincylvania",
+      "inspo": "car_on_parking_line"
+    },
+    {
+      "newId": "parking_p",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "🅿️",
+      "americana": "poi_p",
+      "maki": "parking",
+      "nps": "parking",
+      "osmcarto": [
+        "amenity/parking",
+        "amenity/parking_subtle"
+      ],
+      "osmic": "transport/parking-car"
+    },
+    {
+      "newId": "parking_p_under_roof",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "parking-garage",
+      "osmic": "transport/parking-garage-car"
+    },
+    {
+      "newId": "parking_p_with_parking_meter",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "parking-paid"
+    },
+    {
+      "newId": "parking_stall_markings",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "parking_space"
+    },
+    {
+      "newId": "parking_stall_markings_with_person_in_wheelchair",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "accessible_space"
+    },
+    {
+      "newId": "parking_structure",
+      "by": "@quincylvania",
+      "inspo": "car_in_parking_structure"
+    },
+    {
+      "newId": "pawprint",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "maki": "veterinary",
+      "osmcarto": "shop/pet",
+      "osmic": "shop/pet",
+      "temaki": "pet_store"
+    },
+    {
+      "newId": "pawprint_with_greek_cross",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "osmcarto": "amenity/veterinary",
+      "osmic": "health/veterinary",
+      "temaki": "veterinary_care"
+    },
+    {
+      "newId": "pedal_boater_on_water",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "paddle-boating"
+    },
+    {
+      "newId": "pedestrian",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "char": "🚶",
+      "healthicons": "exercise/walking",
+      "nps": "walking",
+      "temaki": "pedestrian"
+    },
+    {
+      "newId": "pedestrian_and_cyclist",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "pedestrian_and_cyclist"
+    },
+    {
+      "newId": "pedestrian_and_cyclist_on_crosswalk",
+      "src": "temaki",
+      "srcBy": "@hikemaniac",
+      "importBy": "@quincylvania",
+      "temaki": "ped_cyclist_crosswalk"
+    },
+    {
+      "newId": "pedestrian_between_walls",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "pedestrian_walled"
+    },
+    {
+      "newId": "pedestrian_holding_shopping_bags",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "shopping_mall"
+    },
+    {
+      "newId": "pedestrian_on_crosswalk",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "nps": "pedestrian-crossing",
+      "temaki": "pedestrian_crosswalk"
+    },
+    {
+      "newId": "pedestrian_under_icy_eave",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "watch-for-falling-ice"
+    },
+    {
+      "newId": "pedestrian_using_white_cane",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "char": "🧑‍🦯",
+      "nps": "low-vision-access",
+      "temaki": "blind"
+    },
+    {
+      "newId": "pedestrian_wearing_backpack_holding_hiking_pole",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "nps": "trailhead",
+      "opentrailmap": "trailhead",
+      "osmcarto": "shop/outdoor"
+    },
+    {
+      "newId": "pedestrian_wearing_backpack_holding_hiking_pole_under_roof",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "osmcarto": "tourism/alpinehut"
+    },
+    {
+      "newId": "pencil_and_apple",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "school"
+    },
+    {
+      "newId": "pencil_bottom_left_to_square_outline",
+      "by": "@quincylvania"
+    },
+    {
+      "newId": "people_and_person_pointing",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "guided-tours"
+    },
+    {
+      "newId": "people_sitting_on_seesaw",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "openhistoricalmap": "playground",
+      "osmcarto": "leisure/playground",
+      "osmic": "amenity/playground",
+      "temaki": "seesaw"
+    },
+    {
+      "newId": "perfume_bottle_with_spray",
+      "src": "temaki",
+      "srcBy": "@bhousel",
+      "importBy": "@quincylvania",
+      "osmcarto": "shop/perfumery",
+      "temaki": "perfume"
+    },
+    {
+      "newId": "person_aiming_archery_bow",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "archery",
+      "temaki": "archery"
+    },
+    {
+      "newId": "person_aiming_rifle",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "hunting"
+    },
+    {
+      "newId": "person_balancing",
+      "by": "@quincylvania",
+      "inspo": "person_balancing_on_low_mounted_beam"
+    },
+    {
+      "newId": "person_balancing_on_low_mounted_beam",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "balance_beam"
+    },
+    {
+      "newId": "person_behind_barred_window",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "osmcarto": "amenity/prison",
+      "osmic": "administration/prison"
+    },
+    {
+      "newId": "person_boarding",
+      "by": "@quincylvania",
+      "inspo": "person_boarding_bus"
+    },
+    {
+      "newId": "person_boarding_aerial_gondola",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "board_gondola_lift"
+    },
+    {
+      "newId": "person_boarding_bullet_train_on_railway_track",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "board_train_bullet"
+    },
+    {
+      "newId": "person_boarding_bus",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "board_bus"
+    },
+    {
+      "newId": "person_boarding_bus_with_destination_display_and_pantograph",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "board_trolleybus"
+    },
+    {
+      "newId": "person_boarding_car",
+      "by": "@quincylvania"
+    },
+    {
+      "newId": "person_boarding_diesel_train_on_railway_track",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "board_train_diesel"
+    },
+    {
+      "newId": "person_boarding_ferryboat",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "board_ferry"
+    },
+    {
+      "newId": "person_boarding_hanging_rail_transit_vehicle",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "board_hanging_rail"
+    },
+    {
+      "newId": "person_boarding_kids_train_on_railway_track",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "board_train_kids"
+    },
+    {
+      "newId": "person_boarding_local_transit_vehicle",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "board_transit"
+    },
+    {
+      "newId": "person_boarding_monorail_transit_vehicle",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "board_monorail"
+    },
+    {
+      "newId": "person_boarding_school_bus",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "board_school_bus"
+    },
+    {
+      "newId": "person_boarding_steam_train_on_railway_track",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "board_train_steam"
+    },
+    {
+      "newId": "person_boarding_taxi",
+      "by": "@quincylvania"
+    },
+    {
+      "newId": "person_boarding_tram_with_destination_display_and_pantograph_on_tram_track",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "board_tram"
+    },
+    {
+      "newId": "person_boarding_transit_vehicle_on_railway_track",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "board_train"
+    },
+    {
+      "newId": "person_boarding_transit_vehicle_with_destination_display_and_pantograph_on_tram_track",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "board_light_rail"
+    },
+    {
+      "newId": "person_boarding_transit_vehicle_with_destination_display_on_railway_track",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "board_heavy_rail"
+    },
+    {
+      "newId": "person_boarding_transit_vehicle_with_destination_display_on_railway_track_under_ground",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "board_subway"
+    },
+    {
+      "newId": "person_carrying_canoe",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "canoe-portaging"
+    },
+    {
+      "newId": "person_falling_on_rough_surface",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "uneven-walkways"
+    },
+    {
+      "newId": "person_fishing_from_pier_above_water",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "fishing-pier",
+      "temaki": "fishing_pier"
+    },
+    {
+      "newId": "person_hanging_from_horizontal_bar",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "horizontal_bar"
+    },
+    {
+      "newId": "person_holding_branches",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "wood-gathering"
+    },
+    {
+      "newId": "person_holding_chestfeeding_baby",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "char": "🤱",
+      "healthicons": "people/lactating",
+      "nps": "breastfeeding-station"
+    },
+    {
+      "newId": "person_holding_open_book",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "library",
+      "temaki": "library"
+    },
+    {
+      "newId": "person_in_water",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "osmcarto": "amenity/public_bath"
+    },
+    {
+      "newId": "person_in_water_wearing_swim_briefs_holding_bucket",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "wading"
+    },
+    {
+      "newId": "person_in_wheelchair",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "wheelchair",
+      "temaki": "wheelchair_active"
+    },
+    {
+      "newId": "person_kneeling_and_praying",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "osmcarto": "amenity/place_of_worship",
+      "osmic": "religious/place-of-worship"
+    },
+    {
+      "newId": "person_lounging_on_lounger",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "lounging"
+    },
+    {
+      "newId": "person_lying_on_front_in_sun_on_surface",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "tanning"
+    },
+    {
+      "newId": "person_massaging_person_lying_on_front",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "osmcarto": "shop/massage",
+      "temaki": "spa"
+    },
+    {
+      "newId": "person_on_escalator",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "entrance"
+    },
+    {
+      "newId": "person_on_ground_dragging_raft_to_water",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "hand-launch-small-boat-launch"
+    },
+    {
+      "newId": "person_on_inclined_swing",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "playground"
+    },
+    {
+      "newId": "person_on_swing",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "playground"
+    },
+    {
+      "newId": "person_padding_raft_on_water",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "river-rafting",
+      "temaki": "rafting"
+    },
+    {
+      "newId": "person_paddling_canoe_on_water",
+      "src": "opentrailmap",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "nps": "canoe-access",
+      "opentrailmap": "access_point",
+      "temaki": "canoe"
+    },
+    {
+      "newId": "person_piloting_hang_glider",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "hang-gliding",
+      "temaki": "hang_gliding"
+    },
+    {
+      "newId": "person_reaching_up",
+      "by": "@quincylvania",
+      "inspo": "person_squatting_and_person_reaching_up"
+    },
+    {
+      "newId": "person_riding_atv",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "motor-bike-trail"
+    },
+    {
+      "newId": "person_riding_horse",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "horse-riding",
+      "nps": "horseback-riding"
+    },
+    {
+      "newId": "person_riding_in_stroller",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "strollers"
+    },
+    {
+      "newId": "person_riding_snowmobile",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "snowmobile-trail",
+      "temaki": "snowmobile"
+    },
+    {
+      "newId": "person_riding_surfboard",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "char": "🏄",
+      "nps": "surfing",
+      "temaki": "surfing"
+    },
+    {
+      "newId": "person_riding_tube_on_water",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "tubing"
+    },
+    {
+      "newId": "person_rowing_rowboat_on_water",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "rowboating"
+    },
+    {
+      "newId": "person_showering_with_soap_under_shower_spray",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "showers",
+      "openhistoricalmap": "shower"
+    },
+    {
+      "newId": "person_shushing",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "quiet"
+    },
+    {
+      "newId": "person_sitting_in_seat",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "benches-seating"
+    },
+    {
+      "newId": "person_sitting_in_steam_sauna",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "osmcarto": "leisure/sauna"
+    },
+    {
+      "newId": "person_sitting_on_lifeguard_stand_above_water",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "lifeguard"
+    },
+    {
+      "newId": "person_slipping_down_cliff",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "stay-back-from-edge-cliff"
+    },
+    {
+      "newId": "person_slipping_down_ramp",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "slippery-ramp"
+    },
+    {
+      "newId": "person_slipping_down_steps",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "slippery-steps"
+    },
+    {
+      "newId": "person_squatting",
+      "by": "@quincylvania",
+      "inspo": "person_squatting_and_person_reaching_up"
+    },
+    {
+      "newId": "person_squatting_and_person_reaching_up",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "exercise-fitness",
+      "temaki": "physiotherapist"
+    },
+    {
+      "newId": "person_using_mounted_binoculars",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "viewing-area"
+    },
+    {
+      "newId": "phone_and_keyboard",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "text-telephone-service"
+    },
+    {
+      "newId": "phone_bottom_right",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "telephone",
+      "osmcarto": "amenity/telephone",
+      "osmic": "amenity/telephone"
+    },
+    {
+      "newId": "phone_right_with_exclamation_point",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "emergency-telephone"
+    },
+    {
+      "newId": "phone_top_right_with_greek_cross",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "emergency-phone"
+    },
+    {
+      "newId": "pick_hammer",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "pick_hammer"
+    },
+    {
+      "newId": "pick_hammer_with_rocks",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "rock-collecting"
+    },
+    {
+      "newId": "picket_fence",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "fence"
+    },
+    {
+      "newId": "pickleball_paddle_with_ball",
+      "src": "temaki",
+      "srcBy": "@tjasz",
+      "importBy": "@quincylvania",
+      "temaki": "pickleball"
+    },
+    {
+      "newId": "picnic_table",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "picnic-site",
+      "nps": "picnic-area",
+      "osmcarto": "tourism/picnic",
+      "osmic": "outdoor/table"
+    },
+    {
+      "newId": "picnic_table_in_shelter",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "nps": "picnic-shelter",
+      "temaki": "picnic_shelter"
+    },
+    {
+      "newId": "pier_mounted_in_water",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "pier_fixed"
+    },
+    {
+      "newId": "pier_on_water",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "pier_floating"
+    },
+    {
+      "newId": "pill",
+      "by": "@quincylvania",
+      "char": "💊",
+      "temaki": "pharmacy"
+    },
+    {
+      "newId": "pill_bottle_with_greek_cross",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "openhistoricalmap": "pharmacy",
+      "osmcarto": "amenity/pharmacy",
+      "osmic": "health/pharmacy"
+    },
+    {
+      "newId": "pin",
+      "by": "@quincylvania",
+      "char": "📍"
+    },
+    {
+      "newId": "pint_glass",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "beer"
+    },
+    {
+      "newId": "pipe",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "pipe"
+    },
+    {
+      "newId": "pixel_invader",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "char": "👾",
+      "osmcarto": "leisure/amusement_arcade"
+    },
+    {
+      "newId": "pizza_slice",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "🍕",
+      "maki": "restaurant-pizza"
+    },
+    {
+      "newId": "place_of_worship_building",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "place-of-worship",
+      "openhistoricalmap": "place_of_worship"
+    },
+    {
+      "newId": "plan_in_raised_planter",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "garden_bed"
+    },
+    {
+      "newId": "plane",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "americana": "poi_plane",
+      "maki": "airport",
+      "nps": "airport",
+      "openhistoricalmap": "airport",
+      "osmcarto": "amenity/aerodrome",
+      "osmic": "transport/airport"
+    },
+    {
+      "newId": "plane_takeoff_above_ground",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "🛫",
+      "maki": "terminal"
+    },
+    {
+      "newId": "plane_taxiing",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "plane_taxiing"
+    },
+    {
+      "newId": "planes",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "planes"
+    },
+    {
+      "newId": "planes_bidirectional",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "planes_bidirectional"
+    },
+    {
+      "newId": "plant",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "plant"
+    },
+    {
+      "newId": "plaque",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "osmcarto": "historic/plaque",
+      "osmic": "tourism/memorial",
+      "temaki": "plaque"
+    },
+    {
+      "newId": "play_structure_with_slide",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "play_structure"
+    },
+    {
+      "newId": "plug",
+      "by": "@quincylvania",
+      "inspo": "plug_with_bolt",
+      "char": "🔌",
+      "nps": "electrical-hookup"
+    },
+    {
+      "newId": "plug_with_bolt",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "electronic"
+    },
+    {
+      "newId": "plus_squat",
+      "by": "@quincylvania"
+    },
+    {
+      "newId": "pointy_rock",
+      "src": "temaki",
+      "srcBy": "@bhousel",
+      "importBy": "@quincylvania",
+      "char": "🪨",
+      "temaki": "boulder2"
+    },
+    {
+      "newId": "pole_with_antenna_array",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "tower_communication"
+    },
+    {
+      "newId": "pole_with_floodlights",
+      "src": "temaki",
+      "srcBy": "@tyrasd",
+      "importBy": "@quincylvania",
+      "temaki": "mast_lighting"
+    },
+    {
+      "newId": "police_officer",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "osmcarto": "amenity/police",
+      "osmic": "emergency/police",
+      "temaki": "police_officer"
+    },
+    {
+      "newId": "police_officer_with_stop_arm",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "maki": "police",
+      "temaki": "police_checkpoint"
+    },
+    {
+      "newId": "poo_pile",
+      "by": "@quincylvania",
+      "inspo": "https://raw.githubusercontent.com/openstreetmap-carto/openstreetmap-carto/40820143374b5550fb294cfc754db8ca662094b0/symbols/amenity/excrement_bags.svg"
+    },
+    {
+      "newId": "portable_fence",
+      "src": "temaki",
+      "srcBy": "@RudyTheDev",
+      "importBy": "@quincylvania",
+      "temaki": "railing"
+    },
+    {
+      "newId": "portable_radio",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "char": "📻",
+      "temaki": "radio"
+    },
+    {
+      "newId": "portrait_of_person_in_hat_in_frame",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "portrait_framed"
+    },
+    {
+      "newId": "post_box",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "post_box"
+    },
+    {
+      "newId": "postage_stamp",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "stamp"
+    },
+    {
+      "newId": "poster_box",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "poster_box"
+    },
+    {
+      "newId": "pot",
+      "by": "@quincylvania",
+      "inspo": "spoon_and_chefs_knife_and_pot"
+    },
+    {
+      "newId": "potted_flower",
+      "by": "@quincylvania",
+      "inspo": "https://raw.githubusercontent.com/openstreetmap-carto/openstreetmap-carto/40820143374b5550fb294cfc754db8ca662094b0/symbols/shop/interior_decoration.svg"
+    },
+    {
+      "newId": "profile_of_person_in_hat",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "portrait"
+    },
+    {
+      "newId": "propane_tank",
+      "by": "@quincylvania",
+      "inspo": "propane_tank_with_gas_flame",
+      "temaki": "propane_tank"
+    },
+    {
+      "newId": "propane_tank_with_gas_flame",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "propane"
+    },
+    {
+      "newId": "propane_tank_with_recycling_symbol",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "propane-bottle-recycling"
+    },
+    {
+      "newId": "propeller_plane",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "airfield",
+      "nps": "airfield",
+      "openhistoricalmap": "airfield"
+    },
+    {
+      "newId": "public_speaker",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "amphitheater"
+    },
+    {
+      "newId": "pumpjack",
+      "src": "temaki",
+      "srcBy": "@bhousel",
+      "importBy": "@quincylvania",
+      "temaki": "oil_well"
+    },
+    {
+      "newId": "purse",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "char": "👛",
+      "temaki": "handbag"
+    },
+    {
+      "newId": "quaker_star",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "quakerism"
+    },
+    {
+      "newId": "quay",
+      "src": "temaki",
+      "srcBy": "@jdhoek",
+      "importBy": "@quincylvania",
+      "temaki": "quay"
+    },
+    {
+      "newId": "racetrack_eight_with_dashes",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "speedway_8"
+    },
+    {
+      "newId": "racetrack_oval",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "racetrack_oval"
+    },
+    {
+      "newId": "racetrack_oval_with_dashes",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "speedway_oval"
+    },
+    {
+      "newId": "racquet",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "americana": "poi_tennis_racket",
+      "maki": "tennis"
+    },
+    {
+      "newId": "radiation_symbol",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "char": "☢️",
+      "healthicons": "symbols/hazardous",
+      "openhistoricalmap": "generator_nuclear",
+      "temaki": "radiation"
+    },
+    {
+      "newId": "rail_profile",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "rail_profile"
+    },
+    {
+      "newId": "railway_cable_track",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "railway_cable_track"
+    },
+    {
+      "newId": "railway_track",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "railway_track"
+    },
+    {
+      "newId": "railway_track_askew",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "railway_track_askew"
+    },
+    {
+      "newId": "railway_track_crossing_dashed_line",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "crossing_rail_road"
+    },
+    {
+      "newId": "railway_track_crossing_railway_track",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "crossing_rail_rail"
+    },
+    {
+      "newId": "railway_track_crossing_solid_line",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "crossing_rail_solid"
+    },
+    {
+      "newId": "railway_track_crossing_striped_line",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "crossing_rail_striped"
+    },
+    {
+      "newId": "railway_track_mini",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "railway_track_mini"
+    },
+    {
+      "newId": "railway_track_narrow_gauge",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "railway_track_narrow"
+    },
+    {
+      "newId": "railway_track_partial",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "railway_track_partial"
+    },
+    {
+      "newId": "ranger_hat",
+      "src": "opentrailmap",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "nps": "ranger-led-events",
+      "opentrailmap": "protected_area"
+    },
+    {
+      "newId": "rattlesnake",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "rattlesnakes"
+    },
+    {
+      "newId": "rectangle",
+      "by": "@quincylvania"
+    },
+    {
+      "newId": "rectangle_outline",
+      "by": "@quincylvania"
+    },
+    {
+      "newId": "rectangle_tall",
+      "by": "@quincylvania"
+    },
+    {
+      "newId": "rectangle_tall_outline",
+      "by": "@quincylvania"
+    },
+    {
+      "newId": "recycling_symbol",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "char": "♻️",
+      "maki": "recycling",
+      "nps": "recycling",
+      "opengemeenten": "Recycle",
+      "openhistoricalmap": "recycling",
+      "osmcarto": "amenity/recycling",
+      "osmic": "amenity/recycling"
+    },
+    {
+      "newId": "rigging",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "rigging"
+    },
+    {
+      "newId": "ring_with_jewel",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "maki": "jewelry-store",
+      "openhistoricalmap": "jewelry",
+      "osmcarto": "shop/jewelry"
+    },
+    {
+      "newId": "rocket_firework",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "rocket_firework"
+    },
+    {
+      "newId": "rocketship",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "🚀",
+      "maki": "rocket",
+      "opengemeenten": "ParticipatieUitvoering"
+    },
+    {
+      "newId": "rocking_horse",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "osmcarto": "shop/toys",
+      "osmic": "shop/toys"
+    },
+    {
+      "newId": "roller_brushes",
+      "by": "@quincylvania",
+      "inspo": "transit_vehicle_on_railway_track_between_roller_brushes"
+    },
+    {
+      "newId": "roller_coaster",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "char": "🎢",
+      "temaki": "roller_coaster"
+    },
+    {
+      "newId": "roof_with_fireplace_and_chimney",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "osmcarto": "tourism/wilderness_hut",
+      "osmic": "outdoor/wilderness-hut"
+    },
+    {
+      "newId": "roofed_information_board",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "info_board"
+    },
+    {
+      "newId": "room",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "room"
+    },
+    {
+      "newId": "rope_fence",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "rope_fence"
+    },
+    {
+      "newId": "round_structure_with_flag",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "stadium"
+    },
+    {
+      "newId": "row_houses",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "row_houses"
+    },
+    {
+      "newId": "rumble_strip",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "rumble_strip"
+    },
+    {
+      "newId": "runner",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "🏃‍➡️",
+      "healthicons": "exercise/running",
+      "maki": "pitch",
+      "osmcarto": [
+        "leisure/fitness",
+        "shop/sports"
+      ]
+    },
+    {
+      "newId": "saguaro",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "char": "🌵",
+      "temaki": "tree_cactus"
+    },
+    {
+      "newId": "sail",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "sail"
+    },
+    {
+      "newId": "sailboat",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "char": "⛵️",
+      "temaki": "sailboat"
+    },
+    {
+      "newId": "sailboat_on_water",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "sailing",
+      "temaki": "sailing"
+    },
+    {
+      "newId": "sandbox",
+      "by": "@quincylvania",
+      "inspo": "sandbox_with_sand_trowel"
+    },
+    {
+      "newId": "sandbox_with_sand_trowel",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "sandbox"
+    },
+    {
+      "newId": "sausage",
+      "by": "@quincylvania",
+      "inspo": "fork_and_sausage"
+    },
+    {
+      "newId": "scaffold",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "scaffold"
+    },
+    {
+      "newId": "school_bus",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "school_bus"
+    },
+    {
+      "newId": "scissors_and_comb",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "osmcarto": "shop/hairdresser",
+      "osmic": "shop/hairdresser",
+      "temaki": "beauty_salon"
+    },
+    {
+      "newId": "scissors_open",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "✂︎",
+      "maki": "hairdresser"
+    },
+    {
+      "newId": "scuba_diver",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "scuba-diving",
+      "temaki": "scuba_diving"
+    },
+    {
+      "newId": "sculpture",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "osmcarto": "tourism/artwork",
+      "temaki": "sculpture"
+    },
+    {
+      "newId": "sea_lion",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "sea-lion-viewing"
+    },
+    {
+      "newId": "sea_star",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "tidepooling"
+    },
+    {
+      "newId": "seaplane_takeoff_over_water",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "sea-plane"
+    },
+    {
+      "newId": "semi_trailer",
+      "by": "@quincylvania",
+      "inspo": "semi_trailer_with_bolt"
+    },
+    {
+      "newId": "semi_trailer_with_bolt",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "generators"
+    },
+    {
+      "newId": "sewage_pipe_cross_section",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "waste"
+    },
+    {
+      "newId": "shelter",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "shelter",
+      "nps": "shelter",
+      "opentrailmap": "lean_to"
+    },
+    {
+      "newId": "shield",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "char": "🛡️",
+      "temaki": "shield"
+    },
+    {
+      "newId": "shipwreck_in_water",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "shipwreck"
+    },
+    {
+      "newId": "shoe",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "👞",
+      "maki": "shoe",
+      "openhistoricalmap": "shoes",
+      "osmcarto": "shop/shoes",
+      "osmic": "shop/shoes"
+    },
+    {
+      "newId": "shoe_under_shower_spray",
+      "src": "temaki",
+      "srcBy": "@k-yle",
+      "importBy": "@quincylvania",
+      "temaki": "footwear_decontamination"
+    },
+    {
+      "newId": "shopping_bag",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "shop",
+      "openhistoricalmap": "shop",
+      "osmic": "shop/convenience"
+    },
+    {
+      "newId": "shopping_basket",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "convenience",
+      "osmcarto": "shop/convenience"
+    },
+    {
+      "newId": "shopping_cart",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "🛒",
+      "americana": "poi_supermarket",
+      "maki": "grocery",
+      "opengemeenten": "Winkelwagen",
+      "openhistoricalmap": [
+        "grocery",
+        "marketplace",
+        "supermarket"
+      ],
+      "osmcarto": "shop/supermarket",
+      "osmic": "shop/supermarket"
+    },
+    {
+      "newId": "shore",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "beach"
+    },
+    {
+      "newId": "showerhead_with_spray",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "char": "🚿",
+      "osmcarto": "amenity/shower",
+      "temaki": "shower"
+    },
+    {
+      "newId": "shrub",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "shrub"
+    },
+    {
+      "newId": "shuffleboard_court_with_pucks",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "shuffleboard"
+    },
+    {
+      "newId": "sign",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "char": "🪧",
+      "maki": "historic",
+      "nps": "sign"
+    },
+    {
+      "newId": "sign_beside_bench_with_backrest",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "sign_and_bench"
+    },
+    {
+      "newId": "sign_beside_car",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "sign_and_car"
+    },
+    {
+      "newId": "sign_beside_pedestrian",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "sign_and_pedestrian"
+    },
+    {
+      "newId": "sign_beside_taxi",
+      "by": "@quincylvania",
+      "inspo": [
+        "sign_beside_car",
+        "taxi"
+      ]
+    },
+    {
+      "newId": "signboard",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "osmcarto": "tourism/board"
+    },
+    {
+      "newId": "silo",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "silo"
+    },
+    {
+      "newId": "skateboard",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "skateboard"
+    },
+    {
+      "newId": "skateboarder",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "skateboarding",
+      "temaki": "skateboarding"
+    },
+    {
+      "newId": "ski_jumper",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "ski-jumping",
+      "temaki": "ski_jumping"
+    },
+    {
+      "newId": "skull",
+      "by": "@quincylvania",
+      "inspo": "skull_with_x_oblique",
+      "char": "💀"
+    },
+    {
+      "newId": "skull_with_x_oblique",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "healthicons": "symbols/death-alt",
+      "maki": "danger"
+    },
+    {
+      "newId": "skyscraper_on_ground",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "building-alt1"
+    },
+    {
+      "newId": "sledder",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "sledding",
+      "temaki": "sledding"
+    },
+    {
+      "newId": "sleeper",
+      "by": "@quincylvania",
+      "inspo": "sleeper_in_shelter"
+    },
+    {
+      "newId": "sleeper_in_bed",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "americana": "poi_hotel",
+      "maki": "lodging",
+      "nps": "lodging",
+      "openhistoricalmap": "hotel",
+      "osmcarto": "tourism/hotel",
+      "osmic": "accommodation/hotel"
+    },
+    {
+      "newId": "sleeper_in_shelter",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "nps": "sleeping-shelter",
+      "temaki": "sleep_shelter"
+    },
+    {
+      "newId": "sleepers_in_bunkbeds",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "osmcarto": "tourism/hostel",
+      "osmic": "accommodation/hostel",
+      "temaki": "bunk_beds"
+    },
+    {
+      "newId": "slide",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": [
+        "slide",
+        "slide2"
+      ]
+    },
+    {
+      "newId": "slot_machine",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "char": "🎰",
+      "temaki": "casino"
+    },
+    {
+      "newId": "smoke_curl",
+      "by": "@quincylvania",
+      "inspo": "cigarette_with_smoke_curl"
+    },
+    {
+      "newId": "snorkel_and_diving_mask",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "snorkeling"
+    },
+    {
+      "newId": "snowboarder",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "char": "🏂",
+      "nps": "snowboarding",
+      "temaki": "snowboarding"
+    },
+    {
+      "newId": "snowcapped_mountain",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "mountain",
+      "openhistoricalmap": "peak"
+    },
+    {
+      "newId": "snowcapped_mountain_range",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "mountain_range"
+    },
+    {
+      "newId": "snowcapped_mountain_saddle",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "saddle"
+    },
+    {
+      "newId": "snowcapped_mountain_valley",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "valley"
+    },
+    {
+      "newId": "snowflake",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "char": "❄️",
+      "nps": "winter-recreation-area",
+      "temaki": "snow"
+    },
+    {
+      "newId": "snowflake_and_icicles",
+      "by": "@quincylvania",
+      "inspo": [
+        "icicles",
+        "snowflake"
+      ]
+    },
+    {
+      "newId": "snowmobile",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "snowmobile"
+    },
+    {
+      "newId": "snowshoer",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "snow-shoeing",
+      "temaki": "snow_shoeing"
+    },
+    {
+      "newId": "soccer_player",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "soccer",
+      "opengemeenten": "Sport"
+    },
+    {
+      "newId": "spade",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "casino"
+    },
+    {
+      "newId": "speaker",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "osmcarto": "shop/hifi",
+      "osmic": "shop/hifi",
+      "temaki": "speaker"
+    },
+    {
+      "newId": "speed_bump",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "speed_bump"
+    },
+    {
+      "newId": "speed_dip",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "speed_dip"
+    },
+    {
+      "newId": "speed_dip_double",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "speed_dip_double"
+    },
+    {
+      "newId": "speed_hump",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "speed_hump"
+    },
+    {
+      "newId": "speed_table",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "speed_table"
+    },
+    {
+      "newId": "spelunker",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "caving"
+    },
+    {
+      "newId": "spice_bottle",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "spice_bottle"
+    },
+    {
+      "newId": "spike_strip",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "spike_strip"
+    },
+    {
+      "newId": "spiky_fish",
+      "by": "@quincylvania",
+      "inspo": "spiky_fish_with_x"
+    },
+    {
+      "newId": "spiky_fish_with_x",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "aquatic-invasive-species-decontamination-station"
+    },
+    {
+      "newId": "spoon",
+      "by": "@quincylvania",
+      "char": "🥄"
+    },
+    {
+      "newId": "spoon_and_chefs_knife_and_pot",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "osmcarto": "shop/houseware"
+    },
+    {
+      "newId": "spring_rider",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "spring_rider"
+    },
+    {
+      "newId": "square",
+      "by": "@quincylvania",
+      "maki": "square",
+      "openhistoricalmap": "station",
+      "osmcarto": "square"
+    },
+    {
+      "newId": "square_academic_cap",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "🎓",
+      "americana": "poi_mortarboard",
+      "maki": "college",
+      "openhistoricalmap": [
+        "college",
+        "university"
+      ]
+    },
+    {
+      "newId": "square_outline",
+      "by": "@quincylvania",
+      "maki": "square-stroked",
+      "osmcarto": "rect"
+    },
+    {
+      "newId": "squat_rock",
+      "src": "temaki",
+      "srcBy": "@bhousel",
+      "importBy": "@quincylvania",
+      "temaki": "boulder3"
+    },
+    {
+      "newId": "squeeze_stile",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "stile_squeezer"
+    },
+    {
+      "newId": "stagecoach",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "stagecoach-rides"
+    },
+    {
+      "newId": "star",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "⭐️",
+      "americana": "place_star",
+      "maki": "star"
+    },
+    {
+      "newId": "star_and_crescent",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "☪️",
+      "maki": "religious-muslim",
+      "openhistoricalmap": "muslim",
+      "osmcarto": "religion/muslim",
+      "osmic": "religious/muslim"
+    },
+    {
+      "newId": "star_of_david",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "✡️",
+      "maki": "religious-jewish",
+      "osmic": "religious/jewish"
+    },
+    {
+      "newId": "star_outline",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "star-stroked"
+    },
+    {
+      "newId": "statue",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "nps": "statue",
+      "osmcarto": "historic/statue",
+      "temaki": "statue"
+    },
+    {
+      "newId": "steam_train_on_railway_track",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "train_steam"
+    },
+    {
+      "newId": "stethoscope",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "🩺",
+      "healthicons": "devices/stethoscope",
+      "maki": "doctor"
+    },
+    {
+      "newId": "stone_wall",
+      "src": "temaki",
+      "srcBy": "@RudyTheDev",
+      "importBy": "@quincylvania",
+      "temaki": "wall"
+    },
+    {
+      "newId": "storage_drum",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "storage_drum"
+    },
+    {
+      "newId": "storage_fermenter",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "storage_fermenter"
+    },
+    {
+      "newId": "storage_tank",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "osmcarto": "man_made/storage_tank"
+    },
+    {
+      "newId": "street_lamp_arm",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "street_lamp_arm"
+    },
+    {
+      "newId": "striped_zone",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": [
+        "striped_zone",
+        "striped_way"
+      ]
+    },
+    {
+      "newId": "stroller",
+      "by": "@quincylvania",
+      "inspo": "person_riding_in_stroller"
+    },
+    {
+      "newId": "sub_sandwich",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "sandwich"
+    },
+    {
+      "newId": "suitcase",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "osmcarto": "shop/bag",
+      "osmic": "transport/luggage",
+      "temaki": "suitcase"
+    },
+    {
+      "newId": "suitcase_and_key",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "suitcase_key"
+    },
+    {
+      "newId": "suitcase_xray",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "suitcase_xray"
+    },
+    {
+      "newId": "sun",
+      "by": "@quincylvania",
+      "inspo": "person_lying_on_front_in_sun_on_surface",
+      "char": "☀️",
+      "nps": "sunny"
+    },
+    {
+      "newId": "survey_triangulation_disk",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "benchmark_disk"
+    },
+    {
+      "newId": "sushi",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "🍣",
+      "maki": "restaurant-sushi"
+    },
+    {
+      "newId": "swim_bra_and_swim_briefs",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "char": "👙",
+      "temaki": "bikini"
+    },
+    {
+      "newId": "swimmer_in_water",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "swimming",
+      "nps": "swimming",
+      "osmcarto": "leisure/water_park",
+      "osmic": "sports/swimming"
+    },
+    {
+      "newId": "swinging_doors",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "gate"
+    },
+    {
+      "newId": "table_soccer_players_with_ball",
+      "src": "temaki",
+      "srcBy": "@tjasz",
+      "importBy": "@quincylvania",
+      "temaki": "table_soccer"
+    },
+    {
+      "newId": "table_tennis_paddle",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "table-tennis"
+    },
+    {
+      "newId": "tattoo_machine",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "tattoo_machine"
+    },
+    {
+      "newId": "taxi",
+      "by": "@quincylvania",
+      "char": "🚖",
+      "americana": "poi_taxi",
+      "openhistoricalmap": "taxi",
+      "osmcarto": "amenity/taxi",
+      "osmic": "transport/taxi",
+      "temaki": "taxi_stand"
+    },
+    {
+      "newId": "tea_bag",
+      "by": "@quincylvania"
+    },
+    {
+      "newId": "teapot",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "char": "🫖",
+      "osmcarto": "shop/tea"
+    },
+    {
+      "newId": "telescope",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "char": "🔭",
+      "temaki": "telescope"
+    },
+    {
+      "newId": "telescope_with_sparkles",
+      "by": "@quincylvania",
+      "inspo": [
+        "telescope",
+        "dancer_with_sparkles"
+      ],
+      "nps": "star-gazing"
+    },
+    {
+      "newId": "temaki",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "temaki"
+    },
+    {
+      "newId": "tennis_player",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "tennis",
+      "temaki": "tennis"
+    },
+    {
+      "newId": "tents",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "tents"
+    },
+    {
+      "newId": "thatched_roof_hut",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "char": "🛖",
+      "temaki": "hut"
+    },
+    {
+      "newId": "theater_with_audience",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "theater"
+    },
+    {
+      "newId": "three_dot_horizontal_line",
+      "by": "@quincylvania"
+    },
+    {
+      "newId": "three_dot_horizontal_line_in_rectangle",
+      "by": "@quincylvania",
+      "inspo": "three_dot_vertical_line_in_rectangle"
+    },
+    {
+      "newId": "three_dot_vertical_line",
+      "by": "@quincylvania"
+    },
+    {
+      "newId": "three_dot_vertical_line_in_rectangle",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "openhistoricalmap": "traffic_signals",
+      "osmcarto": "highway/traffic_light",
+      "temaki": "traffic_signals"
+    },
+    {
+      "newId": "ticket",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "char": "🎟️",
+      "nps": "ticket-sales",
+      "osmcarto": "shop/ticket",
+      "temaki": "ticket"
+    },
+    {
+      "newId": "ticket_in_slot",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "osmcarto": "amenity/public_transport_tickets"
+    },
+    {
+      "newId": "tiling",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "tiling"
+    },
+    {
+      "newId": "tire",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "osmcarto": "shop/tyres",
+      "temaki": "tire"
+    },
+    {
+      "newId": "tire_course",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "tire_course"
+    },
+    {
+      "newId": "to_go_cup_with_cup_sleeve",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "hot_drink_cup"
+    },
+    {
+      "newId": "toilet_paper_roll",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "char": "🧻",
+      "nps": "sewer-hookup"
+    },
+    {
+      "newId": "toll_booth",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "toll",
+      "osmcarto": "barrier/toll_booth"
+    },
+    {
+      "newId": "toll_gantry",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "toll_gantry"
+    },
+    {
+      "newId": "toolbox",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "char": "🧰",
+      "temaki": "toolbox"
+    },
+    {
+      "newId": "toothbrush",
+      "by": "@quincylvania",
+      "inspo": "tube_and_toothbrush",
+      "char": "🪥"
+    },
+    {
+      "newId": "torii",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "char": "⛩️",
+      "maki": "religious-shinto",
+      "osmcarto": "religion/shintoist",
+      "osmic": "religious/shintoist",
+      "temaki": "shinto"
+    },
+    {
+      "newId": "tornado",
+      "by": "@quincylvania",
+      "inspo": "tornado_beside_shelter",
+      "char": "🌪️"
+    },
+    {
+      "newId": "tornado_beside_shelter",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "tornado-shelter"
+    },
+    {
+      "newId": "tour_van",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "tram-tour"
+    },
+    {
+      "newId": "tourboat_on_water",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "boat-tour",
+      "temaki": "boat_tour"
+    },
+    {
+      "newId": "tow_truck",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "towing"
+    },
+    {
+      "newId": "towed_skier_on_water",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "waterskiing",
+      "temaki": "waterskiing"
+    },
+    {
+      "newId": "tower_with_observation_deck",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "tower"
+    },
+    {
+      "newId": "town_buildings",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "town"
+    },
+    {
+      "newId": "traffic_cone",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "construction",
+      "nps": "construction"
+    },
+    {
+      "newId": "tram_profile",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "tram_side"
+    },
+    {
+      "newId": "tram_track_crossing_dashed_line",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "crossing_tram_road"
+    },
+    {
+      "newId": "tram_track_crossing_solid_line",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "crossing_tram_solid"
+    },
+    {
+      "newId": "tram_track_crossing_striped_line",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "crossing_tram_striped"
+    },
+    {
+      "newId": "tram_with_destination_display_and_pantograph_on_tram_track",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "char": "🚊",
+      "temaki": "tram"
+    },
+    {
+      "newId": "transit_vehicle_on_railway_track",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "americana": [
+        "poi_rail",
+        "poi_rail_circle"
+      ],
+      "osmic": "transport/railway-station",
+      "temaki": "train"
+    },
+    {
+      "newId": "transit_vehicle_on_railway_track_between_roller_brushes",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "train_wash"
+    },
+    {
+      "newId": "transit_vehicle_with_destination_display_and_pantograph_on_tram_track",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "maki": "rail-light",
+      "temaki": "light_rail"
+    },
+    {
+      "newId": "transit_vehicle_with_destination_display_on_railway_track",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "maki": "rail",
+      "nps": "rail-station",
+      "osmic": "transport/railway-halt",
+      "temaki": "heavy_rail"
+    },
+    {
+      "newId": "transit_vehicle_with_destination_display_on_railway_track_in_tunnel",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "char": "🚇",
+      "temaki": "subway"
+    },
+    {
+      "newId": "trapezoidal_rock",
+      "src": "temaki",
+      "srcBy": "@bhousel",
+      "importBy": "@quincylvania",
+      "temaki": "boulder1"
+    },
+    {
+      "newId": "trash_can",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "waste-basket",
+      "openhistoricalmap": "waste_basket",
+      "osmcarto": "amenity/waste_basket",
+      "osmic": "outdoor/waste-basket"
+    },
+    {
+      "newId": "treasure_map",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "maps"
+    },
+    {
+      "newId": "tree_and_bench_with_backrest",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "tree_and_bench"
+    },
+    {
+      "newId": "tree_on_hill_in_water",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "islet_tree"
+    },
+    {
+      "newId": "tree_row",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "tree_row"
+    },
+    {
+      "newId": "tree_stump",
+      "src": "temaki",
+      "srcBy": "@tyrasd",
+      "importBy": "@quincylvania",
+      "temaki": "tree_stump"
+    },
+    {
+      "newId": "trench",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "trench"
+    },
+    {
+      "newId": "triangle_down",
+      "by": "@quincylvania"
+    },
+    {
+      "newId": "triangle_down_outline",
+      "by": "@quincylvania",
+      "temaki": "yield"
+    },
+    {
+      "newId": "triangle_down_squat",
+      "by": "@quincylvania"
+    },
+    {
+      "newId": "triangle_up",
+      "by": "@quincylvania",
+      "maki": "triangle",
+      "opentrailmap": "peak",
+      "osmcarto": "natural/peak"
+    },
+    {
+      "newId": "triangle_up_outline",
+      "by": "@quincylvania",
+      "americana": "peak",
+      "maki": "triangle-stroked"
+    },
+    {
+      "newId": "triangle_up_with_exclamation_point",
+      "by": "@quincylvania",
+      "char": "⚠️",
+      "maki": "caution",
+      "nps": "safety-caution-alerts"
+    },
+    {
+      "newId": "triangles_left_right",
+      "by": "@quincylvania"
+    },
+    {
+      "newId": "triangles_left_right_in_rectangle",
+      "by": "@quincylvania"
+    },
+    {
+      "newId": "triangles_up_down",
+      "by": "@quincylvania",
+      "temaki": "elevator"
+    },
+    {
+      "newId": "triangles_up_down_in_rectangle",
+      "by": "@quincylvania",
+      "maki": "elevator"
+    },
+    {
+      "newId": "trifold_brochure",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "brochure"
+    },
+    {
+      "newId": "truck",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "trucks"
+    },
+    {
+      "newId": "truck_profile",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "truck"
+    },
+    {
+      "newId": "trumpet",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "char": "🎺",
+      "osmcarto": "shop/musical_instrument"
+    },
+    {
+      "newId": "tshirt",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "char": "👕",
+      "openhistoricalmap": "clothes",
+      "osmcarto": "shop/clothes",
+      "osmic": "shop/clothes"
+    },
+    {
+      "newId": "tube",
+      "by": "@quincylvania",
+      "inspo": "tube_and_toothbrush"
+    },
+    {
+      "newId": "tube_and_toothbrush",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "osmcarto": "shop/chemist",
+      "osmic": "shop/chemist"
+    },
+    {
+      "newId": "tulip",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "🌷",
+      "maki": "garden",
+      "openhistoricalmap": "garden",
+      "osmcarto": "shop/florist",
+      "osmic": "shop/florist"
+    },
+    {
+      "newId": "tunnel",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "tunnel"
+    },
+    {
+      "newId": "tunnel_entrance",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "tunnel",
+      "nps": "tunnel"
+    },
+    {
+      "newId": "turnstile",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "turnstile"
+    },
+    {
+      "newId": "two_dot_horizontal_line_in_rectangle",
+      "by": "@quincylvania",
+      "inspo": "two_dot_vertical_line_in_rectangle"
+    },
+    {
+      "newId": "two_dot_vertical_line_in_rectangle",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "railway_signals"
+    },
+    {
+      "newId": "utility_device",
+      "by": "@quincylvania",
+      "inspo": "utility_device_with_bolt"
+    },
+    {
+      "newId": "utility_device_with_bolt",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "power_device"
+    },
+    {
+      "newId": "utility_device_with_cable",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "cable_device"
+    },
+    {
+      "newId": "utility_device_with_droplet",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "water_device"
+    },
+    {
+      "newId": "utility_device_with_gas_flame",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "gas_device"
+    },
+    {
+      "newId": "utility_device_with_sewage_pipe_cross_section",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "waste_device"
+    },
+    {
+      "newId": "utility_meter",
+      "by": "@quincylvania",
+      "inspo": "utility_meter_with_bolt"
+    },
+    {
+      "newId": "utility_meter_with_bolt",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "power_meter"
+    },
+    {
+      "newId": "utility_meter_with_cable",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "cable_meter"
+    },
+    {
+      "newId": "utility_meter_with_droplet",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "water_meter"
+    },
+    {
+      "newId": "utility_meter_with_gas_flame",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "gas_meter"
+    },
+    {
+      "newId": "utility_pole",
+      "src": "temaki",
+      "srcBy": [
+        "@quincylvania",
+        "@bhousel"
+      ],
+      "importBy": "@quincylvania",
+      "temaki": "utility_pole"
+    },
+    {
+      "newId": "utility_pole_with_bolt",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "power_pole"
+    },
+    {
+      "newId": "utility_shutoff",
+      "by": "@quincylvania",
+      "inspo": "utility_shutoff_with_bolt"
+    },
+    {
+      "newId": "utility_shutoff_with_bolt",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "power_shutoff"
+    },
+    {
+      "newId": "utility_shutoff_with_cable",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "cable_shutoff"
+    },
+    {
+      "newId": "utility_valve",
+      "by": "@quincylvania",
+      "inspo": "utility_valve_with_droplet"
+    },
+    {
+      "newId": "utility_valve_with_droplet",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "water_shutoff"
+    },
+    {
+      "newId": "utility_valve_with_gas_flame",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "gas_shutoff"
+    },
+    {
+      "newId": "utv",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "utv"
+    },
+    {
+      "newId": "vacuum_cleaner",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "vacuum"
+    },
+    {
+      "newId": "vacuum_station",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "vacuum_station"
+    },
+    {
+      "newId": "vase",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "vase"
+    },
+    {
+      "newId": "vending_machine",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "vending_machine"
+    },
+    {
+      "newId": "venus",
+      "by": "@quincylvania",
+      "char": "♀",
+      "healthicons": "symbols/female"
+    },
+    {
+      "newId": "vertical_rotisserie",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "vertical_rotisserie"
+    },
+    {
+      "newId": "village_buildings",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "village"
+    },
+    {
+      "newId": "vneck_tshirt",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "clothing-store"
+    },
+    {
+      "newId": "volleyball",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "🏐",
+      "americana": "poi_volleyball",
+      "maki": "volleyball"
+    },
+    {
+      "newId": "volleyball_player",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "volleyball"
+    },
+    {
+      "newId": "waiter_holding_tray_with_wine_glass",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "table-service"
+    },
+    {
+      "newId": "wall_hanging_with_mountains_and_sun",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "art-gallery"
+    },
+    {
+      "newId": "wallmounted_surveillance_camera",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "video-surveillance",
+      "temaki": "security_camera"
+    },
+    {
+      "newId": "washing_machine",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "laundry",
+      "nps": "laundry",
+      "openhistoricalmap": "dry_cleaning",
+      "osmcarto": "shop/laundry",
+      "osmic": "shop/laundry",
+      "temaki": "laundry"
+    },
+    {
+      "newId": "water",
+      "by": "@quincylvania",
+      "inspo": "arrows_left_right_above_water"
+    },
+    {
+      "newId": "water_bottle",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "water_bottle"
+    },
+    {
+      "newId": "water_faucet_with_droplet",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "healthicons": "objects/running-water",
+      "nps": "water-hookup"
+    },
+    {
+      "newId": "water_glass",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "drinking-water"
+    },
+    {
+      "newId": "water_glass_under_faucet",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "drinking-water",
+      "osmcarto": "amenity/drinking_water"
+    },
+    {
+      "newId": "water_glass_under_water_tap",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "openhistoricalmap": "drinking_water_well",
+      "temaki": "water_tap_drinkable"
+    },
+    {
+      "newId": "water_pipe_with_motor",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "powered_pump"
+    },
+    {
+      "newId": "water_tap",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "water_tap"
+    },
+    {
+      "newId": "water_tap_with_motor",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "openhistoricalmap": "pump_powered",
+      "temaki": "well_pump_powered"
+    },
+    {
+      "newId": "water_tap_with_pump_handle",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "openhistoricalmap": "pump_manual",
+      "temaki": "well_pump_manual"
+    },
+    {
+      "newId": "water_tower",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "openhistoricalmap": "water_tower",
+      "osmcarto": "man_made/water_tower",
+      "osmic": "outdoor/water-tower",
+      "temaki": "water_tower"
+    },
+    {
+      "newId": "waterfall",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "waterfall"
+    },
+    {
+      "newId": "waterfowl",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "waterfowl"
+    },
+    {
+      "newId": "watering_can",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "garden-centre",
+      "osmcarto": "shop/garden_centre",
+      "osmic": "shop/garden-centre"
+    },
+    {
+      "newId": "watermill_on_water",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "watermill",
+      "openhistoricalmap": "watermill"
+    },
+    {
+      "newId": "webcam",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "webcam"
+    },
+    {
+      "newId": "whale_tail_in_water",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "whale-viewing",
+      "temaki": "whale_watching"
+    },
+    {
+      "newId": "wheelchair",
+      "src": "osmcarto",
+      "importBy": "@quincylvania",
+      "char": "🦽",
+      "healthicons": "devices/wheelchair-alt",
+      "osmcarto": "shop/medical_supply"
+    },
+    {
+      "newId": "wifi",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "char": "🛜",
+      "nps": "wi-fi"
+    },
+    {
+      "newId": "wind_surfer_on_water",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "wind-surfing",
+      "temaki": "wind_surfing"
+    },
+    {
+      "newId": "wind_turbine",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "opengemeenten": "Windenergie",
+      "openhistoricalmap": "generator_wind",
+      "osmcarto": "man_made/generator_wind",
+      "osmic": "energy/power-wind",
+      "temaki": "wind_turbine"
+    },
+    {
+      "newId": "windmill",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "windmill",
+      "osmcarto": "man_made/windmill",
+      "osmic": "tourism/windmill",
+      "temaki": "windmill"
+    },
+    {
+      "newId": "window",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "char": "🪟",
+      "temaki": "window"
+    },
+    {
+      "newId": "windpump",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "windpump"
+    },
+    {
+      "newId": "windsock",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "windsock"
+    },
+    {
+      "newId": "wine_bottle",
+      "by": "@quincylvania",
+      "inspo": "wine_bottle_and_wine_glass"
+    },
+    {
+      "newId": "wine_bottle_and_wine_glass",
+      "src": "nps",
+      "importBy": "@quincylvania",
+      "nps": "wine",
+      "osmcarto": "shop/alcohol",
+      "osmic": "shop/alcohol"
+    },
+    {
+      "newId": "wine_glass",
+      "by": "@quincylvania",
+      "inspo": "wine_bottle_and_wine_glass",
+      "char": "🍷"
+    },
+    {
+      "newId": "womens_and_mens_restroom_symbol",
+      "by": "@quincylvania",
+      "char": "🚻",
+      "healthicons": "people/male-and_female",
+      "maki": "toilet",
+      "openhistoricalmap": "toilets"
+    },
+    {
+      "newId": "womens_restroom_symbol",
+      "by": "@quincylvania",
+      "char": "🚺",
+      "healthicons": "people/woman",
+      "nps": "womens-restroom"
+    },
+    {
+      "newId": "wrench",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "🔧",
+      "maki": "hardware",
+      "nps": "mechanic"
+    },
+    {
+      "newId": "wrench_and_hammer",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "osmcarto": "shop/diy",
+      "osmic": "shop/doityourself",
+      "temaki": "tools"
+    },
+    {
+      "newId": "x",
+      "by": "@quincylvania",
+      "inspo": "spiky_fish_with_x",
+      "char": "X"
+    },
+    {
+      "newId": "x_cross",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "maki": "cross",
+      "osmcarto": [
+        "barrier/level_crossing",
+        "barrier/level_crossing2"
+      ]
+    },
+    {
+      "newId": "x_oblique",
+      "src": "temaki",
+      "srcBy": "@quincylvania",
+      "importBy": "@quincylvania",
+      "temaki": "x_oblique"
+    },
+    {
+      "newId": "y_junction",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "temaki": "junction"
+    },
+    {
+      "newId": "yen_yuan",
+      "src": "maki",
+      "importBy": "@quincylvania",
+      "char": "¥",
+      "maki": "bank-JP"
+    },
+    {
+      "newId": "yin_yang",
+      "src": "temaki",
+      "importBy": "@quincylvania",
+      "char": "☯️",
+      "osmcarto": "religion/taoist",
+      "osmic": "religious/taoist",
+      "temaki": "taoism"
+    }
+  ]
+}

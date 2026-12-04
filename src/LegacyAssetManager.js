@@ -1,5 +1,12 @@
 import { execFileSync } from "child_process";
-import { existsSync, rmSync, mkdirSync, renameSync, copyFileSync } from "fs";
+import {
+  existsSync,
+  rmSync,
+  mkdirSync,
+  renameSync,
+  copyFileSync,
+  readFileSync,
+} from "fs";
 import { join } from "path";
 
 const packageName = "@waysidemapping/pinhead";
@@ -44,9 +51,11 @@ function downloadLegacyIcons(
   isCurrentMajorVersion,
 ) {
   const spec =
-    parseInt(majorVersion) >= 15
-      ? packageName + "@~15." + majorVersion
-      : packageName + "@^" + majorVersion;
+    parseInt(majorVersion) >= 26
+      ? packageName + "@~16." + majorVersion
+      : parseInt(majorVersion) >= 15
+        ? packageName + "@~15." + majorVersion
+        : packageName + "@^" + majorVersion;
   const folderName = downloadPackage(spec);
 
   const iconDir = join(folderName, "dist", "icons");
@@ -54,9 +63,11 @@ function downloadLegacyIcons(
     throw new Error(`dist/icons not found in ${folderName}`);
 
   execFileSync("cp", ["-r", `${iconDir}/.`, targetDir]);
-  execFileSync("cp", ["-r", `${iconDir}/.`, join(docsDir, "latest")]);
 
   if (isCurrentMajorVersion) {
+    const latestDir = join(docsDir, "latest");
+    execFileSync("cp", ["-r", `${iconDir}/.`, latestDir]);
+
     copyFileSync(
       join(folderName, "package.json"),
       join(docsDir, "package.json"),
@@ -66,15 +77,33 @@ function downloadLegacyIcons(
         join(folderName, "dist/changelog.json"),
         join(docsDir, "changelog.json"),
       );
+    if (existsSync(join(folderName, "dist/id_upgrades.json"))) {
+      copyFileSync(
+        join(folderName, "dist/id_upgrades.json"),
+        join(docsDir, "id_upgrades.json"),
+      );
+
+      const idUpgradePaths = JSON.parse(
+        readFileSync(join(docsDir, "id_upgrades.json")),
+      );
+      for (const historicalId in idUpgradePaths) {
+        const latestId = idUpgradePaths[historicalId];
+        copyFileSync(
+          join(latestDir, `${latestId}.svg`),
+          join(latestDir, `${historicalId}.svg`),
+        );
+      }
+    }
+
     if (existsSync(join(folderName, "dist/external_sources.json")))
       copyFileSync(
         join(folderName, "dist/external_sources.json"),
         join(docsDir, "external_sources.json"),
       );
-    if (existsSync(join(folderName, "dist/categories.json")))
+    if (existsSync(join(folderName, "dist/id_metadata.json")))
       copyFileSync(
-        join(folderName, "dist/categories.json"),
-        join(docsDir, "categories.json"),
+        join(folderName, "dist/id_metadata.json"),
+        join(docsDir, "id_metadata.json"),
       );
   }
 

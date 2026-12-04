@@ -1,0 +1,4475 @@
+{
+  "prepositions": [
+    "above",
+    "and",
+    "at",
+    "atop",
+    "behind",
+    "beside",
+    "between",
+    "from",
+    "in",
+    "into",
+    "on",
+    "onto",
+    "over",
+    "to",
+    "under",
+    "with",
+    "within"
+  ],
+  "relationalVerbs": [
+    "aiming",
+    "boarding",
+    "carrying",
+    "crossing",
+    "dragging",
+    "driving",
+    "dropping",
+    "holding",
+    "jockeying",
+    "kicking",
+    "massaging",
+    "meeting",
+    "paddling",
+    "piloting",
+    "racing",
+    "riding",
+    "shoveling",
+    "spiking",
+    "swinging",
+    "using",
+    "wearing"
+  ],
+  "stateVerbs": [
+    "ascending",
+    "balancing",
+    "climbing",
+    "crawling",
+    "cross_country_skiing",
+    "crouching",
+    "cruising",
+    "dancing",
+    "descending",
+    "diving",
+    "erupting",
+    "falling",
+    "fighting",
+    "flying",
+    "front_kicking",
+    "hanging",
+    "high_stepping",
+    "ice_skating",
+    "inline_skating",
+    "jumping",
+    "kneeling",
+    "leaping",
+    "lounging",
+    "open_armed",
+    "pointing",
+    "praying",
+    "reaching",
+    "rearing",
+    "running",
+    "shushing",
+    "sitting",
+    "ski_jumping",
+    "skiing",
+    "sledding",
+    "sleeping",
+    "sliding",
+    "slipping",
+    "snowboarding",
+    "snowshoeing",
+    "speaking",
+    "squatting",
+    "standing",
+    "swimming",
+    "taxiing",
+    "tow_skiing",
+    "vomiting",
+    "walking",
+    "wind_surfing"
+  ],
+  "stylePrefixes": [
+    "anime",
+    "cartoon",
+    "pixel"
+  ],
+  "variantPrefixes": [
+    "heavy",
+    "horizontal",
+    "narrow",
+    "rounded",
+    "tall",
+    "vertical",
+    "wide"
+  ],
+  "amountPrefixes": [
+    "crossed",
+    "stacked",
+    "opposing",
+    "double",
+    "triple",
+    "one",
+    "two",
+    "three",
+    "four",
+    "five",
+    "six"
+  ],
+  "suffixes": [
+    "bottom_left",
+    "bottom_right",
+    "down",
+    "downhill",
+    "filled",
+    "front",
+    "head",
+    "left_right",
+    "left",
+    "narrow",
+    "outline",
+    "outward",
+    "profile",
+    "right",
+    "top_left",
+    "top_right",
+    "top",
+    "up_down",
+    "up",
+    "uphill",
+    "wide"
+  ],
+  "categories": {
+    "3d_shape": {
+      "super": "shape"
+    },
+    "3x3_grid": {
+      "super": "grid"
+    },
+    "a": {
+      "commons": "Plain black SVG letter A icons",
+      "super": "letter"
+    },
+    "a_frame_sidewall_tent": {
+      "super": [
+        "a_frame_tent",
+        "wall_tent"
+      ]
+    },
+    "a_frame_signboard": {
+      "super": "signboard"
+    },
+    "a_frame_tent": {
+      "super": "tent"
+    },
+    "accessibility_symbol": {
+      "commons": "SVG accessibility icons"
+    },
+    "activity_panel": {
+      "super": "playground_equipment"
+    },
+    "adit": {
+      "super": "underground_infrastructure"
+    },
+    "aerial_cargo_lift": {
+      "super": "aerial_lift"
+    },
+    "aerial_drag_lift": {
+      "super": "aerial_lift"
+    },
+    "aerial_gondola": {
+      "super": "aerial_lift"
+    },
+    "aerial_j_bar_lift": {
+      "super": "aerial_lift"
+    },
+    "aerial_lift": {
+      "super": [
+        "aerialway",
+        "vehicle"
+      ]
+    },
+    "aerial_platter_lift": {
+      "super": "aerial_lift"
+    },
+    "aerial_t_bar_lift": {
+      "super": "aerial_lift"
+    },
+    "aerial_tram": {
+      "super": "aerial_lift"
+    },
+    "aerialway_pole": {
+      "super": [
+        "aerialway",
+        "pole"
+      ]
+    },
+    "ahimsa_hand": {
+      "super": [
+        "religious_symbol",
+        "hand"
+      ]
+    },
+    "airboat": {
+      "super": "motorboat"
+    },
+    "aircraft": {
+      "commons": "Plain black SVG aircraft icons",
+      "super": "vehicle"
+    },
+    "alien": {
+      "super": "creature"
+    },
+    "american_football": {
+      "super": "ball"
+    },
+    "american_sign_language_interpretation": {
+      "super": [
+        "hand",
+        "accessibility_symbol"
+      ]
+    },
+    "ampersand": {
+      "super": "typographical_symbol"
+    },
+    "amphitheater": {
+      "super": "theater"
+    },
+    "amphora": {
+      "super": "vase"
+    },
+    "amusement_ride": {
+      "super": "vehicle"
+    },
+    "analog_clock": {
+      "super": [
+        "clock",
+        "dial"
+      ]
+    },
+    "analog_tv": {
+      "super": "tv"
+    },
+    "analog_watch": {
+      "super": [
+        "watch",
+        "analog_clock"
+      ]
+    },
+    "angel_moroni": {
+      "super": "christian_symbol"
+    },
+    "angelfish": {
+      "super": "fish"
+    },
+    "animal": {
+      "commons": "Plain black SVG animal icons",
+      "super": "creature"
+    },
+    "anime": {
+      "match": "^anime_.+"
+    },
+    "ankh": {
+      "super": "religious_symbol"
+    },
+    "antenna_array": {
+      "super": "antenna"
+    },
+    "antibody": {
+      "super": "microbiology"
+    },
+    "anus": {
+      "super": "body_part"
+    },
+    "apartment_building": {
+      "super": "building"
+    },
+    "apple": {
+      "commons": [
+        "Plain black SVG fruit icons",
+        "SVG apple icons"
+      ],
+      "super": "fruit"
+    },
+    "apple_core": {
+      "super": [
+        "apple",
+        "damaged"
+      ]
+    },
+    "arch_gatway": {
+      "super": [
+        "arch",
+        "portal"
+      ]
+    },
+    "archery": {
+      "super": "sport"
+    },
+    "archery_arrow": {
+      "commons": "Arrow (weapon) icons",
+      "super": "archery"
+    },
+    "archery_bow": {
+      "commons": "Bow_icons",
+      "super": [
+        "archery",
+        "ranged_weapon"
+      ]
+    },
+    "arm": {
+      "super": "body_part"
+    },
+    "army_tent": {
+      "super": "tent"
+    },
+    "arrow": {
+      "commons": "Plain black SVG arrow icons",
+      "super": "shape"
+    },
+    "arrow_down": {
+      "commons": "Plain black SVG down arrow icons",
+      "super": "arrow"
+    },
+    "arrow_left": {
+      "commons": "Plain black SVG left arrow icons",
+      "super": "arrow"
+    },
+    "arrow_right": {
+      "commons": "Plain black SVG right arrow icons",
+      "super": "arrow"
+    },
+    "arrow_up": {
+      "commons": "Plain black SVG up arrow icons",
+      "super": "arrow"
+    },
+    "arrows_left_right": {
+      "commons": "Plain black SVG left and right arrow icons",
+      "super": "arrow"
+    },
+    "arrows_up_down": {
+      "commons": "Plain black SVG up and down arrow icons",
+      "super": "arrow"
+    },
+    "artwork": {},
+    "asterisk": {
+      "commons": "Asterisks"
+    },
+    "astrologers_hat": {
+      "super": "hat"
+    },
+    "at_sign": {
+      "commons": "At sign in SVG",
+      "super": [
+        "a",
+        "typographical_symbol"
+      ]
+    },
+    "atm": {
+      "commons": "ATM icons"
+    },
+    "atom": {
+      "super": "physics"
+    },
+    "atv": {
+      "super": [
+        "motor_vehicle",
+        "wheeled_vehicle"
+      ]
+    },
+    "audio_device": {
+      "super": "electronic_device"
+    },
+    "b": {
+      "commons": "Plain black SVG letter B icons",
+      "super": "letter"
+    },
+    "baby": {
+      "super": "person"
+    },
+    "bacteria": {
+      "super": "microbiology"
+    },
+    "badge_shield": {
+      "commons": "Plain black SVG shield icons"
+    },
+    "badminton": {
+      "commons": "Badminton icons",
+      "super": "sport"
+    },
+    "badminton_racket": {
+      "super": [
+        "badminton",
+        "racket"
+      ]
+    },
+    "bag": {
+      "commons": "Plain black SVG luggage icons",
+      "super": "container"
+    },
+    "bag_of_trash": {
+      "commons": "Waste bags",
+      "super": "waste_container"
+    },
+    "bagel": {
+      "super": "baked_good"
+    },
+    "baguette": {
+      "super": "loaf_of_bread"
+    },
+    "baht": {
+      "commons": "Baht sign",
+      "super": "currency_sign"
+    },
+    "baked_good": {
+      "super": "food"
+    },
+    "ball": {
+      "commons": "Plain black SVG sports balls icons",
+      "super": "sport_equipment"
+    },
+    "ball_tip_antenna": {
+      "super": "antenna"
+    },
+    "balloon": {
+      "super": "party_good"
+    },
+    "banana": {
+      "super": "fruit"
+    },
+    "banana_hand": {
+      "super": "banana"
+    },
+    "banknote": {
+      "commons": "Plain black SVG banknote icons",
+      "super": "legal_tender"
+    },
+    "bar": {
+      "super": "rectangle"
+    },
+    "barbed_hook": {
+      "super": "hook"
+    },
+    "barbell": {
+      "super": "fitness_equipment"
+    },
+    "barge": {
+      "super": "boat"
+    },
+    "barn": {
+      "super": [
+        "building",
+        "storage_structure"
+      ]
+    },
+    "barred_door": {
+      "super": [
+        "door",
+        "barred"
+      ]
+    },
+    "barred_window": {
+      "super": [
+        "window",
+        "barred"
+      ]
+    },
+    "barrel": {
+      "super": "container"
+    },
+    "barricade": {
+      "super": "barrier"
+    },
+    "barrier": {
+      "commons": "Barrier icons"
+    },
+    "baseball": {
+      "super": "ball"
+    },
+    "baseball_bat": {
+      "super": [
+        "sport_equipment",
+        "hand_tool"
+      ]
+    },
+    "basket": {
+      "super": "container"
+    },
+    "basket_swing": {
+      "super": "swing"
+    },
+    "basketball": {
+      "super": "ball"
+    },
+    "bathroom_scale": {
+      "super": "electronic_device"
+    },
+    "battery": {
+      "commons": "Plain black SVG battery icons",
+      "super": "electric_power"
+    },
+    "battlement": {
+      "commons": "Battlement icons",
+      "super": "barrier"
+    },
+    "bear": {
+      "commons": "Plain black SVG bear icons",
+      "super": "carnivore"
+    },
+    "bear_spray_can": {
+      "super": "spray_can"
+    },
+    "bed": {
+      "commons": "Plain black SVG bed icons",
+      "super": "furniture"
+    },
+    "bee": {
+      "super": "insect"
+    },
+    "bee_skep": {
+      "super": "animal_dwelling"
+    },
+    "beer_bottle": {
+      "super": "drink_bottle"
+    },
+    "beer_bottles_row": {
+      "super": "beer_bottle"
+    },
+    "beer_mug": {
+      "super": "drink_mug"
+    },
+    "bell": {
+      "super": "musical_instrument"
+    },
+    "bench": {
+      "commons": "Plain black SVG bench icons",
+      "super": "seat"
+    },
+    "bent_tobacco_pipe": {
+      "super": "smoking"
+    },
+    "bento": {
+      "super": "prepared_food"
+    },
+    "bicycle": {
+      "commons": "Plain black SVG bicycle icons",
+      "super": "wheeled_vehicle"
+    },
+    "bicycle_barrier": {
+      "super": "barrier"
+    },
+    "bifold_map": {
+      "super": "paper_map"
+    },
+    "bifold_pamphlet": {
+      "super": "paper_media"
+    },
+    "big_top_tent": {
+      "super": "tent"
+    },
+    "bile_duct": {
+      "super": "internal_organ"
+    },
+    "billboard": {
+      "super": "sign"
+    },
+    "binocular": {
+      "super": "telescope"
+    },
+    "biohazard_symbol": {
+      "super": "warning_symbol"
+    },
+    "bird": {
+      "commons": "Plain black SVG bird icons",
+      "super": [
+        "animal",
+        "winged_creature"
+      ]
+    },
+    "bison": {
+      "super": "ungulate"
+    },
+    "bite": {
+      "super": "damaged"
+    },
+    "bladder": {
+      "super": "internal_organ"
+    },
+    "bladed_weapon": {
+      "super": "weapon"
+    },
+    "bleachers": {
+      "super": "seat"
+    },
+    "blood_cell": {
+      "super": "microbiology"
+    },
+    "board": {
+      "super": [
+        "vehicle",
+        "sport_equipment"
+      ]
+    },
+    "boat": {
+      "super": "watercraft"
+    },
+    "boba": {
+      "super": "food"
+    },
+    "body_part": {
+      "commons": "Plain black SVG medical icons",
+      "super": "medical_science"
+    },
+    "bohr_atomic_model": {
+      "super": "atom"
+    },
+    "bollard": {
+      "super": "barrier"
+    },
+    "bollard_row": {
+      "super": "bollard"
+    },
+    "bolt": {
+      "super": "electric_power"
+    },
+    "bone": {
+      "super": "body_part"
+    },
+    "book": {
+      "commons": "Plain black SVG book icons",
+      "super": "paper_media"
+    },
+    "boombox": {
+      "super": "speaker"
+    },
+    "border_officer": {
+      "super": "officer"
+    },
+    "bottle": {
+      "commons": "Bottle icons",
+      "super": "container"
+    },
+    "bouncy_cushion": {
+      "super": "playground_equipment"
+    },
+    "boundary": {
+      "commons": "Plain black SVG icon maps",
+      "match": "^(belgium|netherlands|madagascar)$"
+    },
+    "bowl": {
+      "super": "dishware"
+    },
+    "bowling": {
+      "commons": "Bowling icons",
+      "super": "sport"
+    },
+    "bowling_ball": {
+      "super": [
+        "ball",
+        "bowling"
+      ]
+    },
+    "bowling_pin": {
+      "super": [
+        "bowling",
+        "sport_equipment"
+      ]
+    },
+    "box": {
+      "super": "packaging"
+    },
+    "box_gabled_building": {
+      "super": [
+        "gabled_building",
+        "box_gabled_roof"
+      ]
+    },
+    "box_gabled_roof": {
+      "super": "gabled_roof"
+    },
+    "box_gabled_shelter": {
+      "super": [
+        "gabled_shelter",
+        "box_gabled_roof"
+      ]
+    },
+    "box_truck": {
+      "super": "truck"
+    },
+    "boxing_glove": {
+      "super": [
+        "sport_equipment",
+        "glove"
+      ]
+    },
+    "branch": {
+      "super": "wood"
+    },
+    "brass_instrument": {
+      "super": "musical_instrument"
+    },
+    "bread": {
+      "super": "baked_good"
+    },
+    "brick": {
+      "commons": "Brick icons"
+    },
+    "brick_trowel": {
+      "super": "trowel"
+    },
+    "brick_wall": {
+      "super": [
+        "brick",
+        "wall"
+      ]
+    },
+    "bridge": {
+      "commons": "SVG bridge icons",
+      "super": "erected_structure"
+    },
+    "bridge_shape": {
+      "super": [
+        "bridge",
+        "shape"
+      ]
+    },
+    "bridge_tied_arch": {
+      "super": "bridge"
+    },
+    "briefcase": {
+      "commons": "Plain black SVG briefcase icons",
+      "super": "bag"
+    },
+    "broadleaved_tree": {
+      "super": "tree"
+    },
+    "broadshouldered_person": {
+      "super": "person"
+    },
+    "budded_latin_cross": {
+      "super": "christian_cross"
+    },
+    "buffer_stop": {
+      "super": [
+        "barrier",
+        "railway_infrastructure"
+      ]
+    },
+    "building": {
+      "commons": "Plain black SVG building icons",
+      "super": "erected_structure"
+    },
+    "bulbed_star": {
+      "super": "star"
+    },
+    "bull": {
+      "super": "cattle"
+    },
+    "bulldozer": {
+      "super": "construction_vehicle"
+    },
+    "bullet_train": {
+      "super": "train"
+    },
+    "bulletin_board": {
+      "super": "sign"
+    },
+    "bundesadler": {
+      "super": "eagle"
+    },
+    "bunkbed": {
+      "super": "bed"
+    },
+    "bunker": {
+      "super": "building"
+    },
+    "bunker_silo": {
+      "super": "storage_structure"
+    },
+    "burger": {
+      "super": "prepared_food"
+    },
+    "bus": {
+      "commons": "Plain black SVG bus icons",
+      "super": [
+        "transit_vehicle",
+        "wheeled_vehicle"
+      ]
+    },
+    "bust": {
+      "super": "statue"
+    },
+    "butterfly": {
+      "super": "insect"
+    },
+    "button": {
+      "super": "fastener"
+    },
+    "c": {
+      "commons": "Plain black SVG letter C icons",
+      "super": "letter"
+    },
+    "cable_railway_track": {
+      "super": "railway_track"
+    },
+    "cactus": {
+      "super": "plant"
+    },
+    "cairn": {
+      "super": "rock"
+    },
+    "calculator": {
+      "super": "electronic_device"
+    },
+    "camper_trailer": {
+      "super": "trailer"
+    },
+    "campfire": {
+      "super": "fire"
+    },
+    "campsite": {
+      "super": "tent"
+    },
+    "candle": {
+      "super": "lamp"
+    },
+    "candlepin": {
+      "super": "bowling_pin"
+    },
+    "candy": {
+      "super": "food"
+    },
+    "canine": {
+      "super": "carnivore"
+    },
+    "canister_vacuum_cleaner": {
+      "super": "vacuum_cleaner"
+    },
+    "canoe": {
+      "commons": "Plain black SVG canoe icons",
+      "super": "paddlecraft"
+    },
+    "cape_landform": {
+      "super": "landform"
+    },
+    "capital_star": {
+      "super": "star"
+    },
+    "capsule_pill": {
+      "super": "pill"
+    },
+    "car": {
+      "commons": "Plain black SVG automobile icons",
+      "super": [
+        "motor_vehicle",
+        "wheeled_vehicle"
+      ]
+    },
+    "car_battery": {
+      "super": [
+        "car_part",
+        "battery"
+      ]
+    },
+    "car_part": {},
+    "car_wheel": {
+      "super": [
+        "wheel",
+        "car_part"
+      ]
+    },
+    "cargobike": {
+      "super": "bicycle"
+    },
+    "carnivore": {
+      "super": "mammal"
+    },
+    "carousel": {
+      "super": [
+        "amusement_ride",
+        "horse"
+      ]
+    },
+    "carpet": {
+      "super": "flooring"
+    },
+    "carriage": {
+      "super": "trailer"
+    },
+    "cart": {
+      "super": "wheeled_vehicle"
+    },
+    "cartoon": {
+      "match": "^cartoon_.+"
+    },
+    "cast_iron_key": {
+      "super": "key"
+    },
+    "castle": {
+      "commons": "Plain black SVG castle icons",
+      "super": "building"
+    },
+    "castle_gate": {
+      "super": "castle"
+    },
+    "castle_keep": {
+      "super": "castle"
+    },
+    "castle_tower": {
+      "super": "castle"
+    },
+    "cat": {
+      "commons": "Plain black SVG cat icons",
+      "super": "carnivore"
+    },
+    "cattle": {
+      "commons": "Plain black SVG cattle icons",
+      "super": "ungulate"
+    },
+    "cattle_grid": {
+      "super": "portal"
+    },
+    "cave": {
+      "super": "landform"
+    },
+    "cell_nuclei": {
+      "super": "microbiology"
+    },
+    "celtic_cross": {
+      "super": "christian_cross"
+    },
+    "centered_paragraph": {
+      "super": "paragraph"
+    },
+    "chainsaw": {
+      "super": "power_tool"
+    },
+    "chair": {
+      "super": "seat"
+    },
+    "chairlift": {
+      "super": [
+        "aerial_lift",
+        "seat"
+      ]
+    },
+    "champagne_bottle": {
+      "super": "drink_bottle"
+    },
+    "chapel": {
+      "super": "building"
+    },
+    "charging_station": {
+      "super": [
+        "fuel_station",
+        "power_cord"
+      ]
+    },
+    "checkered_flag": {
+      "super": "flag"
+    },
+    "checkmark": {
+      "commons": "Plain black SVG check mark icons"
+    },
+    "cheese": {
+      "super": "food"
+    },
+    "cheese_wedge": {
+      "super": "cheese"
+    },
+    "cheese_wedge_hat": {
+      "super": [
+        "cheese_wedge",
+        "hat"
+      ]
+    },
+    "chefs_knife": {
+      "super": "kitchen_knife"
+    },
+    "cherry": {
+      "super": "fruit"
+    },
+    "chess": {
+      "super": "game"
+    },
+    "chess_knight": {
+      "super": [
+        "chess_piece",
+        "horse"
+      ]
+    },
+    "chess_piece": {
+      "super": "chess"
+    },
+    "chest_of_drawers": {
+      "super": "furniture"
+    },
+    "chevron": {
+      "super": "arrow"
+    },
+    "chicane_arrow": {
+      "super": "arrow"
+    },
+    "chicken": {
+      "super": "poultry"
+    },
+    "child": {
+      "super": "person"
+    },
+    "chip": {
+      "super": "food"
+    },
+    "chip_bag": {
+      "super": "wrapper"
+    },
+    "chipped_log": {
+      "super": "firewood"
+    },
+    "chocolate": {
+      "super": "candy"
+    },
+    "chocolate_drop": {
+      "super": "chocolate"
+    },
+    "chopstick": {
+      "commons": "Plain black SVG chopstick icons",
+      "super": "cutlery"
+    },
+    "christian_cross": {
+      "super": [
+        "christian_symbol",
+        "cross"
+      ]
+    },
+    "christian_symbol": {
+      "super": "religious_symbol"
+    },
+    "cigarette": {
+      "super": "smoking"
+    },
+    "cindercone_volcano": {
+      "super": [
+        "volcano",
+        "mountain"
+      ]
+    },
+    "circle": {
+      "commons": "Plain black round SVG icons",
+      "super": "shape"
+    },
+    "circle_a": {
+      "super": "symbol"
+    },
+    "circular_labyrinth": {
+      "super": "labyrinth"
+    },
+    "circular_pill": {
+      "super": "pill"
+    },
+    "city_building": {
+      "super": "building"
+    },
+    "clapperboard": {
+      "super": "movie"
+    },
+    "classical_building": {
+      "super": [
+        "building",
+        "classical"
+      ]
+    },
+    "classical_statue": {
+      "super": [
+        "statue",
+        "classical"
+      ]
+    },
+    "cleaver": {
+      "super": "kitchen_knife"
+    },
+    "climbing_frame": {
+      "super": "playground_equipment"
+    },
+    "climbing_rope": {
+      "super": [
+        "sport_equipment",
+        "rope"
+      ]
+    },
+    "climbing_wall": {
+      "super": "playground_equipment"
+    },
+    "clock": {
+      "super": "device"
+    },
+    "clothing": {
+      "commons": "Plain black SVG clothing icons"
+    },
+    "club": {
+      "super": "card_suit"
+    },
+    "club_chair": {
+      "super": "seat"
+    },
+    "coconut_palm_tree": {
+      "super": "palm_tree"
+    },
+    "coffee": {
+      "super": "drink"
+    },
+    "coffee_bean": {
+      "super": "coffee"
+    },
+    "coffee_mug": {
+      "super": "drink_mug"
+    },
+    "coin": {
+      "super": "legal_tender"
+    },
+    "column_shrine": {
+      "super": "erected_structure"
+    },
+    "comb": {
+      "super": [
+        "hand_tool",
+        "hair_care"
+      ]
+    },
+    "comedy_mask": {
+      "super": [
+        "mask",
+        "theater"
+      ]
+    },
+    "commercial_building": {
+      "super": "building"
+    },
+    "compact_box_truck": {
+      "super": "box_truck"
+    },
+    "compass": {
+      "super": "dial"
+    },
+    "confetti_ball": {
+      "super": "party_good"
+    },
+    "confucian_bell": {
+      "super": [
+        "bell",
+        "religious_symbol"
+      ]
+    },
+    "conifer_tree": {
+      "super": "tree"
+    },
+    "construction_vehicle": {
+      "super": [
+        "motor_vehicle",
+        "construction_equipment"
+      ]
+    },
+    "container": {
+      "commons": "Plain black SVG container icons"
+    },
+    "continent_boundary": {
+      "match": "africa",
+      "super": "boundary"
+    },
+    "conveyor": {
+      "super": "vehicle"
+    },
+    "coral": {
+      "super": "marine_animal"
+    },
+    "corn": {
+      "super": "grain"
+    },
+    "corn_cob": {
+      "super": "corn"
+    },
+    "cot": {
+      "super": "bed"
+    },
+    "cot_campsite": {
+      "super": "cot"
+    },
+    "couch": {
+      "super": "seat"
+    },
+    "cowboy_hat": {
+      "super": "hat"
+    },
+    "crab": {
+      "super": "marine_animal"
+    },
+    "crack": {
+      "super": "damaged"
+    },
+    "crane": {
+      "super": "erected_structure"
+    },
+    "crate": {
+      "super": "box"
+    },
+    "creature": {},
+    "crescent": {
+      "super": "religious_symbol"
+    },
+    "croissant": {
+      "super": "baked_good"
+    },
+    "cross": {},
+    "crosshair": {
+      "super": "target"
+    },
+    "crosswalk_marking": {
+      "super": "crosswalk"
+    },
+    "crosswalk_markings_dashes": {
+      "super": "crosswalk_marking"
+    },
+    "crosswalk_markings_dots": {
+      "super": "crosswalk_marking"
+    },
+    "crosswalk_markings_ladder": {
+      "super": "crosswalk_marking"
+    },
+    "crosswalk_markings_ladder_paired": {
+      "super": "crosswalk_marking"
+    },
+    "crosswalk_markings_ladder_skewed": {
+      "super": "crosswalk_marking"
+    },
+    "crosswalk_markings_lines": {
+      "super": "crosswalk_marking"
+    },
+    "crosswalk_markings_lines_paired": {
+      "super": "crosswalk_marking"
+    },
+    "crosswalk_markings_surface": {
+      "super": "crosswalk_marking"
+    },
+    "crosswalk_markings_zebra": {
+      "super": "crosswalk_marking"
+    },
+    "crosswalk_markings_zebra_double": {
+      "super": "crosswalk_marking"
+    },
+    "crosswalk_markings_zebra_paired": {
+      "super": "crosswalk_marking"
+    },
+    "crowd_of_people": {
+      "super": "person"
+    },
+    "crown": {
+      "super": "headwear"
+    },
+    "crystal_ball": {
+      "super": "crystal"
+    },
+    "cube": {
+      "super": "3d_shape"
+    },
+    "cup": {
+      "super": "kitchenware"
+    },
+    "cupcake": {
+      "super": "baked_good"
+    },
+    "curb": {},
+    "curling_stone": {
+      "super": "sport_equipment"
+    },
+    "currency_sign": {
+      "commons": "Plain black SVG currency icons",
+      "super": "money"
+    },
+    "curtain": {
+      "super": "window"
+    },
+    "cutlass": {
+      "super": "sword"
+    },
+    "cutlery": {
+      "super": [
+        "hand_tool",
+        "kitchenware"
+      ]
+    },
+    "cylinder": {
+      "super": "3d_shape"
+    },
+    "d": {
+      "commons": "Plain black SVG letter D icons",
+      "super": "letter"
+    },
+    "dagger": {
+      "commons": "Dagger icons",
+      "super": "bladed_weapon"
+    },
+    "daisy": {
+      "super": "flower"
+    },
+    "dam": {
+      "super": [
+        "water_infrastructure",
+        "barrier"
+      ]
+    },
+    "damaged": {
+      "commons": "Damaged object icons"
+    },
+    "deer": {
+      "commons": "Plain black SVG deer icons",
+      "super": "ungulate"
+    },
+    "deer_head": {
+      "super": "deer"
+    },
+    "delicate_arch": {
+      "super": "natural_arch"
+    },
+    "detergent_bottle": {
+      "super": "bottle"
+    },
+    "dharma_wheel": {
+      "super": [
+        "wheel",
+        "religious_symbol"
+      ]
+    },
+    "dial": {
+      "super": "device"
+    },
+    "diamond": {
+      "super": "quadrilateral"
+    },
+    "diaper": {
+      "super": "clothing"
+    },
+    "die": {
+      "commons": "SVG dice icons",
+      "match": "^(die|dice|die_face)$",
+      "super": "game"
+    },
+    "diesel_train": {
+      "super": "train"
+    },
+    "digital_totem": {
+      "super": "screen"
+    },
+    "disc_golf_basket": {
+      "super": "sport_equipment"
+    },
+    "dish": {
+      "super": "kitchenware"
+    },
+    "dishware": {
+      "super": "kitchenware"
+    },
+    "dispensing_machine": {
+      "commons": "Vending machine icons",
+      "super": [
+        "standalone_machine"
+      ]
+    },
+    "diving_mask": {
+      "super": "mask"
+    },
+    "dna": {
+      "super": "microbiology"
+    },
+    "dog": {
+      "commons": "Plain black SVG dog icons",
+      "super": "canine"
+    },
+    "dog_sled": {
+      "commons": "Dogsled icons",
+      "super": "sled"
+    },
+    "dollar": {
+      "commons": "Dollar sign",
+      "super": "currency_sign"
+    },
+    "domed_tower": {
+      "super": "building"
+    },
+    "donut": {
+      "super": "baked_good"
+    },
+    "door": {
+      "super": "portal"
+    },
+    "dot": {
+      "super": "circle"
+    },
+    "dove": {
+      "super": "bird"
+    },
+    "drafting_compass": {
+      "super": "hand_tool"
+    },
+    "drink": {
+      "super": "food_and_drink"
+    },
+    "drink_bottle": {
+      "commons": "Beverage bottle icons",
+      "super": [
+        "drink",
+        "bottle"
+      ]
+    },
+    "drink_can": {
+      "super": [
+        "drink",
+        "container"
+      ]
+    },
+    "drink_cup": {
+      "super": "drinkware"
+    },
+    "drink_mug": {
+      "super": "drinkware"
+    },
+    "drinking_glass": {
+      "super": "drinkware"
+    },
+    "drinkware": {
+      "super": [
+        "drink",
+        "kitchenware"
+      ]
+    },
+    "drone_aircraft": {
+      "super": "aircraft"
+    },
+    "droplet": {
+      "commons": "Plain black SVG drop icons",
+      "super": "shape"
+    },
+    "duck": {
+      "super": "waterfowl"
+    },
+    "dumbbell": {
+      "super": "fitness_equipment"
+    },
+    "dvd": {
+      "super": "optical_disk"
+    },
+    "dvd_case": {
+      "super": [
+        "dvd",
+        "packaging"
+      ]
+    },
+    "e": {
+      "commons": "Plain black SVG letter E icons",
+      "super": "letter"
+    },
+    "eagle": {
+      "super": "raptor"
+    },
+    "ear": {
+      "commons": "Plain black SVG ear icons",
+      "super": "body_part"
+    },
+    "eaved_box_gabled_building": {
+      "super": [
+        "eaved_gabled_building",
+        "box_gabled_building"
+      ]
+    },
+    "eaved_building": {
+      "super": [
+        "eave",
+        "building"
+      ]
+    },
+    "eaved_gabled_building": {
+      "super": [
+        "eaved_building",
+        "gabled_building"
+      ]
+    },
+    "eaved_gabled_shelter": {
+      "super": [
+        "eaved_shelter",
+        "gabled_shelter"
+      ]
+    },
+    "eaved_hipped_roof": {
+      "super": [
+        "eave",
+        "hipped_roof"
+      ]
+    },
+    "eaved_leanto_building": {
+      "super": [
+        "eaved_building",
+        "leanto_building"
+      ]
+    },
+    "eaved_leanto_shelter": {
+      "super": [
+        "eaved_shelter",
+        "leanto_shelter"
+      ]
+    },
+    "eaved_open_gabled_building": {
+      "super": [
+        "eaved_gabled_building",
+        "open_gabled_building"
+      ]
+    },
+    "eaved_open_pitched_building": {
+      "super": [
+        "eaved_building",
+        "open_pitched_building"
+      ]
+    },
+    "eaved_rectangular_shelter": {
+      "super": [
+        "eaved_shelter",
+        "rectangular_shelter"
+      ]
+    },
+    "eaved_shelter": {
+      "super": [
+        "eave",
+        "shelter"
+      ]
+    },
+    "egg": {
+      "super": "food"
+    },
+    "eight_point_asterisk": {
+      "super": "asterisk"
+    },
+    "eighth_note": {
+      "super": "musical_note"
+    },
+    "electric_appliance": {
+      "super": "electricity"
+    },
+    "electric_power": {
+      "super": "electricity"
+    },
+    "electrical_diagram_symbols": {
+      "commons": "SVG electrical symbols",
+      "match": "^electrical_.+",
+      "super": "electricity"
+    },
+    "electricity": {
+      "commons": "Electrical icons"
+    },
+    "electronic_device": {
+      "super": [
+        "device",
+        "electricity"
+      ]
+    },
+    "elephant": {
+      "super": "mammal"
+    },
+    "elevated_landform": {
+      "super": "landform"
+    },
+    "entrance_station": {
+      "super": [
+        "building",
+        "sign"
+      ]
+    },
+    "envelope": {
+      "commons": "Plain black SVG envelope icons",
+      "super": [
+        "paper",
+        "mail"
+      ]
+    },
+    "enzyme": {
+      "super": "microbiology"
+    },
+    "erected_structure": {
+      "super": "infrastructure"
+    },
+    "escalator": {
+      "super": [
+        "conveyor",
+        "steps"
+      ]
+    },
+    "euro": {
+      "commons": "Euro sign",
+      "super": "currency_sign"
+    },
+    "exclamation_point": {
+      "commons": "Plain black SVG exclamation mark icons",
+      "super": "punctuation_mark"
+    },
+    "eye": {
+      "commons": "Plain black SVG eye icons",
+      "super": "body_part"
+    },
+    "eye_patch": {
+      "super": "eyewear"
+    },
+    "eyebrow": {
+      "super": "eye"
+    },
+    "eyeglasses": {
+      "commons": "SVG glasses icons",
+      "super": [
+        "eyewear",
+        "optical_instrument"
+      ]
+    },
+    "eyelash": {
+      "super": "eye"
+    },
+    "eyewear": {
+      "super": "headwear"
+    },
+    "f": {
+      "commons": "Plain black SVG letter F icons",
+      "super": "letter"
+    },
+    "f22_raptor_fighter_jet": {
+      "super": "fighter_jet_plane"
+    },
+    "face": {
+      "match": "(^|_)face(_|$)"
+    },
+    "face_mask": {
+      "super": "protective_mask"
+    },
+    "fallout_shelter_symbol": {
+      "super": "radiation_symbol"
+    },
+    "faravahar": {
+      "super": "religious_symbol"
+    },
+    "female_groin": {
+      "super": "groin"
+    },
+    "female_reproductive_system": {
+      "super": "internal_organ"
+    },
+    "fence": {
+      "commons": "Fence icons",
+      "super": "barrier"
+    },
+    "ferris_wheel": {
+      "super": "amusement_ride"
+    },
+    "ferryboat": {
+      "super": "motorboat"
+    },
+    "field_hockey_stick": {
+      "super": [
+        "hand_tool",
+        "sport_equipment"
+      ]
+    },
+    "fighter_jet_plane": {
+      "super": "jet_plane"
+    },
+    "file_box": {
+      "super": "box"
+    },
+    "fillet_knife": {
+      "super": "kitchen_knife"
+    },
+    "film": {
+      "super": [
+        "physical_media",
+        "movie"
+      ]
+    },
+    "film_movie_projector": {
+      "super": "movie"
+    },
+    "finger": {
+      "super": "hand"
+    },
+    "fingernail": {
+      "super": "finger"
+    },
+    "fingernail_polished": {
+      "super": "fingernail"
+    },
+    "fire": {
+      "commons": "Plain black SVG fire icons"
+    },
+    "fire_extinguisher": {
+      "super": "spray_can"
+    },
+    "firewood": {
+      "super": "wood"
+    },
+    "firewood_pile": {
+      "super": "firewood"
+    },
+    "fish": {
+      "commons": "Plain black SVG fish icons",
+      "super": "marine_animal"
+    },
+    "fitness_equipment": {
+      "super": "sport_equipment"
+    },
+    "flag": {
+      "commons": "Plain black SVG flag icons"
+    },
+    "flag_handle": {
+      "super": "flag"
+    },
+    "flagpole": {
+      "super": [
+        "flag",
+        "pole"
+      ]
+    },
+    "flagstick": {
+      "super": "flag"
+    },
+    "flame": {
+      "super": "fire"
+    },
+    "flaming_chalice": {
+      "super": "religious_symbol"
+    },
+    "flash_camera": {
+      "super": "camera"
+    },
+    "flat_coin": {
+      "super": "coin"
+    },
+    "flat_head_thumb_tack": {
+      "super": "pin"
+    },
+    "flatbed_truck": {
+      "super": "truck"
+    },
+    "flintlock_pistol": {
+      "super": "pistol"
+    },
+    "floatation_device": {
+      "super": "maritime_device"
+    },
+    "floodlight": {
+      "super": "lamp"
+    },
+    "floor_lamp": {
+      "super": "lamp"
+    },
+    "flower": {
+      "super": "plant"
+    },
+    "flower_bouquet": {
+      "super": "flower"
+    },
+    "flush_curb": {
+      "super": "curb"
+    },
+    "flying_saucer": {
+      "super": "spacecraft"
+    },
+    "food": {
+      "super": "food_and_drink"
+    },
+    "food_and_drink": {
+      "commons": "Plain black SVG food and drink icons"
+    },
+    "food_truck": {
+      "super": "truck"
+    },
+    "foot": {
+      "super": "body_part"
+    },
+    "footwear": {
+      "commons": "Plain black SVG footwear icons",
+      "super": "clothing"
+    },
+    "fork": {
+      "commons": "Plain black SVG fork icons",
+      "super": "cutlery"
+    },
+    "fort": {
+      "super": "castle"
+    },
+    "fortress": {
+      "super": "fort"
+    },
+    "fountain": {
+      "commons": "Plain black SVG fountain icons"
+    },
+    "four_square_court": {
+      "super": "sport_court"
+    },
+    "freight_car": {
+      "super": "train"
+    },
+    "frozen_treat": {
+      "super": [
+        "food",
+        "ice"
+      ]
+    },
+    "fruit": {
+      "commons": "Plain black SVG fruit icons",
+      "super": "food"
+    },
+    "fuel_station": {},
+    "funnel": {
+      "super": "tool"
+    },
+    "furniture": {
+      "commons": "Plain black SVG furniture icons"
+    },
+    "g": {
+      "commons": "Plain black SVG letter G icons",
+      "super": "letter"
+    },
+    "gabled_building": {
+      "super": [
+        "gabled_roof",
+        "building"
+      ]
+    },
+    "gabled_roof": {
+      "super": "roof"
+    },
+    "gabled_shelter": {
+      "super": [
+        "gabled_roof",
+        "shelter"
+      ]
+    },
+    "gallbladder": {
+      "super": "internal_organ"
+    },
+    "gambling": {
+      "super": "game"
+    },
+    "game": {
+      "super": "toy"
+    },
+    "game_controller": {
+      "super": [
+        "input_device",
+        "video_game"
+      ]
+    },
+    "garage": {
+      "super": [
+        "storage_structure",
+        "building"
+      ]
+    },
+    "gas_flame": {
+      "super": "flame"
+    },
+    "gasoline_pump": {
+      "commons": "Plain black SVG fuel pump icons",
+      "super": "fuel_station"
+    },
+    "gate": {
+      "commons": "Gate icons",
+      "super": "portal"
+    },
+    "gavel": {
+      "super": "hand_tool"
+    },
+    "gazebo": {
+      "super": "building"
+    },
+    "genie_lamp": {
+      "super": "lamp"
+    },
+    "ghost": {
+      "super": "creature"
+    },
+    "giftwrapped_box": {
+      "super": "box"
+    },
+    "giraffe": {
+      "super": "ungulate"
+    },
+    "glider_circles": {
+      "commons": "glider_circles",
+      "super": [
+        "circle",
+        "glider_pattern"
+      ]
+    },
+    "glider_pattern": {
+      "commons": "Glider (Conway's Game of Life)"
+    },
+    "globe": {
+      "super": "map"
+    },
+    "globe_gasoline_pump": {
+      "super": "gasoline_pump"
+    },
+    "glove": {
+      "super": [
+        "clothing",
+        "hand"
+      ]
+    },
+    "goggles": {
+      "super": [
+        "protective_clothing",
+        "eyewear"
+      ]
+    },
+    "golf_cart": {
+      "super": "motor_vehicle"
+    },
+    "gown": {
+      "super": "dress"
+    },
+    "grain": {
+      "super": "food"
+    },
+    "grape": {
+      "super": "fruit"
+    },
+    "grass": {
+      "super": "leaf"
+    },
+    "gravestone": {
+      "super": "memorial_stone"
+    },
+    "greek_cross": {
+      "super": "christian_cross"
+    },
+    "greenhouse": {
+      "super": "building"
+    },
+    "grid": {
+      "super": "square"
+    },
+    "groin": {
+      "super": "body_part"
+    },
+    "guidepost": {
+      "super": "sign"
+    },
+    "gull": {
+      "super": "bird"
+    },
+    "gun": {
+      "super": "ranged_weapon"
+    },
+    "h": {
+      "commons": "Plain black SVG letter H icons",
+      "super": "letter"
+    },
+    "hair_dryer": {
+      "super": [
+        "hand_tool",
+        "hair_care",
+        "electric_appliance"
+      ]
+    },
+    "hairy_caterpillar": {
+      "super": "insect"
+    },
+    "hammer": {
+      "super": "hand_tool"
+    },
+    "hand": {
+      "commons": "Plain black SVG hand icons",
+      "super": "body_part"
+    },
+    "hand_grenade": {
+      "super": "weapon"
+    },
+    "hand_tool": {
+      "super": "tool"
+    },
+    "handled_bowl": {
+      "super": "bowl"
+    },
+    "handled_comb": {
+      "super": "comb"
+    },
+    "handled_teacup": {
+      "super": "teacup"
+    },
+    "handshake": {
+      "super": "hand"
+    },
+    "handwheel": {
+      "super": "wheel"
+    },
+    "hangar": {
+      "super": "building"
+    },
+    "hanging_rail_transit_vehicle": {
+      "super": "train"
+    },
+    "hanging_sign": {
+      "super": "sign"
+    },
+    "hard_candy": {
+      "super": "candy"
+    },
+    "hash": {
+      "commons": "Hash",
+      "super": "typographical_symbol"
+    },
+    "hat": {
+      "super": "headwear"
+    },
+    "hazmat_suit": {
+      "super": "protective_clothing"
+    },
+    "headlamp": {
+      "super": "lamp"
+    },
+    "headwear": {
+      "commons": "Plain black SVG headgear icons",
+      "super": "clothing"
+    },
+    "hearing_accessibility_symbol": {
+      "super": [
+        "ear",
+        "accessibility_symbol"
+      ]
+    },
+    "heart": {
+      "commons": "Plain black SVG heart icons",
+      "super": [
+        "card_suit",
+        "shape"
+      ]
+    },
+    "heart_organ": {
+      "super": "internal_organ"
+    },
+    "heart_shaped_carriage": {
+      "super": [
+        "heart",
+        "carriage"
+      ]
+    },
+    "hedge": {
+      "super": [
+        "shrub",
+        "barrier"
+      ]
+    },
+    "helicopter": {
+      "commons": "Plain black SVG helicopter icons",
+      "super": "aircraft"
+    },
+    "hill": {
+      "super": "elevated_landform"
+    },
+    "hipped_roof": {
+      "super": "roof"
+    },
+    "honeycomb": {
+      "super": [
+        "food",
+        "animal_dwelling"
+      ]
+    },
+    "horizontal_storage_tank": {
+      "super": "storage_tank"
+    },
+    "horn_cleat": {
+      "super": [
+        "fastener",
+        "maritime_device"
+      ]
+    },
+    "horse": {
+      "commons": "Plain black SVG horse icons",
+      "super": [
+        "ungulate",
+        "vehicle"
+      ]
+    },
+    "horse_spring_rider": {
+      "super": [
+        "spring_rider",
+        "horse"
+      ]
+    },
+    "hospital_h": {
+      "super": "h"
+    },
+    "house": {
+      "super": "building"
+    },
+    "houseboat": {
+      "super": [
+        "boat",
+        "house"
+      ]
+    },
+    "human_head": {
+      "super": "body_part"
+    },
+    "hunting_stand": {
+      "super": "building"
+    },
+    "i": {
+      "commons": "Plain black SVG letter I icons",
+      "super": "letter"
+    },
+    "ice": {
+      "commons": "Ice icons"
+    },
+    "ice_cream": {
+      "commons": "Plain black SVG ice cream icons",
+      "super": "frozen_treat"
+    },
+    "ice_cube": {
+      "super": [
+        "ice",
+        "cube"
+      ]
+    },
+    "ice_pop": {
+      "commons": "Ice lollipop icons",
+      "super": "frozen_treat"
+    },
+    "ice_skate": {
+      "super": "skate"
+    },
+    "ichthys": {
+      "super": "christian_symbol"
+    },
+    "icicle": {
+      "super": "ice"
+    },
+    "icy_eave": {
+      "super": [
+        "eave",
+        "ice"
+      ]
+    },
+    "id_card": {
+      "super": "personal_identification"
+    },
+    "inclined_information_panel": {
+      "super": "sign"
+    },
+    "industrial_building": {
+      "super": "building"
+    },
+    "info_i": {
+      "super": "i"
+    },
+    "information_board": {
+      "super": "sign"
+    },
+    "inline_skate": {
+      "super": [
+        "skate",
+        "wheeled_vehicle"
+      ]
+    },
+    "input_device": {
+      "super": "device"
+    },
+    "inscription": {
+      "super": "sign"
+    },
+    "insect": {
+      "super": "animal"
+    },
+    "internal_organ": {
+      "super": "body_part"
+    },
+    "international_wheelchair_symbol": {
+      "commons": "Plain black SVG wheelchair user icons",
+      "super": [
+        "wheelchair",
+        "accessibility_symbol"
+      ]
+    },
+    "intestine": {
+      "super": "body_part"
+    },
+    "invader": {
+      "super": "alien"
+    },
+    "isosceles_trapezoid": {
+      "super": "trapezoid"
+    },
+    "j": {
+      "commons": "Plain black SVG letter J icons",
+      "super": "letter"
+    },
+    "jack_o_lantern": {
+      "super": [
+        "pumpkin",
+        "lantern"
+      ]
+    },
+    "japanese_map_symbol": {
+      "commons": "SVG map symbols of Japan",
+      "match": "^jp_.+"
+    },
+    "japanese_teacup": {
+      "super": "teacup"
+    },
+    "jar": {
+      "super": "container"
+    },
+    "jeep": {
+      "super": "car"
+    },
+    "jet_plane": {
+      "super": "plane"
+    },
+    "jetski": {
+      "super": "motorboat"
+    },
+    "jewel": {
+      "super": "crystal"
+    },
+    "jewelry": {
+      "super": "clothing"
+    },
+    "joint": {
+      "super": "body_part"
+    },
+    "jp_post": {
+      "super": "mail"
+    },
+    "jug": {
+      "super": "bottle"
+    },
+    "junk_car": {
+      "super": [
+        "car",
+        "damaged"
+      ]
+    },
+    "k": {
+      "commons": "Plain black SVG letter K icons",
+      "super": "letter"
+    },
+    "kayak": {
+      "super": "paddlecraft"
+    },
+    "key": {
+      "super": "hand_tool"
+    },
+    "keyboard": {
+      "commons": "SVG computer keyboards icons",
+      "super": "input_device"
+    },
+    "keystone": {
+      "super": "rock"
+    },
+    "kick_scooter": {
+      "super": "wheeled_vehicle"
+    },
+    "kidney": {
+      "super": "internal_organ"
+    },
+    "kitchen_knife": {
+      "super": [
+        "knife",
+        "kitchenware"
+      ]
+    },
+    "kitchen_sink": {
+      "super": "piping"
+    },
+    "kitchenware": {
+      "commons": "SVG kitchenware icons"
+    },
+    "knife": {
+      "commons": "Knife icons",
+      "super": "hand_tool"
+    },
+    "l": {
+      "commons": "Plain black SVG letter L icons",
+      "super": "letter"
+    },
+    "labyrinth": {
+      "super": "maze"
+    },
+    "lamp": {
+      "commons": "Lamp icons"
+    },
+    "lamppost": {
+      "super": "street_lamp"
+    },
+    "landform": {
+      "commons": "SVG nature icons"
+    },
+    "lantern": {
+      "super": "lamp"
+    },
+    "lantern_lamppost": {
+      "super": [
+        "lamppost",
+        "lantern"
+      ]
+    },
+    "laptop": {
+      "super": [
+        "personal_computer",
+        "screen"
+      ]
+    },
+    "latin_cross": {
+      "super": "christian_cross"
+    },
+    "latrine": {
+      "super": [
+        "building",
+        "toilet"
+      ]
+    },
+    "lattice_power_tower": {
+      "super": "power_tower"
+    },
+    "leaf": {
+      "commons": "Plain black SVG leaf icons",
+      "match": "^(leaf|leaves)$",
+      "super": "plant"
+    },
+    "leafless_tree": {
+      "super": "tree"
+    },
+    "leanto_building": {
+      "super": [
+        "building",
+        "leanto_roof"
+      ]
+    },
+    "leanto_roof": {
+      "super": [
+        "pitched_roof",
+        "roof"
+      ]
+    },
+    "leanto_shelter": {
+      "super": [
+        "shelter",
+        "leanto_roof"
+      ]
+    },
+    "legal_tender": {
+      "super": "money"
+    },
+    "letter": {
+      "super": "text"
+    },
+    "letter_box_us": {
+      "super": "mail"
+    },
+    "life_jacket": {
+      "super": [
+        "clothing",
+        "floatation_device"
+      ]
+    },
+    "life_ring": {
+      "super": "floatation_device"
+    },
+    "lifeguard_stand": {
+      "super": "seat"
+    },
+    "lift_gate": {
+      "super": "gate"
+    },
+    "lift_gate_lowered": {
+      "super": "lift_gate"
+    },
+    "lightbulb": {
+      "commons": "Plain black SVG light bulb icons",
+      "super": "lamp"
+    },
+    "lighthouse": {
+      "super": [
+        "building",
+        "lamp"
+      ]
+    },
+    "lion": {
+      "super": "cat"
+    },
+    "liver": {
+      "super": "internal_organ"
+    },
+    "loaf_of_bread": {
+      "super": "bread"
+    },
+    "loaf_of_pan_bread": {
+      "super": [
+        "loaf_of_bread",
+        "pan_bread"
+      ]
+    },
+    "lockers_terminal": {
+      "super": "locker"
+    },
+    "lotus_flower": {
+      "super": "flower"
+    },
+    "lounger": {
+      "super": "seat"
+    },
+    "low_mounted_beam": {
+      "super": "fitness_equipment"
+    },
+    "low_shrub": {
+      "super": "shrub"
+    },
+    "lowered_curb": {
+      "super": "curb"
+    },
+    "lowrise_apartment_building": {
+      "super": [
+        "apartment_building",
+        "lowrise_building"
+      ]
+    },
+    "lowrise_building": {
+      "super": "building"
+    },
+    "lu_zi_symbol": {
+      "super": "religious_symbol"
+    },
+    "lucha_libre_mask": {
+      "super": "mask"
+    },
+    "m": {
+      "commons": "Plain black SVG letter M icons",
+      "super": "letter"
+    },
+    "madison_cross": {
+      "super": "cross"
+    },
+    "magnifying_glass_for_search_ui": {
+      "super": "magnifying_glass"
+    },
+    "male_groin": {
+      "super": "groin"
+    },
+    "mammal": {
+      "commons": "Plain black SVG mammal icons",
+      "super": "animal"
+    },
+    "manhole_cover": {
+      "commons": "Plain black SVG manhole cover icons",
+      "super": "underground_infrastructure"
+    },
+    "manicured_grass": {
+      "super": "grass"
+    },
+    "manor": {
+      "super": "castle"
+    },
+    "manufactured_home": {
+      "super": "house"
+    },
+    "map_pin": {
+      "commons": "Pin icons",
+      "super": "shape"
+    },
+    "maple_leaf": {
+      "super": "leaf"
+    },
+    "marae": {
+      "super": "building"
+    },
+    "marine_animal": {
+      "super": "animal"
+    },
+    "market_stall": {
+      "super": "building"
+    },
+    "mars": {
+      "commons": "♂",
+      "super": "sex_and_gender_symbol"
+    },
+    "martini_glass": {
+      "super": "drinking_glass"
+    },
+    "mask": {
+      "super": "headwear"
+    },
+    "meat": {
+      "super": "food"
+    },
+    "medical_device": {
+      "super": "medical_science"
+    },
+    "medical_science": {
+      "commons": "Plain black SVG medical icons",
+      "super": "science"
+    },
+    "megaphone": {
+      "commons": "Plain black SVG megaphone icons",
+      "super": "speaker"
+    },
+    "memorial_stone": {
+      "super": "sign"
+    },
+    "mesoamerican_pyramid": {
+      "super": [
+        "building",
+        "pyramid"
+      ]
+    },
+    "michigan_lower_peninsula": {
+      "super": "michigan"
+    },
+    "michigan_upper_peninsula": {
+      "super": "michigan"
+    },
+    "microbiology": {
+      "super": "medical_science"
+    },
+    "microphone": {
+      "super": "audio_device"
+    },
+    "microscope": {
+      "super": "optical_instrument"
+    },
+    "milestone": {
+      "super": "sign"
+    },
+    "military_police_officer": {
+      "super": "police_officer"
+    },
+    "milk": {
+      "super": "drink"
+    },
+    "milk_carton": {
+      "super": [
+        "milk",
+        "container"
+      ]
+    },
+    "milk_churn": {
+      "super": [
+        "milk",
+        "container"
+      ]
+    },
+    "mineshaft": {
+      "super": "underground_infrastructure"
+    },
+    "mineshaft_cage": {
+      "super": [
+        "vehicle",
+        "underground_infrastructure"
+      ]
+    },
+    "miniature_railway_track": {
+      "super": "railway_track"
+    },
+    "minus": {
+      "commons": "Icons with minus sign",
+      "super": "typographical_symbol"
+    },
+    "mobile_phone": {
+      "super": "phone"
+    },
+    "money": {
+      "commons": "Plain black SVG money icons"
+    },
+    "monopod_antenna": {
+      "super": "antenna"
+    },
+    "monorail_transit_vehicle": {
+      "super": "train"
+    },
+    "mosquito": {
+      "super": [
+        "insect",
+        "winged_creature"
+      ]
+    },
+    "motor_scooter": {
+      "super": "motorcycle"
+    },
+    "motor_vehicle": {
+      "super": "vehicle"
+    },
+    "motorboat": {
+      "commons": "Plain black SVG motorboat icons",
+      "super": [
+        "boat",
+        "motor_vehicle"
+      ]
+    },
+    "motorcycle": {
+      "commons": "Plain black SVG motorcycle icons",
+      "super": [
+        "motor_vehicle",
+        "wheeled_vehicle"
+      ]
+    },
+    "mountain": {
+      "super": "elevated_landform"
+    },
+    "mountain_range": {
+      "super": "mountain"
+    },
+    "mountain_saddle": {
+      "super": "mountain"
+    },
+    "mountain_valley": {
+      "super": "mountain"
+    },
+    "mounted_scope": {
+      "super": "telescope"
+    },
+    "multi_character_uppercase_text": {
+      "super": "text"
+    },
+    "music": {
+      "commons": "Plain black SVG music icons"
+    },
+    "musical_instrument": {
+      "super": "music"
+    },
+    "musical_note": {
+      "commons": "Plain black SVG musical note icons",
+      "super": "music"
+    },
+    "n": {
+      "commons": "Plain black SVG letter N icons",
+      "super": "letter"
+    },
+    "natural_arch": {
+      "super": [
+        "arch",
+        "rock"
+      ]
+    },
+    "navigation_arrow": {},
+    "needle": {
+      "super": "hand_tool"
+    },
+    "newspaper": {
+      "super": "paper_media"
+    },
+    "nine_point_star": {
+      "super": "religious_symbol"
+    },
+    "noodle_bowl": {
+      "super": "bowl"
+    },
+    "nordic_cross": {
+      "super": "christian_cross"
+    },
+    "nose": {
+      "super": "body_part"
+    },
+    "number": {
+      "commons": [
+        "Number icons",
+        "Plain black SVG numbers"
+      ],
+      "match": "^\\d+$"
+    },
+    "o": {
+      "commons": "Plain black SVG letter O icons",
+      "super": "letter"
+    },
+    "oak_leaf": {
+      "super": "leaf"
+    },
+    "observatory_dome": {
+      "super": [
+        "building",
+        "telescope"
+      ]
+    },
+    "octagon": {
+      "commons": "Regular octagons",
+      "super": "polygon"
+    },
+    "office_building": {
+      "super": "building"
+    },
+    "officer": {
+      "super": "person"
+    },
+    "om": {
+      "super": "religious_symbol"
+    },
+    "open_book": {
+      "super": "book"
+    },
+    "open_envelope": {
+      "super": "envelope"
+    },
+    "open_gabled_building": {
+      "super": [
+        "gabled_building",
+        "open_roofed_building"
+      ]
+    },
+    "open_pitched_building": {
+      "super": [
+        "pitched_building",
+        "open_roofed_building"
+      ]
+    },
+    "open_roofed_building": {
+      "super": "building"
+    },
+    "open_scissor": {
+      "super": "scissor"
+    },
+    "optical_disk": {
+      "super": "physical_media"
+    },
+    "ordnance_survey_benchmark": {
+      "super": "survey_marker"
+    },
+    "outstretched_hand": {
+      "super": "hand"
+    },
+    "oval_broadleaved_tree": {
+      "super": "broadleaved_tree"
+    },
+    "overweight_person": {
+      "super": "person"
+    },
+    "p": {
+      "commons": "Plain black SVG letter P icons",
+      "super": "letter"
+    },
+    "packaging": {
+      "super": "container"
+    },
+    "paddlecraft": {
+      "super": "boat"
+    },
+    "paifang": {
+      "super": "arch_gateway"
+    },
+    "paint": {
+      "commons": "Paint icons"
+    },
+    "paint_roller": {
+      "commons": "Paint roller icons",
+      "super": [
+        "hand_tool",
+        "paint"
+      ]
+    },
+    "paintbrush": {
+      "super": [
+        "writing_utensil",
+        "paint"
+      ]
+    },
+    "palace": {
+      "super": "castle"
+    },
+    "palette": {
+      "super": "paint"
+    },
+    "palm_tree": {
+      "super": "tree"
+    },
+    "pan_bread": {
+      "super": "bread"
+    },
+    "pancreas": {
+      "super": "internal_organ"
+    },
+    "papal_cross": {
+      "super": "christian_cross"
+    },
+    "paper_map": {
+      "super": [
+        "map",
+        "paper_media"
+      ]
+    },
+    "paper_media": {
+      "super": [
+        "physical_media",
+        "paper"
+      ]
+    },
+    "paperclip": {
+      "super": "fastener"
+    },
+    "parachute": {
+      "super": [
+        "vehicle",
+        "clothing"
+      ]
+    },
+    "parallelogram": {
+      "super": "quadrilateral"
+    },
+    "parrot": {
+      "super": "bird"
+    },
+    "party_popper": {
+      "super": "party_good"
+    },
+    "passport": {
+      "commons": "Plain black SVG passport icons",
+      "super": "personal_identification"
+    },
+    "patriarchal_cross": {
+      "super": "christian_cross"
+    },
+    "pawprint": {
+      "commons": "Plain black SVG pawprint icons",
+      "super": "animal"
+    },
+    "payment_card": {
+      "commons": "Plain black SVG payment card icons",
+      "super": "money"
+    },
+    "peace_sign": {
+      "super": "symbol"
+    },
+    "pen": {
+      "super": "writing_utensil"
+    },
+    "pen_nib": {
+      "super": "pen"
+    },
+    "pencil": {
+      "super": "writing_utensil"
+    },
+    "penis": {
+      "super": "body_part"
+    },
+    "pennant": {
+      "super": "flag"
+    },
+    "pennon": {
+      "super": "pennant"
+    },
+    "percent": {
+      "super": "typographical_symbol"
+    },
+    "perfume_bottle": {
+      "super": "bottle"
+    },
+    "person": {
+      "commons": "Plain black SVG people icons"
+    },
+    "personal_computer": {
+      "super": "electronic_device"
+    },
+    "peso": {
+      "commons": "Peso sign",
+      "super": "currency_sign"
+    },
+    "petrine_cross": {
+      "super": "christian_cross"
+    },
+    "phone": {
+      "commons": "Plain black SVG telephone icons"
+    },
+    "phone_bar": {
+      "match": "^phone_bar.*",
+      "super": "signal_indicator"
+    },
+    "physics": {
+      "super": "science"
+    },
+    "piano": {
+      "super": "musical_instrument"
+    },
+    "piano_keys": {
+      "super": "piano"
+    },
+    "picket_fence": {
+      "super": "fence"
+    },
+    "pickleball": {
+      "commons": "Pickleball icons",
+      "super": "sport"
+    },
+    "pickleball_paddle": {
+      "super": [
+        "pickleball",
+        "racket"
+      ]
+    },
+    "pickup_truck": {
+      "super": "truck"
+    },
+    "pill": {
+      "commons": "Pill icons",
+      "super": "medical_science"
+    },
+    "pill_bottle": {
+      "super": "bottle"
+    },
+    "pin": {
+      "super": "fastener"
+    },
+    "pin_pad": {
+      "super": "atm"
+    },
+    "pint_glass": {
+      "super": "drinking_glass"
+    },
+    "pip": {
+      "super": "dot"
+    },
+    "piping": {
+      "commons": "Plumbing icons",
+      "super": "water_infrastructure"
+    },
+    "pistol": {
+      "super": "gun"
+    },
+    "pitched_building": {
+      "super": [
+        "building",
+        "pitched_roof"
+      ]
+    },
+    "pitched_roof": {
+      "super": "roof"
+    },
+    "pixel": {
+      "commons": "One-color SVG pixel art (black)",
+      "match": "^pixel_.+"
+    },
+    "pizza": {
+      "super": "prepared_food"
+    },
+    "pizza_slice": {
+      "super": "pizza"
+    },
+    "place_of_worship_building": {
+      "super": "building"
+    },
+    "plane": {
+      "super": "aircraft"
+    },
+    "plant": {
+      "commons": "Plain black SVG plant icons"
+    },
+    "plaque": {
+      "super": "sign"
+    },
+    "plate": {
+      "commons": "Plate icons",
+      "super": "dishware"
+    },
+    "play_shelter": {
+      "super": [
+        "shelter",
+        "playground_equipment"
+      ]
+    },
+    "play_structure": {
+      "super": "playground_equipment"
+    },
+    "playground_equipment": {
+      "commons": "Playground icons"
+    },
+    "plus": {
+      "commons": "Plain black SVG plus icons",
+      "super": "typographical_symbol"
+    },
+    "pointy_rock": {
+      "super": "rock"
+    },
+    "pole": {
+      "super": "erected_structure"
+    },
+    "police_officer": {
+      "super": "officer"
+    },
+    "polygon": {
+      "super": "shape"
+    },
+    "portable_fence": {
+      "super": "fence"
+    },
+    "portable_radio": {
+      "super": "speaker"
+    },
+    "portal": {
+      "super": "barrier"
+    },
+    "post_box": {
+      "super": "mail"
+    },
+    "poster_box": {
+      "super": "sign"
+    },
+    "poultry": {
+      "super": [
+        "bird",
+        "food"
+      ]
+    },
+    "poultry_drumstick": {
+      "super": "meat"
+    },
+    "pound": {
+      "commons": "Pound sign (£)",
+      "super": "currency_sign"
+    },
+    "power_cord": {
+      "super": "electric_appliance"
+    },
+    "power_tool": {
+      "super": "tool"
+    },
+    "power_tower": {
+      "super": [
+        "tower",
+        "power_transmission"
+      ]
+    },
+    "power_transmission": {
+      "super": [
+        "electric_power",
+        "infrastructure"
+      ]
+    },
+    "pregnant_person": {
+      "super": "person"
+    },
+    "prepared_food": {
+      "super": "food"
+    },
+    "pretzel": {
+      "super": "baked_good"
+    },
+    "propeller_plane": {
+      "super": "plane"
+    },
+    "prostate": {
+      "super": "internal_organ"
+    },
+    "protective_clothing": {
+      "super": "clothing"
+    },
+    "protective_mask": {
+      "super": [
+        "protective_clothing",
+        "mask"
+      ]
+    },
+    "pull_up_bar": {
+      "super": "fitness_equipment"
+    },
+    "pumpjack": {
+      "super": "erected_structure"
+    },
+    "pumpkin": {
+      "super": "fruit"
+    },
+    "pumpkin_shaped_carriage": {
+      "super": [
+        "pumpkin",
+        "carriage"
+      ]
+    },
+    "punctuation_mark": {
+      "commons": "Punctuation in SVG",
+      "super": "typographical_symbol"
+    },
+    "purse": {
+      "super": "bag"
+    },
+    "puzzle": {
+      "super": "toy"
+    },
+    "puzzle_piece": {
+      "commons": "SVG jigsaw puzzle icons",
+      "super": "puzzle"
+    },
+    "q": {
+      "commons": "Plain black SVG letter Q icons",
+      "super": "letter"
+    },
+    "quadcopter_drone": {
+      "super": "drone_aircraft"
+    },
+    "quadrilateral": {
+      "super": "polygon"
+    },
+    "quaker_star": {
+      "super": "christian_symbol"
+    },
+    "quarter_note": {
+      "super": "musical_note"
+    },
+    "question_mark": {
+      "commons": "Plain black SVG question mark icons",
+      "super": "punctuation_mark"
+    },
+    "r": {
+      "commons": "Plain black SVG letter R icons",
+      "super": "letter"
+    },
+    "racket": {
+      "super": [
+        "hand_tool",
+        "sport_equipment"
+      ]
+    },
+    "racquet": {
+      "super": [
+        "hand_tool",
+        "sport_equipment"
+      ]
+    },
+    "radiation_symbol": {
+      "super": "warning_symbol"
+    },
+    "raft": {
+      "super": "paddlecraft"
+    },
+    "rail": {
+      "super": "railway_track"
+    },
+    "railway_infrastructure": {
+      "super": [
+        "infrastructure",
+        "railway"
+      ]
+    },
+    "railway_track": {
+      "super": "railway_infrastructure"
+    },
+    "railway_track_askew": {
+      "super": [
+        "railway_track",
+        "damaged"
+      ]
+    },
+    "railway_track_partial": {
+      "super": [
+        "railway_track",
+        "damaged"
+      ]
+    },
+    "raised_curb": {
+      "super": "curb"
+    },
+    "ranged_weapon": {
+      "super": "weapon"
+    },
+    "ranger_hat": {
+      "super": "hat"
+    },
+    "raptor": {
+      "super": "bird"
+    },
+    "rattlesnake": {
+      "super": "snake"
+    },
+    "ray": {},
+    "rectangle": {
+      "commons": "Rectangle icons",
+      "super": "parallelogram"
+    },
+    "rectangular_shelter": {
+      "super": "shelter"
+    },
+    "religious_symbol": {
+      "commons": "Plain black SVG religious computer icons"
+    },
+    "respirator": {
+      "super": "protective_mask"
+    },
+    "rifle": {
+      "super": "gun"
+    },
+    "rigging": {
+      "super": [
+        "construction_equipment",
+        "rope"
+      ]
+    },
+    "ring": {
+      "super": "jewelry"
+    },
+    "rock": {
+      "super": "landform"
+    },
+    "rocket_firework": {
+      "super": "party_good"
+    },
+    "rocketship": {
+      "super": "spacecraft"
+    },
+    "rocking_horse": {
+      "super": [
+        "amusement_ride",
+        "toy",
+        "horse"
+      ]
+    },
+    "rolled_curb": {
+      "super": "curb"
+    },
+    "rolled_paper": {
+      "super": "paper"
+    },
+    "roller_coaster": {
+      "super": [
+        "amusement_ride",
+        "train"
+      ]
+    },
+    "roman_numeral": {
+      "match": "^roman_numeral_.+"
+    },
+    "roof": {
+      "super": "shelter"
+    },
+    "room": {
+      "super": "building"
+    },
+    "rooster": {
+      "super": "chicken"
+    },
+    "rope_fence": {
+      "super": "fence"
+    },
+    "round_bottomed_flask": {
+      "super": "bottle"
+    },
+    "round_rock": {
+      "super": "rock"
+    },
+    "row_house": {
+      "super": "house"
+    },
+    "rss": {
+      "super": "symbol"
+    },
+    "ruble": {
+      "commons": "Russian ruble sign",
+      "super": "currency_sign"
+    },
+    "rumble_strip": {
+      "super": "traffic_calming"
+    },
+    "rupee": {
+      "commons": "Rupee sign (India)",
+      "super": "currency_sign"
+    },
+    "russian_cross": {
+      "super": "christian_cross"
+    },
+    "russian_orthodox_cross": {
+      "super": "christian_cross"
+    },
+    "rx_symbol": {
+      "commons": "℞",
+      "super": [
+        "r",
+        "x"
+      ]
+    },
+    "s": {
+      "commons": "Plain black SVG letter S icons",
+      "super": "letter"
+    },
+    "saddle_shape": {
+      "super": [
+        "mountain_saddle",
+        "shape"
+      ]
+    },
+    "saguaro": {
+      "super": [
+        "cactus",
+        "tree"
+      ]
+    },
+    "sailboat": {
+      "super": [
+        "boat",
+        "sail"
+      ]
+    },
+    "sailing_ship": {
+      "super": [
+        "ship",
+        "sail"
+      ]
+    },
+    "saint_georges_cross": {
+      "super": "christian_cross"
+    },
+    "sallyport": {
+      "super": "gate"
+    },
+    "sand_trowel": {
+      "super": "trowel"
+    },
+    "sandbox": {
+      "super": "playground_equipment"
+    },
+    "sayana_press": {
+      "super": "medical_device"
+    },
+    "scaffold": {
+      "super": "construction_equipment"
+    },
+    "scalene_triangle": {
+      "super": "triangle"
+    },
+    "school_bus": {
+      "super": "bus"
+    },
+    "science": {
+      "commons": "Plain black SVG science icons"
+    },
+    "scissor": {
+      "super": [
+        "hand_tool",
+        "hair_care"
+      ]
+    },
+    "scoop_of_ice_cream": {
+      "super": "ice_cream"
+    },
+    "screen": {
+      "commons": "Display screen icons",
+      "super": "electronic_device"
+    },
+    "sculpture": {
+      "super": "artwork"
+    },
+    "sea_lion": {
+      "super": [
+        "marine_animal",
+        "carnivore"
+      ]
+    },
+    "sea_star": {
+      "super": [
+        "marine_animal",
+        "star"
+      ]
+    },
+    "seaplane": {
+      "super": [
+        "plane",
+        "watercraft"
+      ]
+    },
+    "seaplane_takeoff": {
+      "super": "seaplane"
+    },
+    "seat": {
+      "super": "furniture"
+    },
+    "sedan": {
+      "super": "car"
+    },
+    "seesaw": {
+      "super": "playground_equipment"
+    },
+    "semi_trailer": {
+      "super": "trailer"
+    },
+    "sex_and_gender_symbol": {
+      "commons": "Gender symbols"
+    },
+    "shaker_pint_glass": {
+      "super": "pint_glass"
+    },
+    "shape": {},
+    "shekel": {
+      "commons": "Shekel sign",
+      "super": "currency_sign"
+    },
+    "shelter": {
+      "super": "building"
+    },
+    "ship": {
+      "super": "boat"
+    },
+    "ships_wheel": {
+      "super": "handwheel"
+    },
+    "shipwreck": {
+      "super": "ship"
+    },
+    "shirt": {
+      "super": "clothing"
+    },
+    "shoe": {
+      "super": "footwear"
+    },
+    "shooting_star": {
+      "super": "star"
+    },
+    "shopping_bag": {
+      "commons": "Plain black SVG shopping bag icons",
+      "super": [
+        "bag",
+        "shopping_container"
+      ]
+    },
+    "shopping_basket": {
+      "super": [
+        "basket",
+        "shopping_container"
+      ]
+    },
+    "shopping_cart": {
+      "commons": "Plain black SVG shopping cart icons",
+      "super": [
+        "cart",
+        "shopping_container"
+      ]
+    },
+    "shopping_container": {
+      "super": [
+        "shopping",
+        "container"
+      ]
+    },
+    "shrub": {
+      "super": "plant"
+    },
+    "shuffleboard_court": {
+      "super": "sport_court"
+    },
+    "sign": {
+      "commons": "Plain black SVG sign icons"
+    },
+    "signal_indicator": {
+      "super": "symbol"
+    },
+    "signboard": {
+      "super": "sign"
+    },
+    "silo": {
+      "super": "storage_structure"
+    },
+    "sitting_tank_toilet": {
+      "super": "toilet"
+    },
+    "six_point_asterisk": {
+      "super": "asterisk"
+    },
+    "sixteenth_note": {
+      "super": "musical_note"
+    },
+    "skate": {
+      "super": [
+        "footwear",
+        "vehicle"
+      ]
+    },
+    "skateboard": {
+      "commons": "Plain black SVG skateboard icons",
+      "super": [
+        "wheeled_vehicle",
+        "board"
+      ]
+    },
+    "skateboard_deck": {
+      "super": "skateboard"
+    },
+    "ski": {
+      "super": "vehicle"
+    },
+    "skull": {
+      "commons": "Plain black SVG skull icons",
+      "super": "bone"
+    },
+    "skull_ruck": {
+      "super": [
+        "skull",
+        "rock"
+      ]
+    },
+    "skyscraper": {
+      "super": "building"
+    },
+    "sled": {
+      "super": "vehicle"
+    },
+    "slice_of_pan_bread": {
+      "super": "pan_bread"
+    },
+    "slide": {
+      "super": "playground_equipment"
+    },
+    "slot_machine": {
+      "super": "gambling"
+    },
+    "snake": {
+      "super": "reptile"
+    },
+    "snomobile": {
+      "super": "motor_vehicle"
+    },
+    "snow": {
+      "commons": "Snow icons",
+      "super": "ice"
+    },
+    "snowboard": {
+      "super": [
+        "sled",
+        "board"
+      ]
+    },
+    "snowcapped_mountain": {
+      "super": "mountain"
+    },
+    "snowcapped_mountain_range": {
+      "super": [
+        "snowcapped_mountain",
+        "mountain_range"
+      ]
+    },
+    "snowcapped_mountain_saddle": {
+      "super": [
+        "snowcapped_mountain",
+        "mountain_saddle"
+      ]
+    },
+    "snowcapped_mountain_valley": {
+      "super": [
+        "snowcapped_mountain",
+        "mountain_valley"
+      ]
+    },
+    "snowflake": {
+      "commons": "Plain black SVG snowflake icons",
+      "super": "snow"
+    },
+    "snowmobile": {
+      "super": "vehicle"
+    },
+    "soccer": {
+      "commons": "SVG association football icons",
+      "super": "sport"
+    },
+    "soccer_ball": {
+      "super": [
+        "ball",
+        "soccer"
+      ]
+    },
+    "soft_serve": {
+      "super": "ice_cream"
+    },
+    "spacecraft": {
+      "super": "aircraft"
+    },
+    "spade": {
+      "super": "card_suit"
+    },
+    "speaker": {
+      "super": "audio_device"
+    },
+    "speed_bump": {
+      "super": "traffic_calming"
+    },
+    "speed_dip": {
+      "super": "traffic_calming"
+    },
+    "speed_dip_double": {
+      "super": "speed_dip"
+    },
+    "speed_hump": {
+      "super": "traffic_calming"
+    },
+    "speed_table": {
+      "super": "traffic_calming"
+    },
+    "sperm": {
+      "super": "microbiology"
+    },
+    "spherical_virus": {
+      "super": "virus"
+    },
+    "spice_bottle": {
+      "super": "bottle"
+    },
+    "spike_strip": {
+      "super": "barrier"
+    },
+    "spiky_fish": {
+      "super": "fish"
+    },
+    "spinal_vertebrae": {
+      "super": "bone"
+    },
+    "spiral_labyrinth": {
+      "super": "labyrinth"
+    },
+    "splash": {
+      "super": "droplet"
+    },
+    "spleen": {
+      "super": "internal_organ"
+    },
+    "spooky_ghost": {
+      "super": "ghost"
+    },
+    "spoon": {
+      "commons": "Plain black SVG spoon icons",
+      "super": "cutlery"
+    },
+    "sport": {
+      "commons": "Plain black SVG sports icons"
+    },
+    "sport_court": {
+      "super": "sport"
+    },
+    "sport_equipment": {
+      "super": "sport"
+    },
+    "spray_can": {
+      "commons": "Spray can icons",
+      "super": "container"
+    },
+    "spray_paint_can": {
+      "super": [
+        "spray_can",
+        "paint"
+      ]
+    },
+    "spring_rider": {
+      "super": [
+        "amusement_ride",
+        "playground_equipment"
+      ]
+    },
+    "spyglass": {
+      "super": "telescope"
+    },
+    "square": {
+      "commons": "Square SVG icons",
+      "super": "rectangle"
+    },
+    "square_academic_cap": {
+      "super": "hat"
+    },
+    "square_dot": {
+      "super": "square"
+    },
+    "squat_rock": {
+      "super": "rock"
+    },
+    "squeeze_stile": {
+      "super": "stile"
+    },
+    "stagecoach": {
+      "super": "carriage"
+    },
+    "star": {
+      "commons": "Plain black SVG five-pointed star icons",
+      "super": "polygon"
+    },
+    "star_of_david": {
+      "super": "religious_symbol"
+    },
+    "stardust": {
+      "super": "star"
+    },
+    "station_wagon": {
+      "super": "car"
+    },
+    "statue": {
+      "super": "sculpture"
+    },
+    "steam_train": {
+      "super": "train"
+    },
+    "steel_square": {
+      "super": "hand_tool"
+    },
+    "step_ladder": {
+      "super": "ladder"
+    },
+    "step_ladder_double_sided": {
+      "super": [
+        "step_ladder",
+        "stile"
+      ]
+    },
+    "stethoscope": {
+      "super": "medical_device"
+    },
+    "stile": {
+      "super": "portal"
+    },
+    "stomach": {
+      "super": "internal_organ"
+    },
+    "stone_arrowhead": {
+      "super": [
+        "archery_arrow",
+        "rock"
+      ]
+    },
+    "stone_wall": {
+      "super": [
+        "wall",
+        "rock"
+      ]
+    },
+    "storage_drum": {
+      "super": "barrel"
+    },
+    "storage_fermenter": {
+      "super": "storage_tank"
+    },
+    "storage_structure": {
+      "super": "erected_structure"
+    },
+    "storage_tank": {
+      "super": "storage_structure"
+    },
+    "straw": {
+      "super": "drink"
+    },
+    "street_lamp": {
+      "super": "lamp"
+    },
+    "street_lamp_arm": {
+      "super": "street_lamp"
+    },
+    "striped_zone": {
+      "super": "crosswalk_marking"
+    },
+    "stroller": {
+      "super": "vehicle"
+    },
+    "sugar": {
+      "super": "food"
+    },
+    "sugar_cube": {
+      "super": [
+        "sugar",
+        "cube"
+      ]
+    },
+    "sugarcane_stalk": {
+      "super": [
+        "sugar",
+        "plant"
+      ]
+    },
+    "suitcase": {
+      "commons": "Plain black SVG luggage icons",
+      "super": "bag"
+    },
+    "suitcase_xray": {
+      "super": "suitcase"
+    },
+    "surfboard": {
+      "super": [
+        "board",
+        "boat"
+      ]
+    },
+    "survey_triangulation_disk": {
+      "super": "survey_marker"
+    },
+    "sushi": {
+      "super": "prepared_food"
+    },
+    "swing": {
+      "super": "playground_equipment"
+    },
+    "swinging_door": {
+      "super": "door"
+    },
+    "sword": {
+      "super": "bladed_weapon"
+    },
+    "symbol": {},
+    "syringe": {
+      "super": "medical_device"
+    },
+    "syrup": {
+      "super": "food"
+    },
+    "syrup_jug": {
+      "super": [
+        "jug",
+        "syrup"
+      ]
+    },
+    "t": {
+      "commons": "Plain black SVG letter T icons",
+      "super": "letter"
+    },
+    "table": {
+      "super": "furniture"
+    },
+    "table_knife": {
+      "commons": "Plain black SVG kitchen knife icons",
+      "super": [
+        "cutlery",
+        "knife"
+      ]
+    },
+    "table_lamp": {
+      "super": "lamp"
+    },
+    "table_tennis": {
+      "commons": "Table tennis icons",
+      "super": "sport"
+    },
+    "table_tennis_paddle": {
+      "super": [
+        "table_tennis",
+        "racket"
+      ]
+    },
+    "tabletop_microphone": {
+      "super": "microphone"
+    },
+    "taco": {
+      "super": "prepared_food"
+    },
+    "tag": {
+      "commons": "Plain black SVG tag icons"
+    },
+    "tangram": {
+      "super": "puzzle"
+    },
+    "tangram_square": {
+      "super": "tangram"
+    },
+    "tattoo_machine": {
+      "super": "hand_tool"
+    },
+    "taxi": {
+      "super": "car"
+    },
+    "tea": {
+      "commons": "SVG tea icons",
+      "super": "drink"
+    },
+    "tea_bag": {
+      "super": "tea"
+    },
+    "teacup": {
+      "super": [
+        "drinkware",
+        "tea"
+      ]
+    },
+    "teapot": {
+      "super": "tea"
+    },
+    "telegraph_key": {
+      "super": "device"
+    },
+    "telescope": {
+      "super": "optical_instrument"
+    },
+    "temaki": {
+      "super": "sushi"
+    },
+    "tennis": {
+      "commons": "Tennis icons",
+      "super": "sport"
+    },
+    "tennis_ball": {
+      "commons": "Tennis ball icons",
+      "super": [
+        "tennis",
+        "ball"
+      ]
+    },
+    "tennis_racket": {
+      "super": [
+        "tennis",
+        "racket"
+      ]
+    },
+    "tent": {
+      "commons": "Plain black SVG tent icons",
+      "super": "erected_structure"
+    },
+    "terminal_screen": {
+      "commons": "Plain black SVG terminal icons",
+      "super": "screen"
+    },
+    "text": {
+      "commons": "SVG text icons"
+    },
+    "thatched_building": {
+      "super": [
+        "thatched_roof",
+        "building"
+      ]
+    },
+    "thatched_roof": {
+      "super": "roof"
+    },
+    "three_character_uppercase_text": {
+      "match": "^(.)(.)(.)_uppercase$",
+      "super": "multi_character_uppercase_text"
+    },
+    "thumbs_down_hand": {
+      "super": "hand"
+    },
+    "thumbs_up_hand": {
+      "super": "hand"
+    },
+    "thyroid": {
+      "super": "internal_organ"
+    },
+    "tiling": {
+      "super": "flooring"
+    },
+    "tipi_campsite": {
+      "super": "campsite"
+    },
+    "tire": {
+      "super": [
+        "wheel",
+        "car_part"
+      ]
+    },
+    "tire_course": {
+      "super": [
+        "tire",
+        "fitness_equipment"
+      ]
+    },
+    "tissue": {
+      "super": "microbiology"
+    },
+    "to_go_cup": {
+      "super": "drinkware"
+    },
+    "toilet": {
+      "commons": "Toilet icons"
+    },
+    "toilet_paper_roll": {
+      "super": "paper"
+    },
+    "toll_booth": {
+      "super": "lift_gate"
+    },
+    "tool": {
+      "commons": "Plain black SVG tool icons"
+    },
+    "toolbox": {
+      "super": "box"
+    },
+    "torii": {
+      "super": [
+        "arch_gateway",
+        "religious_symbol"
+      ]
+    },
+    "touchscreen": {
+      "super": "screen"
+    },
+    "tour_van": {
+      "super": "van"
+    },
+    "tourboat": {
+      "super": "motorboat"
+    },
+    "tow_truck": {
+      "super": "truck"
+    },
+    "tower": {
+      "commons": "Tower icons",
+      "super": "erected_structure"
+    },
+    "town_building": {
+      "super": "building"
+    },
+    "toy": {
+      "commons": "Toy icons"
+    },
+    "traditional_festive_latin_clothes": {
+      "super": "clothing"
+    },
+    "traditional_storage_jars": {
+      "super": "vase"
+    },
+    "traffic_calming": {
+      "super": "barrier"
+    },
+    "tragedy_mask": {
+      "super": [
+        "mask",
+        "theater"
+      ]
+    },
+    "trailer": {
+      "super": "wheeled_vehicle"
+    },
+    "train": {
+      "commons": "Plain black SVG train icons",
+      "super": [
+        "transit_vehicle",
+        "wheeled_vehicle",
+        "railway"
+      ]
+    },
+    "tram": {
+      "super": "train"
+    },
+    "trampoline": {
+      "super": "playground_equipment"
+    },
+    "transit_vehicle": {
+      "super": "motor_vehicle"
+    },
+    "trapezoid": {
+      "super": "quadrilateral"
+    },
+    "trapezoidal_rock": {
+      "super": "rock"
+    },
+    "trash_can": {
+      "super": "waste_container"
+    },
+    "trash_truck": {
+      "super": "truck"
+    },
+    "treasure_map": {
+      "super": "paper_map"
+    },
+    "treasure_map_x": {
+      "super": [
+        "treasure_map",
+        "x"
+      ]
+    },
+    "tree": {
+      "commons": "Plain black SVG tree icons",
+      "super": "plant"
+    },
+    "tree_row": {
+      "super": "tree"
+    },
+    "tree_stump": {
+      "super": "tree"
+    },
+    "tree_trunk": {
+      "super": "tree"
+    },
+    "trench": {
+      "super": "barrier"
+    },
+    "triangle": {
+      "commons": "SVG triangle icons",
+      "super": "polygon"
+    },
+    "triangular_pill": {
+      "super": "pill"
+    },
+    "tricorne_hat": {
+      "super": "hat"
+    },
+    "trifold_brochure": {
+      "super": "paper_media"
+    },
+    "tripod_antenna": {
+      "super": "antenna"
+    },
+    "trowel": {
+      "super": "hand_tool"
+    },
+    "truck": {
+      "commons": "Plain black SVG truck icons",
+      "super": [
+        "motor_vehicle",
+        "wheeled_vehicle"
+      ]
+    },
+    "trumpet": {
+      "super": "brass_instrument"
+    },
+    "tshirt": {
+      "super": "shirt"
+    },
+    "tulip": {
+      "super": "flower"
+    },
+    "tumor": {
+      "super": "microbiology"
+    },
+    "tunnel": {
+      "super": "underground_infrastructure"
+    },
+    "tunnel_entrance": {
+      "super": [
+        "tunnel",
+        "portal"
+      ]
+    },
+    "turbine": {
+      "super": "electric_power"
+    },
+    "turnstile": {
+      "super": "stile"
+    },
+    "turntable": {
+      "super": "vinyl_record"
+    },
+    "turtle": {
+      "super": "reptile"
+    },
+    "turtle_shell": {
+      "super": "turtle"
+    },
+    "tv": {
+      "commons": "SVG television icons",
+      "super": "electric_appliance"
+    },
+    "tv_screen": {
+      "super": [
+        "tv",
+        "screen"
+      ]
+    },
+    "two_button_computer_mouse": {
+      "super": "personal_computer"
+    },
+    "two_character_uppercase_text": {
+      "match": "^(.)(.)_uppercase$",
+      "super": "multi_character_uppercase_text"
+    },
+    "typha": {
+      "super": "plant"
+    },
+    "typographical_symbol": {
+      "commons": "SVG glyphs"
+    },
+    "u": {
+      "commons": "Plain black SVG letter U icons",
+      "super": "letter"
+    },
+    "underground_infrastructure": {
+      "super": "infrastructure"
+    },
+    "underweight_person": {
+      "super": "person"
+    },
+    "ungulate": {
+      "super": "mammal"
+    },
+    "unicorn": {
+      "super": "horse"
+    },
+    "us_boundary": {
+      "commons": "Plain black SVG icon maps of the United States",
+      "match": "^(contiguous_united_states|district_of_columbia|alabama|alaska|arizona|arkansas|california|colorado|connecticut|delaware|florida|georgia|hawaii|idaho|illinois|indiana|iowa|kansas|kentucky|louisiana|maine|maryland|massachusetts|michigan|minnesota|mississippi|missouri|montana|nebraska|nevada|new_hampshire|new_jersey|new_mexico|new_york|north_carolina|north_dakota|ohio|oklahoma|oregon|pennsylvania|rhode_island|south_carolina|south_dakota|tennessee|texas|utah|vermont|virginia|washington|west_virginia|wisconsin|wyoming)$",
+      "super": "boundary"
+    },
+    "utility_pole": {
+      "super": [
+        "pole",
+        "power_transmission"
+      ]
+    },
+    "utv": {
+      "super": [
+        "motor_vehicle",
+        "wheeled_vehicle"
+      ]
+    },
+    "v": {
+      "commons": "Plain black SVG letter V icons",
+      "super": "letter"
+    },
+    "vacuum_cleaner": {
+      "super": [
+        "vacuum",
+        "electric_appliance"
+      ]
+    },
+    "vacuum_station": {
+      "super": "vacuum"
+    },
+    "van": {
+      "super": "bus"
+    },
+    "vase": {
+      "super": "container"
+    },
+    "vehicle": {},
+    "vending_machine": {
+      "commons": "Vending machine icons",
+      "super": [
+        "standalone_machine"
+      ]
+    },
+    "venus": {
+      "commons": "♀",
+      "super": "sex_and_gender_symbol"
+    },
+    "venus_mars": {
+      "super": [
+        "venus",
+        "mars"
+      ]
+    },
+    "vertical_rotisserie": {
+      "super": "meat"
+    },
+    "video_camera": {
+      "super": [
+        "camera",
+        "movie"
+      ]
+    },
+    "video_camera_symbol": {
+      "super": "video_camera"
+    },
+    "video_game": {
+      "super": "game"
+    },
+    "village_building": {
+      "super": "building"
+    },
+    "vinyl_record": {
+      "super": "physical_media"
+    },
+    "virus": {
+      "commons": "SVG virus icons",
+      "super": "microbiology"
+    },
+    "vneck_tshirt": {
+      "super": "tshirt"
+    },
+    "volcano": {
+      "super": "landform"
+    },
+    "volleyball": {
+      "super": "ball"
+    },
+    "w": {
+      "commons": "Plain black SVG letter W icons",
+      "super": "letter"
+    },
+    "waiters_attire": {
+      "super": "clothing"
+    },
+    "wall": {
+      "commons": "Wall icons",
+      "super": "barrier"
+    },
+    "wall_hanging": {
+      "super": "artwork"
+    },
+    "wall_tent": {
+      "super": "tent"
+    },
+    "wallmounted_surveillance_camera": {
+      "super": "camera"
+    },
+    "warning_symbol": {
+      "super": "symbol"
+    },
+    "washing_machine": {
+      "super": [
+        "electric_appliance",
+        "cleaning_device"
+      ]
+    },
+    "waste_container": {
+      "commons": "Plain black SVG waste container icons",
+      "super": "container"
+    },
+    "watch": {
+      "super": [
+        "clothing",
+        "clock"
+      ]
+    },
+    "water": {
+      "commons": "Plain black SVG water icons"
+    },
+    "water_bottle": {
+      "super": "drink_bottle"
+    },
+    "water_glass": {
+      "super": "drinking_glass"
+    },
+    "water_infrastructure": {
+      "super": "infrastructure"
+    },
+    "water_pipe_return_bend": {
+      "super": "piping"
+    },
+    "water_standpipe": {
+      "super": "piping"
+    },
+    "water_tap": {
+      "super": "piping"
+    },
+    "water_tower": {
+      "super": [
+        "tower",
+        "storage_tank",
+        "water_infrastructure"
+      ]
+    },
+    "watercraft": {
+      "commons": "Plain black SVG watercraft icons",
+      "super": "vehicle"
+    },
+    "waterfowl": {
+      "super": "bird"
+    },
+    "watering_can": {
+      "super": [
+        "container",
+        "hand_tool"
+      ]
+    },
+    "watermill": {
+      "super": [
+        "mill",
+        "building",
+        "water_infrastructure"
+      ]
+    },
+    "weapon": {
+      "commons": "Plain black SVG weapon icons"
+    },
+    "webcam": {
+      "super": "camera"
+    },
+    "wheel": {
+      "commons": "Wheel icons"
+    },
+    "wheelchair": {
+      "commons": "Plain black SVG wheelchair icons",
+      "super": "wheeled_vehicle"
+    },
+    "wheeled_vehicle": {
+      "super": [
+        "vehicle",
+        "wheel"
+      ]
+    },
+    "wheelie_bin": {
+      "super": "waste_container"
+    },
+    "wifi": {
+      "commons": "Plain black SVG Wi-Fi icons",
+      "match": "^wifi.*",
+      "super": "signal_indicator"
+    },
+    "wind_turbine": {
+      "super": [
+        "wind",
+        "turbine",
+        "pole"
+      ]
+    },
+    "windmill": {
+      "super": [
+        "wind",
+        "mill"
+      ]
+    },
+    "window": {
+      "super": "portal"
+    },
+    "windpump": {
+      "super": "wind"
+    },
+    "windsock": {
+      "super": "wind"
+    },
+    "wine_bottle": {
+      "super": "drink_bottle"
+    },
+    "wine_glass": {
+      "super": "drinking_glass"
+    },
+    "winged_creature": {
+      "super": "creature"
+    },
+    "winged_horse": {
+      "super": [
+        "horse",
+        "winged_creature"
+      ]
+    },
+    "wizards_hat": {
+      "super": "hat"
+    },
+    "wolf": {
+      "commons": "Plain black SVG wolf icons",
+      "super": "canine"
+    },
+    "wolf_head": {
+      "super": "wolf"
+    },
+    "wood": {
+      "super": "tree"
+    },
+    "wrapper": {
+      "super": "packaging"
+    },
+    "wrench": {
+      "commons": "Plain black SVG wrench icons",
+      "super": "hand_tool"
+    },
+    "writing_utensil": {
+      "super": "hand_tool"
+    },
+    "x": {
+      "commons": "Plain black SVG letter X icons",
+      "super": "letter"
+    },
+    "x_cross": {
+      "super": [
+        "junction",
+        "x"
+      ]
+    },
+    "y": {
+      "commons": "Plain black SVG letter Y icons",
+      "super": "letter"
+    },
+    "y_junction": {
+      "super": [
+        "junction",
+        "y"
+      ]
+    },
+    "yen_yuan": {
+      "commons": "Yen sign",
+      "super": "currency_sign"
+    },
+    "yin_yang": {
+      "super": "religious_symbol"
+    },
+    "z": {
+      "commons": "Plain black SVG letter Z icons",
+      "super": "letter"
+    },
+    "z_door": {
+      "super": "door"
+    }
+  }
+}
