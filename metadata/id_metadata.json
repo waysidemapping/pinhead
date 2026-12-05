@@ -946,8 +946,8 @@
     "celtic_cross": {
       "super": "christian_cross"
     },
-    "centered_paragraph": {
-      "super": "paragraph"
+    "centered_text": {
+      "super": "text"
     },
     "chainsaw": {
       "super": "power_tool"
@@ -1782,11 +1782,11 @@
     "flush_curb": {
       "super": "curb"
     },
-    "flush_left_paragraph": {
-      "super": "paragraph"
+    "flush_left_text": {
+      "super": "text"
     },
-    "flush_right_paragraph": {
-      "super": "paragraph"
+    "flush_right_text": {
+      "super": "text"
     },
     "flying_saucer": {
       "super": "spacecraft"
@@ -1933,6 +1933,9 @@
         "clothing",
         "hand"
       ]
+    },
+    "glyph": {
+      "commons": "SVG text icons"
     },
     "goggles": {
       "super": [
@@ -2266,8 +2269,8 @@
         "damaged"
       ]
     },
-    "justified_paragraph": {
-      "super": "paragraph"
+    "justified_text": {
+      "super": "text"
     },
     "k": {
       "commons": "Plain black SVG letter K icons",
@@ -2381,7 +2384,7 @@
       "super": "money"
     },
     "letter": {
-      "super": "text"
+      "super": "glyph"
     },
     "letter_box_us": {
       "super": "mail"
@@ -2646,8 +2649,8 @@
     "mounted_scope": {
       "super": "telescope"
     },
-    "multi_character_uppercase_text": {
-      "super": "text"
+    "multi_character_uppercase_glyph": {
+      "super": "glyph"
     },
     "music": {
       "commons": "Plain black SVG music icons"
@@ -2693,7 +2696,8 @@
         "Number icons",
         "Plain black SVG numbers"
       ],
-      "match": "^\\d+$"
+      "match": "^\\d+$",
+      "super": "glyph"
     },
     "o": {
       "commons": "Plain black SVG letter O icons",
@@ -3926,9 +3930,6 @@
       "commons": "Plain black SVG terminal icons",
       "super": "screen"
     },
-    "text": {
-      "commons": "SVG text icons"
-    },
     "thatched_building": {
       "super": [
         "thatched_roof",
@@ -3938,9 +3939,9 @@
     "thatched_roof": {
       "super": "roof"
     },
-    "three_character_uppercase_text": {
+    "three_character_uppercase_glyph": {
       "match": "^(.)(.)(.)_uppercase$",
-      "super": "multi_character_uppercase_text"
+      "super": "multi_character_uppercase_glyph"
     },
     "thumbs_down_hand": {
       "super": "hand"
@@ -4165,9 +4166,9 @@
     "two_button_computer_mouse": {
       "super": "personal_computer"
     },
-    "two_character_uppercase_text": {
+    "two_character_uppercase_glyph": {
       "match": "^(.)(.)_uppercase$",
-      "super": "multi_character_uppercase_text"
+      "super": "multi_character_uppercase_glyph"
     },
     "typha": {
       "super": "plant"

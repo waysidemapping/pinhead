@@ -1175,23 +1175,23 @@
     },
     {
       "oldId": "signboard",
-      "newId": "signboard_outline_with_centered_paragraph",
+      "newId": "signboard_outline_with_centered_text",
       "by": "@quincylvania"
     },
     {
-      "newId": "signboard_with_centered_paragraph",
+      "newId": "signboard_with_centered_text",
       "by": "@quincylvania",
-      "inspo": "signboard_outline_with_centered_paragraph"
+      "inspo": "signboard_outline_with_centered_text"
     },
     {
       "oldId": "a_frame_signboard",
-      "newId": "a_frame_signboard_with_flush_left_paragraph",
+      "newId": "a_frame_signboard_with_flush_left_text",
       "by": "@quincylvania"
     },
     {
       "newId": "a_frame_signboard",
       "by": "@quincylvania",
-      "inspo": "a_frame_signboard_with_flush_left_paragraph"
+      "inspo": "a_frame_signboard_with_flush_left_text"
     },
     {
       "oldId": "book",
@@ -1243,7 +1243,7 @@
       "issue": "353"
     },
     {
-      "newId": "dogeared_paper_outline_with_justified_paragraph_atop_paper_outline_with_justified_paragraph",
+      "newId": "dogeared_paper_outline_with_justified_text_atop_paper_outline_with_justified_text",
       "src": "osmcarto",
       "importBy": "@quincylvania",
       "issue": [
@@ -1256,22 +1256,22 @@
     {
       "newId": "dogeared_paper_outline_atop_paper_outline",
       "by": "@quincylvania",
-      "inspo": "dogeared_paper_outline_with_justified_paragraph_atop_paper_outline_with_justified_paragraph"
+      "inspo": "dogeared_paper_outline_with_justified_text_atop_paper_outline_with_justified_text"
     },
     {
-      "newId": "dogeared_paper_outline_with_justified_paragraph",
+      "newId": "dogeared_paper_outline_with_justified_text",
       "by": "@quincylvania",
-      "inspo": "dogeared_paper_outline_with_justified_paragraph_atop_paper_outline_with_justified_paragraph"
+      "inspo": "dogeared_paper_outline_with_justified_text_atop_paper_outline_with_justified_text"
     },
     {
       "newId": "dogeared_paper_outline",
       "by": "@quincylvania",
-      "inspo": "dogeared_paper_outline_with_justified_paragraph"
+      "inspo": "dogeared_paper_outline_with_justified_text"
     },
     {
-      "newId": "dogeared_paper_with_justified_paragraph",
+      "newId": "dogeared_paper_with_justified_text",
       "by": "@quincylvania",
-      "inspo": "dogeared_paper_outline_with_justified_paragraph"
+      "inspo": "dogeared_paper_outline_with_justified_text"
     },
     {
       "newId": "dogeared_paper",
@@ -1279,24 +1279,24 @@
       "inspo": "dogeared_paper_outline"
     },
     {
-      "newId": "paper_outline_with_justified_paragraph",
+      "newId": "paper_outline_with_justified_text",
       "by": "@quincylvania",
-      "inspo": "dogeared_paper_outline_with_justified_paragraph_atop_paper_outline_with_justified_paragraph"
+      "inspo": "dogeared_paper_outline_with_justified_text_atop_paper_outline_with_justified_text"
     },
     {
-      "newId": "paper_with_justified_paragraph",
+      "newId": "paper_with_justified_text",
       "by": "@quincylvania",
-      "inspo": "paper_outline_with_justified_paragraph"
+      "inspo": "paper_outline_with_justified_text"
     },
     {
       "oldId": "paper_and_pencil",
-      "newId": "paper_outline_with_justified_paragraph_beside_pencil",
+      "newId": "paper_outline_with_justified_text_beside_pencil",
       "by": "@quincylvania"
     },
     {
-      "newId": "paper_with_justified_paragraph_beside_pencil",
+      "newId": "paper_with_justified_text_beside_pencil",
       "by": "@quincylvania",
-      "inspo": "paper_outline_with_justified_paragraph_beside_pencil"
+      "inspo": "paper_outline_with_justified_text_beside_pencil"
     },
     {
       "oldId": "pencil_beside_ruler",
@@ -1306,63 +1306,63 @@
     {
       "newId": "pencil",
       "by": "@quincylvania",
-      "inspo": "paper_outline_with_justified_paragraph_beside_pencil"
+      "inspo": "paper_outline_with_justified_text_beside_pencil"
     },
     {
       "oldId": "campsite_under_paragraph",
-      "newId": "campsite_under_flush_left_paragraph"
+      "newId": "campsite_under_flush_left_text"
     },
     {
       "oldId": "deer_head_under_paragraph",
-      "newId": "deer_head_under_flush_left_paragraph"
+      "newId": "deer_head_under_flush_left_text"
     },
     {
       "oldId": "fish_head_beside_barbed_hook_under_paragraph",
-      "newId": "fish_head_beside_barbed_hook_under_flush_left_paragraph"
+      "newId": "fish_head_beside_barbed_hook_under_flush_left_text"
     },
     {
       "oldId": "fish_under_paragraph",
-      "newId": "fish_under_flush_left_paragraph"
+      "newId": "fish_under_flush_left_text"
     },
     {
       "oldId": "person_driving_motorboat_on_water_under_paragraph",
-      "newId": "person_driving_motorboat_on_water_under_flush_left_paragraph"
+      "newId": "person_driving_motorboat_on_water_under_flush_left_text"
     },
     {
       "oldId": "spiky_fish_under_paragraph",
-      "newId": "spiky_fish_under_flush_left_paragraph"
+      "newId": "spiky_fish_under_flush_left_text"
     },
     {
       "oldId": "round_rock_with_inscription",
-      "newId": "round_rock_with_centered_paragraph"
+      "newId": "round_rock_with_centered_text"
     },
     {
       "oldId": "squat_rock_with_inscription",
-      "newId": "squat_rock_with_centered_paragraph"
+      "newId": "squat_rock_with_centered_text"
     },
     {
       "oldId": "memorial_stone_with_inscription",
-      "newId": "memorial_stone_with_centered_paragraph"
+      "newId": "memorial_stone_with_centered_text"
     },
     {
-      "newId": "flush_left_paragraph",
+      "newId": "flush_left_text",
       "by": "@quincylvania",
-      "inspo": "campsite_under_flush_left_paragraph"
+      "inspo": "campsite_under_flush_left_text"
     },
     {
-      "newId": "centered_paragraph",
+      "newId": "centered_text",
       "by": "@quincylvania",
-      "inspo": "flush_left_paragraph"
+      "inspo": "flush_left_text"
     },
     {
-      "newId": "flush_right_paragraph",
+      "newId": "flush_right_text",
       "by": "@quincylvania",
-      "inspo": "flush_left_paragraph"
+      "inspo": "flush_left_text"
     },
     {
-      "newId": "justified_paragraph",
+      "newId": "justified_text",
       "by": "@quincylvania",
-      "inspo": "flush_left_paragraph"
+      "inspo": "flush_left_text"
     },
     {
       "newId": "diamond",
