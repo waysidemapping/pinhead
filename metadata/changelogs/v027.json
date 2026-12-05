@@ -1194,6 +1194,31 @@
       "inspo": "a_frame_signboard_with_flush_left_text"
     },
     {
+      "oldId": "sign",
+      "newId": "sign_with_justified_text_on_post_with_base_plate",
+      "by": "@quincylvania"
+    },
+    {
+      "newId": "sign_with_flush_left_text_on_post_with_base_plate",
+      "by": "@quincylvania",
+      "inspo": "sign_with_justified_text_on_post_with_base_plate"
+    },
+    {
+      "newId": "sign_with_flush_left_text_on_post",
+      "by": "@quincylvania",
+      "inspo": "sign_with_flush_left_text_on_post_with_base_plate"
+    },
+    {
+      "newId": "sign_on_post_with_base_plate",
+      "by": "@quincylvania",
+      "inspo": "sign_with_justified_text_on_post_with_base_plate"
+    },
+    {
+      "newId": "sign_on_post",
+      "by": "@quincylvania",
+      "inspo": "sign_on_post_with_base_plate"
+    },
+    {
       "oldId": "book",
       "newId": "book_with_cover_text",
       "issue": "353"
