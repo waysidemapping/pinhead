@@ -1184,6 +1184,16 @@
       "inspo": "signboard_outline_with_centered_paragraph"
     },
     {
+      "oldId": "a_frame_signboard",
+      "newId": "a_frame_signboard_with_flush_left_paragraph",
+      "by": "@quincylvania"
+    },
+    {
+      "newId": "a_frame_signboard",
+      "by": "@quincylvania",
+      "inspo": "a_frame_signboard_with_flush_left_paragraph"
+    },
+    {
       "oldId": "book",
       "newId": "book_with_cover_text",
       "issue": "353"

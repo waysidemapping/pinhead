@@ -159,10 +159,16 @@
       ]
     },
     "a_frame_signboard": {
-      "super": "signboard"
+      "super": [
+        "a_frame",
+        "signboard"
+      ]
     },
     "a_frame_tent": {
-      "super": "tent"
+      "super": [
+        "a_frame",
+        "tent"
+      ]
     },
     "accessibility_symbol": {
       "commons": "SVG accessibility icons"
