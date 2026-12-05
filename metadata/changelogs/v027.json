@@ -1254,6 +1254,11 @@
       "osmic": "shop/copyshop"
     },
     {
+      "newId": "dogeared_paper_outline_atop_paper_outline",
+      "by": "@quincylvania",
+      "inspo": "dogeared_paper_outline_with_justified_paragraph_atop_paper_outline_with_justified_paragraph"
+    },
+    {
       "newId": "dogeared_paper_outline_with_justified_paragraph",
       "by": "@quincylvania",
       "inspo": "dogeared_paper_outline_with_justified_paragraph_atop_paper_outline_with_justified_paragraph"
