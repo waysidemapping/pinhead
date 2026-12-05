@@ -866,6 +866,9 @@
     "capsule_pill": {
       "super": "pill"
     },
+    "caption": {
+      "super": "text"
+    },
     "car": {
       "commons": "Plain black SVG automobile icons",
       "super": [
@@ -3972,6 +3975,9 @@
     },
     "tissue": {
       "super": "microbiology"
+    },
+    "title_text": {
+      "super": "text"
     },
     "to_go_cup": {
       "super": "drinkware"
