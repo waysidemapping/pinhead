@@ -1389,6 +1389,9 @@
       "commons": "Dogsled icons",
       "super": "sled"
     },
+    "dogeared_paper": {
+      "super": "paper"
+    },
     "dollar": {
       "commons": "Dollar sign",
       "super": "currency_sign"
@@ -2180,7 +2183,10 @@
       "super": "device"
     },
     "inscription": {
-      "super": "sign"
+      "super": [
+        "sign",
+        "paragraph"
+      ]
     },
     "insect": {
       "super": "animal"
@@ -2253,6 +2259,9 @@
         "car",
         "damaged"
       ]
+    },
+    "justified_paragraph": {
+      "super": "paragraph"
     },
     "k": {
       "commons": "Plain black SVG letter K icons",

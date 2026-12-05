@@ -1233,7 +1233,7 @@
       "issue": "353"
     },
     {
-      "newId": "dogeared_lined_paper_outline_atop_lined_paper_outline",
+      "newId": "dogeared_paper_outline_with_justified_paragraph_atop_paper_outline_with_justified_paragraph",
       "src": "osmcarto",
       "importBy": "@quincylvania",
       "issue": [
@@ -1244,14 +1244,54 @@
       "osmic": "shop/copyshop"
     },
     {
-      "newId": "dogeared_lined_paper_outline",
+      "newId": "dogeared_paper_outline_with_justified_paragraph",
       "by": "@quincylvania",
-      "inspo": "dogeared_lined_paper_outline_atop_lined_paper_outline"
+      "inspo": "dogeared_paper_outline_with_justified_paragraph_atop_paper_outline_with_justified_paragraph"
     },
     {
-      "newId": "lined_paper_outline",
+      "newId": "dogeared_paper_outline",
       "by": "@quincylvania",
-      "inspo": "dogeared_lined_paper_outline_atop_lined_paper_outline"
+      "inspo": "dogeared_paper_outline_with_justified_paragraph"
+    },
+    {
+      "newId": "dogeared_paper_with_justified_paragraph",
+      "by": "@quincylvania",
+      "inspo": "dogeared_paper_outline_with_justified_paragraph"
+    },
+    {
+      "newId": "dogeared_paper",
+      "by": "@quincylvania",
+      "inspo": "dogeared_paper_outline"
+    },
+    {
+      "newId": "paper_outline_with_justified_paragraph",
+      "by": "@quincylvania",
+      "inspo": "dogeared_paper_outline_with_justified_paragraph_atop_paper_outline_with_justified_paragraph"
+    },
+    {
+      "newId": "paper_with_justified_paragraph",
+      "by": "@quincylvania",
+      "inspo": "paper_outline_with_justified_paragraph"
+    },
+    {
+      "oldId": "paper_and_pencil",
+      "newId": "paper_outline_with_justified_paragraph_beside_pencil",
+      "by": "@quincylvania"
+    },
+    {
+      "newId": "paper_with_justified_paragraph_beside_pencil",
+      "by": "@quincylvania",
+      "inspo": "paper_outline_with_justified_paragraph_beside_pencil"
+    },
+    {
+      "oldId": "pencil_beside_ruler",
+      "newId": "pencil_beside_ruler",
+      "by": "@quincylvania"
+    },
+    {
+      "newId": "pencil",
+      "by": "@quincylvania",
+      "inspo": "paper_outline_with_justified_paragraph_beside_pencil"
     },
     {
       "newId": "diamond",
