@@ -1304,6 +1304,62 @@
       "inspo": "paper_outline_with_justified_paragraph_beside_pencil"
     },
     {
+      "oldId": "campsite_under_paragraph",
+      "newId": "campsite_under_flush_left_paragraph"
+    },
+    {
+      "oldId": "deer_head_under_paragraph",
+      "newId": "deer_head_under_flush_left_paragraph"
+    },
+    {
+      "oldId": "fish_head_beside_barbed_hook_under_paragraph",
+      "newId": "fish_head_beside_barbed_hook_under_flush_left_paragraph"
+    },
+    {
+      "oldId": "fish_under_paragraph",
+      "newId": "fish_under_flush_left_paragraph"
+    },
+    {
+      "oldId": "person_driving_motorboat_on_water_under_paragraph",
+      "newId": "person_driving_motorboat_on_water_under_flush_left_paragraph"
+    },
+    {
+      "oldId": "spiky_fish_under_paragraph",
+      "newId": "spiky_fish_under_flush_left_paragraph"
+    },
+    {
+      "oldId": "round_rock_with_inscription",
+      "newId": "round_rock_with_centered_paragraph"
+    },
+    {
+      "oldId": "squat_rock_with_inscription",
+      "newId": "squat_rock_with_centered_paragraph"
+    },
+    {
+      "oldId": "memorial_stone_with_inscription",
+      "newId": "memorial_stone_with_centered_paragraph"
+    },
+    {
+      "newId": "flush_left_paragraph",
+      "by": "@quincylvania",
+      "inspo": "campsite_under_flush_left_paragraph"
+    },
+    {
+      "newId": "centered_paragraph",
+      "by": "@quincylvania",
+      "inspo": "flush_left_paragraph"
+    },
+    {
+      "newId": "flush_right_paragraph",
+      "by": "@quincylvania",
+      "inspo": "flush_left_paragraph"
+    },
+    {
+      "newId": "justified_paragraph",
+      "by": "@quincylvania",
+      "inspo": "flush_left_paragraph"
+    },
+    {
       "newId": "diamond",
       "by": "@quincylvania",
       "inspo": [

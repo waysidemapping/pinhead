@@ -1782,6 +1782,12 @@
     "flush_curb": {
       "super": "curb"
     },
+    "flush_left_paragraph": {
+      "super": "paragraph"
+    },
+    "flush_right_paragraph": {
+      "super": "paragraph"
+    },
     "flying_saucer": {
       "super": "spacecraft"
     },
@@ -2187,12 +2193,6 @@
     },
     "input_device": {
       "super": "device"
-    },
-    "inscription": {
-      "super": [
-        "sign",
-        "paragraph"
-      ]
     },
     "insect": {
       "super": "animal"
