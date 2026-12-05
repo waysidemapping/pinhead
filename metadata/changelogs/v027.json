@@ -1219,6 +1219,12 @@
       "inspo": "sign_on_post_with_base_plate"
     },
     {
+      "newId": "water_standpipe_with_base_plate_and_pump_handle",
+      "by": "@quincylvania",
+      "inspo": "water_standpipe_with_pump_handle",
+      "temaki": "well_pump_manual"
+    },
+    {
       "oldId": "book",
       "newId": "book_with_cover_text",
       "issue": "353"

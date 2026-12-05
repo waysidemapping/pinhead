@@ -6829,11 +6829,10 @@
     },
     {
       "newId": "water_tap_with_pump_handle",
-      "src": "temaki",
+      "src": "https://raw.githubusercontent.com/rapideditor/temaki/refs/heads/main/icons/well_pump_manual.svg",
       "srcBy": "@quincylvania",
       "importBy": "@quincylvania",
-      "openhistoricalmap": "pump_manual",
-      "temaki": "well_pump_manual"
+      "openhistoricalmap": "pump_manual"
     },
     {
       "newId": "water_tower",
