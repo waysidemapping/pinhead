@@ -911,6 +911,12 @@
       ]
     },
     {
+      "newId": "barred_fence",
+      "by": "@quincylvania",
+      "issue": "233",
+      "openhistoricalmap": "prison"
+    },
+    {
       "newId": "noodle_bowl",
       "by": "@quincylvania",
       "inspo": "noodle_bowl_with_steam"
