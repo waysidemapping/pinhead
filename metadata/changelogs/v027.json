@@ -917,6 +917,38 @@
       "openhistoricalmap": "prison"
     },
     {
+      "newId": "lion_behind_barred_fence",
+      "by": "@quincylvania",
+      "inspo": [
+        "lion",
+        "barred_fence"
+      ]
+    },
+    {
+      "newId": "bear_behind_barred_fence",
+      "by": "@quincylvania",
+      "inspo": [
+        "bear",
+        "barred_fence"
+      ]
+    },
+    {
+      "newId": "bison_behind_barred_fence",
+      "by": "@quincylvania",
+      "inspo": [
+        "bison",
+        "barred_fence"
+      ]
+    },
+    {
+      "newId": "giraffe_behind_barred_fence",
+      "by": "@quincylvania",
+      "inspo": [
+        "giraffe",
+        "barred_fence"
+      ]
+    },
+    {
       "newId": "noodle_bowl",
       "by": "@quincylvania",
       "inspo": "noodle_bowl_with_steam"

@@ -476,6 +476,12 @@
         "barred"
       ]
     },
+    "barred_fence": {
+      "super": [
+        "fence",
+        "barred"
+      ]
+    },
     "barred_window": {
       "super": [
         "window",
