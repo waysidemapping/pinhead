@@ -8,6 +8,15 @@
       "issue": "304"
     },
     {
+      "newId": "conifer_tree_and_tag",
+      "by": "@quincylvania",
+      "inspo": [
+        "conifer_tree",
+        "tag"
+      ],
+      "issue": "389"
+    },
+    {
       "newId": "gabled_roof",
       "by": "@quincylvania",
       "inspo": "crates_under_gabled_roof"
