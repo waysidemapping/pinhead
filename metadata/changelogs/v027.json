@@ -1424,7 +1424,79 @@
     {
       "newId": "pencil",
       "by": "@quincylvania",
-      "inspo": "paper_outline_with_justified_text_beside_pencil"
+      "inspo": "paper_outline_with_justified_text_beside_pencil",
+      "char": "✏️"
+    },
+    {
+      "newId": "pen",
+      "by": "@quincylvania",
+      "char": "🖊️"
+    },
+    {
+      "newId": "pencil_beside_pen",
+      "by": "@quincylvania",
+      "inspo": [
+        "pencil",
+        "pen"
+      ]
+    },
+    {
+      "oldId": "pen_nib",
+      "newId": "pen_nib_up"
+    },
+    {
+      "newId": "pen_nib_down",
+      "by": "@quincylvania",
+      "inspo": "pen_nib_up"
+    },
+    {
+      "newId": "pen_nib_bottom_right",
+      "by": "@quincylvania",
+      "inspo": "pen_nib_up"
+    },
+    {
+      "newId": "briefcase_with_pen_nib_bottom_right",
+      "by": "@quincylvania",
+      "inspo": [
+        "briefcase",
+        "pen_nib_bottom_right"
+      ],
+      "issue": "360"
+    },
+    {
+      "newId": "briefcase_with_pencil",
+      "by": "@quincylvania",
+      "inspo": [
+        "briefcase",
+        "pencil"
+      ],
+      "issue": "360"
+    },
+    {
+      "newId": "briefcase_with_pen",
+      "by": "@quincylvania",
+      "inspo": [
+        "briefcase",
+        "pen"
+      ],
+      "issue": "360"
+    },
+    {
+      "newId": "briefcase_with_palette",
+      "by": "@quincylvania",
+      "inspo": [
+        "briefcase",
+        "palette"
+      ],
+      "issue": "360"
+    },
+    {
+      "newId": "shopping_bag_with_palette",
+      "by": "@quincylvania",
+      "inspo": [
+        "shopping_bag",
+        "palette"
+      ]
     },
     {
       "oldId": "campsite_under_paragraph",
