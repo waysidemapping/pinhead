@@ -561,7 +561,7 @@
     },
     "bicycle": {
       "commons": "Plain black SVG bicycle icons",
-      "super": "wheeled_vehicle"
+      "super": "cycle"
     },
     "bicycle_barrier": {
       "super": "barrier"
@@ -1306,6 +1306,9 @@
         "hand_tool",
         "kitchenware"
       ]
+    },
+    "cycle": {
+      "super": "wheeled_vehicle"
     },
     "cylinder": {
       "super": "3d_shape"
@@ -4197,6 +4200,9 @@
     },
     "unicorn": {
       "super": "horse"
+    },
+    "unicycle": {
+      "super": "cycle"
     },
     "us_boundary": {
       "commons": "Plain black SVG icon maps of the United States",
