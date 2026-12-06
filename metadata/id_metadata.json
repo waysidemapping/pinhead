@@ -1906,9 +1906,6 @@
     "gazebo": {
       "super": "building"
     },
-    "genie_lamp": {
-      "super": "lamp"
-    },
     "ghost": {
       "super": "creature"
     },
@@ -3664,6 +3661,9 @@
     },
     "sport_equipment": {
       "super": "sport"
+    },
+    "spouted_oil_lamp": {
+      "super": "lamp"
     },
     "spray_can": {
       "commons": "Spray can icons",
