@@ -35,6 +35,15 @@
       "issue": "503"
     },
     {
+      "newId": "spouted_oil_lamp_with_smoke_curl",
+      "by": "@quincylvania",
+      "inspo": [
+        "spouted_oil_lamp",
+        "smoke_curl"
+      ],
+      "issue": "503"
+    },
+    {
       "newId": "gabled_roof",
       "by": "@quincylvania",
       "inspo": "crates_under_gabled_roof"
