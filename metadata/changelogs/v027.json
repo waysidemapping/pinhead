@@ -1499,6 +1499,21 @@
       ]
     },
     {
+      "newId": "pen_with_line",
+      "by": "@quincylvania",
+      "inspo": "pen"
+    },
+    {
+      "newId": "pencil_with_line",
+      "by": "@quincylvania",
+      "inspo": "pencil"
+    },
+    {
+      "newId": "paintbrush_with_line",
+      "by": "@quincylvania",
+      "inspo": "paintbrush"
+    },
+    {
       "oldId": "campsite_under_paragraph",
       "newId": "campsite_under_flush_left_text"
     },
