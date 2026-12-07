@@ -1570,6 +1570,12 @@
       "inspo": "flush_left_text"
     },
     {
+      "oldId": "vase",
+      "newId": "vase",
+      "by": "@quincylvania",
+      "issue": "364"
+    },
+    {
       "newId": "diamond",
       "by": "@quincylvania",
       "inspo": [
