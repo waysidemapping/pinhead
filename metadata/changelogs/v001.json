@@ -1215,6 +1215,7 @@
       "src": "temaki",
       "srcBy": "@quincylvania",
       "importBy": "@quincylvania",
+      "osmic": "barrier/cattle-grid",
       "temaki": "cattle_grid"
     },
     {

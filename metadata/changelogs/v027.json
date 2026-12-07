@@ -965,6 +965,25 @@
       ]
     },
     {
+      "newId": "cattle_grid_top",
+      "by": "@quincylvania",
+      "issue": "180",
+      "osmcarto": "barrier/cattle_grid"
+    },
+    {
+      "oldId": "cattle_grid",
+      "newId": "cattle_grid",
+      "by": "@quincylvania"
+    },
+    {
+      "newId": "bull_on_cattle_grid",
+      "by": "@quincylvania",
+      "inspo": [
+        "bull",
+        "cattle_grid"
+      ]
+    },
+    {
       "newId": "noodle_bowl",
       "by": "@quincylvania",
       "inspo": "noodle_bowl_with_steam"
