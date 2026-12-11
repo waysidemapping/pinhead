@@ -63,6 +63,6 @@
     "svg-path-parse": "^1.1.3",
     "svg2ttf": "^6.0.3",
     "svgicons2svgfont": "^16.0.0",
-    "xmlbuilder2": "^4.0.3"
+    "xmlbuilder2": "^5.0.0"
   }
 }
