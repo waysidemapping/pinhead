@@ -396,6 +396,18 @@
       "inspo": "eaved_box_gabled_building_with_door"
     },
     {
+      "newId": "eaved_gabled_building_with_door_above_water",
+      "by": "@quincylvania",
+      "inspo": "eaved_gabled_building_with_door",
+      "issue": "471"
+    },
+    {
+      "newId": "eaved_gabled_building_with_door_above_waters",
+      "by": "@quincylvania",
+      "inspo": "eaved_gabled_building_with_door",
+      "issue": "471"
+    },
+    {
       "newId": "tall_eaved_gabled_building_with_door",
       "by": "@quincylvania",
       "inspo": "eaved_gabled_building_with_door"
