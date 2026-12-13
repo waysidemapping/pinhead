@@ -1651,6 +1651,16 @@
       "inspo": "scalene_triangle_outline"
     },
     {
+      "oldId": "three_inch_floppy_disk",
+      "newId": "three_point_five_inch_floppy_disk",
+      "issue": "514"
+    },
+    {
+      "oldId": "pixel_three_inch_floppy_disk",
+      "newId": "pixel_three_point_five_inch_floppy_disk",
+      "issue": "514"
+    },
+    {
       "newId": "pixel_jack_o_lantern",
       "by": "@quincylvania",
       "inspo": "jack_o_lantern"
