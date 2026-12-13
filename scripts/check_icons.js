@@ -150,8 +150,8 @@ function checkIcons() {
           }
 
           // remove all attributes
-          while (child.node.attributes.length > 0) {
-            child.node.removeAttribute(child.node.attributes[0].name);
+          while (node.attributes.length > 0) {
+            node.removeAttribute(node.attributes[0].name);
           }
           // add back the attributes we need in the order we want
           child.att({
@@ -244,7 +244,7 @@ function checkIcons() {
           }
 
           // suspicious attributes
-          const suspiciousAttrs = node.attributes
+          const suspiciousAttrs = Array.from(node.attributes)
             .map((attr) => attr.name)
             .filter(
               (name) =>
