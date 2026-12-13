@@ -55,6 +55,7 @@
     </div>
     <script type="module">
       import { ChangelogDescriber } from "/src/ChangelogDescriber.js";
+      import { ChangelogReader } from "/src/ChangelogReader.js";
 
       const importSources = await fetch("/external_sources.json").then(
         (result) => result.json(),
@@ -66,6 +67,8 @@
         result.json(),
       );
 
+      const changelogReader = new ChangelogReader(changelogs);
+
       const currentVersion = changelogs[changelogs.length - 1].majorVersion;
 
       document.getElementById("content").insertAdjacentHTML(
@@ -75,7 +78,7 @@
           .map(
             (changelog) =>
               `<h2 id="v${changelog.majorVersion}">Pinhead v${changelog.majorVersion} ${currentVersion === changelog.majorVersion ? "(latest)" : ""}— ${changelog.date}</h2>` +
-              describer.getChangelogBodyHtml(changelog),
+              describer.getChangelogBodyHtml(changelog, changelogReader),
           )
           .join(""),
       );

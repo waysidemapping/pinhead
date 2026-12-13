@@ -35,7 +35,7 @@ export class ChangelogDescriber {
     return categorizedChanges;
   }
 
-  getChangelogBodyHtml(changelog) {
+  getChangelogBodyHtml(changelog, changelogReader) {
     let html = "";
     const changes = this.getCategorizedChangesForChangelog(changelog);
     const newV = changelog.majorVersion;
@@ -57,7 +57,7 @@ export class ChangelogDescriber {
       html += "<ul>";
       changes.renamedAndRedesignedIcons.forEach((iconChange) => {
         html +=
-          `<li><img src="${this.fileBase}/v${oldV}/${iconChange.oldId}.svg" width="15px"/> <code>${iconChange.oldId}</code> -> <img src="${this.fileBase}/v${newV}/${iconChange.newId}.svg" width="15px"/> <code>${iconChange.newId}</code>` +
+          `<li><img src="${this.fileBase}/v${oldV}/${iconChange.oldId}.svg" width="15px"/> <code>${iconChange.oldId}</code> -> <img src="${this.fileBase}/v${newV}/${iconChange.newId}.svg" width="15px"/> <a href="/#${changelogReader.latestIconIdForVersionedIconId(iconChange.newId, iconChange.v)}"><code>${iconChange.newId}</code></a>` +
           this.provenanceInfoForIconChange(iconChange) +
           this.issueLinksForIconChange(iconChange) +
           `</li>`;
@@ -69,7 +69,7 @@ export class ChangelogDescriber {
       html += "<ul>";
       changes.renamedIcons.forEach((iconChange) => {
         html +=
-          `<li><img src="${this.fileBase}/v${newV}/${iconChange.newId}.svg" width="15px"/> <code>${iconChange.oldId}</code> -> <code>${iconChange.newId}</code>` +
+          `<li><img src="${this.fileBase}/v${newV}/${iconChange.newId}.svg" width="15px"/> <code>${iconChange.oldId}</code> -> <a href="/#${changelogReader.latestIconIdForVersionedIconId(iconChange.newId, iconChange.v)}"><code>${iconChange.newId}</code></a>` +
           this.issueLinksForIconChange(iconChange) +
           `</li>`;
       });
@@ -80,7 +80,7 @@ export class ChangelogDescriber {
       html += "<ul>";
       changes.mergedIcons.forEach((iconChange) => {
         html +=
-          `<li><img src="${this.fileBase}/v${oldV}/${iconChange.oldId}.svg" width="15px"/> <code>${iconChange.oldId}</code> -> <img src="${this.fileBase}/v${newV}/${iconChange.newId}.svg" width="15px"/> <code>${iconChange.newId}</code>` +
+          `<li><img src="${this.fileBase}/v${oldV}/${iconChange.oldId}.svg" width="15px"/> <code>${iconChange.oldId}</code> -> <img src="${this.fileBase}/v${newV}/${iconChange.newId}.svg" width="15px"/> <a href="/#${changelogReader.latestIconIdForVersionedIconId(iconChange.newId, iconChange.v)}"><code>${iconChange.newId}</code></a>` +
           this.issueLinksForIconChange(iconChange) +
           `</li>`;
       });
@@ -91,7 +91,7 @@ export class ChangelogDescriber {
       html += "<ul>";
       changes.redesignedIcons.forEach((iconChange) => {
         html +=
-          `<li><img src="${this.fileBase}/v${oldV}/${iconChange.oldId}.svg" width="15px"/> -> <img src="${this.fileBase}/v${newV}/${iconChange.newId}.svg" width="15px"/> <code>${iconChange.newId}</code>` +
+          `<li><img src="${this.fileBase}/v${oldV}/${iconChange.oldId}.svg" width="15px"/> -> <img src="${this.fileBase}/v${newV}/${iconChange.newId}.svg" width="15px"/> <a href="/#${changelogReader.latestIconIdForVersionedIconId(iconChange.newId, iconChange.v)}"><code>${iconChange.newId}</code></a>` +
           this.provenanceInfoForIconChange(iconChange) +
           this.issueLinksForIconChange(iconChange) +
           `</li>`;
@@ -103,7 +103,7 @@ export class ChangelogDescriber {
       html += "<ul>";
       changes.addedIcons.forEach((iconChange) => {
         html +=
-          `<li><img src="${this.fileBase}/v${newV}/${iconChange.newId}.svg" width="15px"/> Add <code>${iconChange.newId}</code>` +
+          `<li><img src="${this.fileBase}/v${newV}/${iconChange.newId}.svg" width="15px"/> Add <a href="/#${changelogReader.latestIconIdForVersionedIconId(iconChange.newId, iconChange.v)}"><code>${iconChange.newId}</code></a>` +
           this.provenanceInfoForIconChange(iconChange) +
           this.issueLinksForIconChange(iconChange) +
           `</li>`;
