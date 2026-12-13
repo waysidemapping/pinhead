@@ -3700,6 +3700,9 @@
     "square_dot": {
       "super": "square"
     },
+    "squash_ball": {
+      "super": "ball"
+    },
     "squat_rock": {
       "super": "rock"
     },
