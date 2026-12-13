@@ -488,9 +488,21 @@
       "inspo": "eaved_box_gabled_building_with_chimney"
     },
     {
+      "newId": "eaved_gabled_building_with_chimney_in_waters",
+      "by": "@quincylvania",
+      "inspo": "eaved_gabled_building_with_chimney",
+      "issue": "472"
+    },
+    {
       "newId": "eaved_gabled_building_with_chimney_and_door",
       "by": "@quincylvania",
       "inspo": "eaved_box_gabled_building_with_chimney_and_door"
+    },
+    {
+      "newId": "eaved_gabled_building_with_chimney_and_door_in_water",
+      "by": "@quincylvania",
+      "inspo": "eaved_gabled_building_with_chimney_and_door",
+      "issue": "472"
     },
     {
       "newId": "eaved_gabled_building_with_chimney_and_window",
