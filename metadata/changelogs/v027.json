@@ -34,6 +34,14 @@
       "issue": "389"
     },
     {
+      "newId": "book_with_map_pin_with_dot",
+      "by": "@quincylvania",
+      "inspo": [
+        "book",
+        "map_pin_with_dot"
+      ]
+    },
+    {
       "oldId": "genie_lamp_with_stardust",
       "newId": "spouted_oil_lamp_with_stardust",
       "by": "@quincylvania",
