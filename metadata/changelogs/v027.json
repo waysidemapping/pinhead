@@ -2114,6 +2114,16 @@
       "inspo": "compass_rose_in_circle_outline"
     },
     {
+      "oldId": "star",
+      "newId": "star",
+      "by": "@quincylvania"
+    },
+    {
+      "oldId": "star_outline",
+      "newId": "star_outline",
+      "by": "@quincylvania"
+    },
+    {
       "oldId": "circle_outline_with_star",
       "newId": "star_in_circle_outline",
       "edit": "resize",
@@ -2131,14 +2141,21 @@
       "char": "✪"
     },
     {
-      "oldId": "star",
-      "newId": "star",
-      "by": "@quincylvania"
+      "newId": "pentagram",
+      "by": "@quincylvania",
+      "inspo": "pentagram_in_circle_outline"
     },
     {
-      "oldId": "star_outline",
-      "newId": "star_outline",
-      "by": "@quincylvania"
+      "oldId": "pentagram_in_circle_outline",
+      "newId": "pentagram_in_circle_outline",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "newId": "pentagram_in_circle",
+      "by": "@quincylvania",
+      "inspo": "pentagram_in_circle_outline"
     },
     {
       "newId": "diamond",
