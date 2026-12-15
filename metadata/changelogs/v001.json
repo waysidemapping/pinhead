@@ -5847,7 +5847,10 @@
       "newId": "star",
       "src": "maki",
       "importBy": "@quincylvania",
-      "char": "⭐️",
+      "char": [
+        "⭐️",
+        "★"
+      ],
       "americana": "place_star",
       "maki": "star"
     },
@@ -5873,6 +5876,7 @@
       "newId": "star_outline",
       "src": "maki",
       "importBy": "@quincylvania",
+      "char": "☆",
       "maki": "star-stroked"
     },
     {

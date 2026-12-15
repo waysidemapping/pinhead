@@ -1683,6 +1683,464 @@
       "issue": "364"
     },
     {
+      "oldId": "angry_face_in_circle_outline",
+      "newId": "angry_face_in_circle_outline",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "angry_face_in_circle",
+      "newId": "angry_face_in_circle",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "anguished_face_in_circle_outline",
+      "newId": "anguished_face_in_circle_outline",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "anguished_face_in_circle",
+      "newId": "anguished_face_in_circle",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "anguished_face_with_spots_in_circle_outline",
+      "newId": "anguished_face_with_spots_in_circle_outline",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "anguished_face_with_spots_in_circle",
+      "newId": "anguished_face_with_spots_in_circle",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "calm_face_in_circle_outline",
+      "newId": "calm_face_in_circle_outline",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "calm_face_in_circle",
+      "newId": "calm_face_in_circle",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "confused_face_in_circle_outline",
+      "newId": "confused_face_in_circle_outline",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "confused_face_in_circle",
+      "newId": "confused_face_in_circle",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "coughing_face_in_circle_outline",
+      "newId": "coughing_face_in_circle_outline",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "coughing_face_in_circle",
+      "newId": "coughing_face_in_circle",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "coughing_face_with_phlegm_in_circle_outline",
+      "newId": "coughing_face_with_phlegm_in_circle_outline",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "coughing_face_with_phlegm_in_circle",
+      "newId": "coughing_face_with_phlegm_in_circle",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "coughing_face_with_spittle_in_circle_outline",
+      "newId": "coughing_face_with_spittle_in_circle_outline",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "coughing_face_with_spittle_in_circle",
+      "newId": "coughing_face_with_spittle_in_circle",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "face_with_tongue_out_in_circle_outline",
+      "newId": "face_with_tongue_out_in_circle_outline",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "face_with_tongue_out_in_circle",
+      "newId": "face_with_tongue_out_in_circle",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "fetus_in_circle_outline",
+      "newId": "fetus_in_circle_outline",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "fetus_in_circle",
+      "newId": "fetus_in_circle",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "frowning_face_with_head_bandage_in_circle_outline",
+      "newId": "frowning_face_with_head_bandage_in_circle_outline",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "frowning_face_with_head_bandage_in_circle",
+      "newId": "frowning_face_with_head_bandage_in_circle",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "happy_face_in_circle_outline",
+      "newId": "happy_face_in_circle_outline",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "happy_face_in_circle",
+      "newId": "happy_face_in_circle",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "happy_face_with_face_mask_in_circle_outline",
+      "newId": "happy_face_with_face_mask_in_circle_outline",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "happy_face_with_face_mask_in_circle",
+      "newId": "happy_face_with_face_mask_in_circle",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "laughing_face_in_circle_outline",
+      "newId": "laughing_face_in_circle_outline",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "laughing_face_in_circle",
+      "newId": "laughing_face_in_circle",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "nauseous_face_in_circle_outline",
+      "newId": "nauseous_face_in_circle_outline",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "nauseous_face_in_circle",
+      "newId": "nauseous_face_in_circle",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "nervous_face_in_circle_outline",
+      "newId": "nervous_face_in_circle_outline",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "nervous_face_in_circle",
+      "newId": "nervous_face_in_circle",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "neutral_face_in_circle_outline",
+      "newId": "neutral_face_in_circle_outline",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "neutral_face_in_circle",
+      "newId": "neutral_face_in_circle",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "sad_face_in_circle_outline",
+      "newId": "sad_face_in_circle_outline",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "sad_face_in_circle",
+      "newId": "sad_face_in_circle",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "sad_face_with_tear_in_circle_outline",
+      "newId": "sad_face_with_tear_in_circle_outline",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "sad_face_with_tear_in_circle",
+      "newId": "sad_face_with_tear_in_circle",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "smiling_face_in_circle_outline",
+      "newId": "smiling_face_in_circle_outline",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "smiling_face_in_circle",
+      "newId": "smiling_face_in_circle",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "smiling_face_with_eyeglasses_in_circle_outline",
+      "newId": "smiling_face_with_eyeglasses_in_circle_outline",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "smiling_face_with_eyeglasses_in_circle",
+      "newId": "smiling_face_with_eyeglasses_in_circle",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "sobbing_face_in_circle_outline",
+      "newId": "sobbing_face_in_circle_outline",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "sobbing_face_in_circle",
+      "newId": "sobbing_face_in_circle",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "surprised_face_in_circle_outline",
+      "newId": "surprised_face_in_circle_outline",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "surprised_face_in_circle",
+      "newId": "surprised_face_in_circle",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "surprised_face_with_x_eyes_in_circle_outline",
+      "newId": "surprised_face_with_x_eyes_in_circle_outline",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "surprised_face_with_x_eyes_in_circle",
+      "newId": "surprised_face_with_x_eyes_in_circle",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "tired_face_in_circle_outline",
+      "newId": "tired_face_in_circle_outline",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "tired_face_in_circle",
+      "newId": "tired_face_in_circle",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "tired_face_with_oral_thermometer_and_brow_sweat_in_circle_outline",
+      "newId": "tired_face_with_oral_thermometer_and_brow_sweat_in_circle_outline",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "tired_face_with_oral_thermometer_and_brow_sweat_in_circle",
+      "newId": "tired_face_with_oral_thermometer_and_brow_sweat_in_circle",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "tired_face_with_sweat_in_circle_outline",
+      "newId": "tired_face_with_sweat_in_circle_outline",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "tired_face_with_sweat_in_circle",
+      "newId": "tired_face_with_sweat_in_circle",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "tired_face_with_z_in_circle_outline",
+      "newId": "tired_face_with_z_in_circle_outline",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "tired_face_with_z_in_circle",
+      "newId": "tired_face_with_z_in_circle",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "vomiting_face_in_circle_outline",
+      "newId": "vomiting_face_in_circle_outline",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "vomiting_face_in_circle",
+      "newId": "vomiting_face_in_circle",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "woozy_face_in_circle_outline",
+      "newId": "woozy_face_in_circle_outline",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "woozy_face_in_circle",
+      "newId": "woozy_face_in_circle",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "compass_rose_in_circle_outline",
+      "newId": "compass_rose_in_circle_outline",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "newId": "compass_rose_in_circle",
+      "by": "@quincylvania",
+      "inspo": "compass_rose_in_circle_outline"
+    },
+    {
+      "oldId": "circle_outline_with_star",
+      "newId": "star_in_circle_outline",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "pixel_circle_with_star",
+      "newId": "pixel_star_in_circle"
+    },
+    {
+      "newId": "star_in_circle",
+      "by": "@quincylvania",
+      "inspo": "star_in_circle_outline",
+      "char": "✪"
+    },
+    {
+      "oldId": "star",
+      "newId": "star",
+      "by": "@quincylvania"
+    },
+    {
+      "oldId": "star_outline",
+      "newId": "star_outline",
+      "by": "@quincylvania"
+    },
+    {
       "newId": "diamond",
       "by": "@quincylvania",
       "inspo": [
