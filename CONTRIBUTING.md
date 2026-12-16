@@ -35,6 +35,11 @@ If the following sections seem too technical or intimidating, feel free to just 
   * Shapes that are too small, too detailed, or too close together usually look muddy at small sizes.
   * Shapes that are overly simplified (minimalist) might not have enough detail to be legible.
   * Screen legibility is more of an art than a science, try experimenting.
+* Size
+  * Icons should be scaled to appear visually consistent in size, when possible.
+  * <img src="https://pinhead.ink/latest/diamond.svg" height="15px" width="15px"/> Diamonds icons should be a full 15px tall and 15px wide. 
+  * <img src="https://pinhead.ink/latest/square.svg" height="15px" width="15px"/> Square icons should be 11x11px to be similar in size to diamonds while aligning to the pixel grid.
+  * <img src="https://pinhead.ink/latest/circle.svg" height="15px" width="15px"/> Circle icons should have a diameter of 13px to be similar in size to squares.
 * Perspective
   * Most things are more iconic from one angle than another. Prefer in this order:
     * <img src="https://pinhead.ink/latest/car.svg" height="15px" width="15px"/> A straight-on horizontal perspective
