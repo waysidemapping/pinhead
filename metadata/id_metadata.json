@@ -3967,6 +3967,9 @@
       "match": "^(.)(.)(.)_uppercase$",
       "super": "multi_character_uppercase_glyph"
     },
+    "three_point_five_inch_floppy_disk": {
+      "super": "physical_media"
+    },
     "thumbs_down_hand": {
       "super": "hand"
     },
