@@ -1075,13 +1075,19 @@
       "super": "shape"
     },
     "circle_a": {
-      "super": "symbol"
+      "super": [
+        "circle",
+        "a"
+      ]
     },
     "circular_labyrinth": {
       "super": "labyrinth"
     },
     "circular_pill": {
-      "super": "pill"
+      "super": [
+        "pill",
+        "circle"
+      ]
     },
     "city_building": {
       "super": "building"
@@ -2866,7 +2872,10 @@
       "super": "money"
     },
     "peace_sign": {
-      "super": "symbol"
+      "super": [
+        "symbol",
+        "circle"
+      ]
     },
     "pen": {
       "super": "writing_utensil"
@@ -4499,7 +4508,10 @@
       "super": "currency_sign"
     },
     "yin_yang": {
-      "super": "religious_symbol"
+      "super": [
+        "religious_symbol",
+        "circle"
+      ]
     },
     "z": {
       "commons": "Plain black SVG letter Z icons",

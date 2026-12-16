@@ -2158,6 +2158,152 @@
       "inspo": "pentagram_in_circle_outline"
     },
     {
+      "oldId": "cell_nuclei",
+      "newId": "cell_nuclei",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "circle_a",
+      "newId": "circle_a",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "peace_sign",
+      "newId": "peace_sign",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "handwheel",
+      "newId": "handwheel",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "car_wheel_with_tire",
+      "newId": "car_wheel_with_tire",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "compass",
+      "newId": "compass",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "yin_yang",
+      "newId": "yin_yang",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "palette",
+      "newId": "palette",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "bagel",
+      "newId": "bagel",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "bagel_with_seeds",
+      "newId": "bagel_with_seeds",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "donut",
+      "newId": "donut",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "target",
+      "newId": "target",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "target_with_archery_arrow_at_bullseye",
+      "newId": "target_with_archery_arrow_at_bullseye",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "vinyl_record",
+      "newId": "vinyl_record",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "life_ring",
+      "newId": "life_ring",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "palette_with_quarter_note",
+      "newId": "palette_with_quarter_note",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "graticule_globe",
+      "newId": "graticule_globe",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "clock_face",
+      "newId": "clock_face",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "sewage_pipe_cross_section",
+      "newId": "sewage_pipe_cross_section",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "button",
+      "newId": "button",
+      "edit": "resize",
+      "by": "@quincylvania",
+      "issue": "530"
+    },
+    {
+      "oldId": "coffee_bean",
+      "newId": "coffee_bean",
+      "edit": "resize",
+      "by": "@quincylvania"
+    },
+    {
       "newId": "diamond",
       "by": "@quincylvania",
       "inspo": [
