@@ -2344,6 +2344,10 @@
       "issue": "514"
     },
     {
+      "oldId": "tube_and_toothbrush",
+      "newId": "tube_beside_toothbrush"
+    },
+    {
       "newId": "pixel_jack_o_lantern",
       "by": "@quincylvania",
       "inspo": "jack_o_lantern"
