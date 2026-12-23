@@ -1514,6 +1514,22 @@
       "inspo": "paper_outline_with_justified_text"
     },
     {
+      "newId": "phone_right_beside_paper_with_justified_text",
+      "by": "@quincylvania",
+      "inspo": [
+        "phone_right",
+        "paper_with_justified_text"
+      ]
+    },
+    {
+      "newId": "phone_right_beside_paper_outline_with_justified_text",
+      "by": "@quincylvania",
+      "inspo": [
+        "phone_right",
+        "paper_outline_with_justified_text"
+      ]
+    },
+    {
       "oldId": "paper_and_pencil",
       "newId": "paper_outline_with_justified_text_beside_pencil",
       "by": "@quincylvania"
