@@ -1548,6 +1548,22 @@
       ]
     },
     {
+      "newId": "phone_right_beside_pen",
+      "by": "@quincylvania",
+      "inspo": [
+        "phone_right",
+        "pen"
+      ]
+    },
+    {
+      "newId": "phone_right_beside_pencil",
+      "by": "@quincylvania",
+      "inspo": [
+        "phone_right",
+        "pencil"
+      ]
+    },
+    {
       "oldId": "pen_nib",
       "newId": "pen_nib_up"
     },
